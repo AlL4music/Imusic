@@ -517,7 +517,7 @@ AYS-8;Klotz TRS 6.35 mm, stereo - 2x TS socket 6.35 mm, mono E-Drum splitter - Y
 AYU-2;Klotz 6.35 mm TS, mono - 2x 6.35 mm TS female jack, Y adapter - mono - 0.2m;1;;EUR;0
 AYU-4;Klotz TS 6.35 mm, mono - 2x RCA socket Y adapter - mono - 0.2m;2;;EUR;0
 AYU-5;Klotz Y adapter cable, 6.35 mm TS mono - 2x 6.35 mm TS mono, mono, 0.2m;2;;EUR;0
-AYU-6;Klotz TS jack 6.35 mm, mono - 2x RCA Y adapter - mono - 0.2m;1;;EUR;0
+AYU-6;Klotz TS jack 6.35 mm, mono - 2x RCA Y adapter - mono - 0.2m;0;;EUR;0
 AYU-8;Klotz RCA socket, 2x RCA Y adapter, mono, 0.2m;7;;EUR;0
 AYU-9;Klotz RCA - 2x RCA female Y adapter - mono - 0.2m;3;;EUR;0
 B2FM1N0030;Klotz pro analog audio cable, balanced patch cable with Neutrik mixed XLR - 0.3m;0;;EUR;0
@@ -696,7 +696,7 @@ BULK540LU3;Proel Y cable, 3 m black, 3.5 mm stereo jack plug - 2 x RCA plug, mol
 BULK545LU18;Proel stereo 2xRCA+2xRCA cable, 1.8m black, molded;0;;EUR;0
 BULK545LU3;Proel stereo 2xRCA+2xRCA cable, 3 m black, molded;27;;EUR;0
 BULK550LU18;Proel Y cable, 1.8 m black, 6.3 mm stereo jack plug - 2 x RCA plug, molded;42;;EUR;0
-BULK550LU3;Proel Y cable, 3 m black, 6.3 mm stereo jack plug - 2 x RCA plug, molded;13;;EUR;0
+BULK550LU3;Proel Y cable, 3 m black, 6.3 mm stereo jack plug - 2 x RCA plug, molded;10;;EUR;0
 BULK555LU18;Proel instrument cable, 1.8 m black, 2x 6.3 mm mono jack plug - 2 x RCA plug, molded;0;;EUR;0
 BULK555LU3;Proel instrument cable, 3 m black, 2x 6.3 mm mono jack plug - 2 x RCA plug, molded;0;;EUR;0
 BULK560LU18;Proel instrument cable, 1.8 m stereo black, 2 x 6.3 mm mono jack plugs + 2 x 6.3 mm mono jack plugs;0;;EUR;0
@@ -1490,7 +1490,7 @@ DG107B;Hercules tabletop podcast microphone/camera stand, adjustable at 3 points
 DG137B;Hercules multifunctional holder, for microphone or other stand-mounted devices;16;;EUR;0
 DG207B;"Hercules phone holder, 4.7""- 6.9"" screen size";21;;EUR;0
 DG307B;"Hercules phone and tablet holder, 4-point grip, 6.1""-13"" screen size";0;;EUR;0
-DG307BFS1;Hercules DG307BFS1;10;;EUR;0
+DG307BFS1;Hercules DG307BFS1;9;;EUR;0
 DG307BTS2;Hercules DG307BTS2;9;;EUR;0
 DG327B;"Hercules phone and tablet holder, 4-point grip, 6.1""-13"" screen size";0;;EUR;0
 DG400BB;Hercules laptop stand with case, 3 levels, up to 10 kg;21;;EUR;0
@@ -1510,7 +1510,7 @@ DHJ63SBK;DH ONEHERO plug, 6.3mm stereo jack, assembleable, black;11;;EUR;0
 DHJ63SNK;DH ONEHERO plug, 6.3mm stereo jack, solderable, nickel;1;;EUR;0
 DHKS10BK;DH keyboard stand double-tier column 3 legs black, h: 1040 mm, load max: 25 + 20 kg;0;;EUR;0
 DHKS10SL;DH keyboard stand double tier with column 3 legs silver, h: 1040 mm, load max: 25 + 20 kg;0;;EUR;0
-DHKS40;DH keyboard stand X 5-level, anthracite gray, h:710-970 mm, w:485-790 mm, max: 60kg;4;;EUR;0
+DHKS40;DH keyboard stand X 5-level, anthracite gray, h:710-970 mm, w:485-790 mm, max: 60kg;3;;EUR;0
 DHKS50;DH keyboard stand X double 5-stage, grey, h:710-970 mm w:485-790 mm, max: 90 kg;0;;EUR;0
 DHKS52;DH keyboard stand X double 5-level, grey, max: 90 kg, 2-tier;0;;EUR;0
 DHMA290;DH adapter, 6.3mm mono jack plug - 3P XLR female;0;;EUR;0
@@ -1549,8 +1549,8 @@ DHPMS60;DH microphone stand, small, 3-legged, with boom, h: 400-770mm, boom: 580
 DHPMS70;DH microphone stand accessory, ARM ONLY, length: 580-910mm, black;0;;EUR;0
 DHRCAMBB;DH ONEHERO RCA plug, mountable, black end, black body;30;;EUR;0
 DHRCAMBR;DH ONEHERO RCA plug, mountable, red end, black body;27;;EUR;0
-DHRCAMNB;DH ONEHERO RCA connector, assembly required, black end, nickel body;16;;EUR;0
-DHRCAMNR;DH ONEHERO RCA plug, solderable, red end, nickel body;15;;EUR;0
+DHRCAMNB;DH ONEHERO RCA connector, assembly required, black end, nickel body;14;;EUR;0
+DHRCAMNR;DH ONEHERO RCA plug, solderable, red end, nickel body;13;;EUR;0
 DHS100LU1;DH instrument cable, 1 m, ONEHERO 6.3mm mono jack - 6.3mm mono jack;20;;EUR;0
 DHS100LU10;DH instrument cable, 10 m, ONEHERO 6.3mm mono jack - 6.3mm mono jack;0;;EUR;0
 DHS100LU2;DH instrument cable, 2 m, ONEHERO 6.3mm mono jack - 6.3mm mono jack;1;;EUR;0
@@ -1712,7 +1712,7 @@ DS410B;Hercules wind instrument stand for trumpet, TraveLite, weight: 0.3 kg;24;
 DS420B;Hercules wind instrument stand for trombone, TraveLite 870 mm high, weight: 1.2 kg;13;;EUR;0
 DS431B;Hercules woodwind instrument stand for alto saxophone, TraveLite, height: 290 mm, weight: 0.37 kg;5;;EUR;0
 DS432B;Hercules wind instrument stand for tenor saxophone, TraveLite 350 mm high, weight: 0.4 kg;12;;EUR;0
-DS440B;Hercules wind instrument stand for clarinet, TraveLite 170 mm high, weight: 0.1 kg;10;;EUR;0
+DS440B;Hercules wind instrument stand for clarinet, TraveLite 170 mm high, weight: 0.1 kg;9;;EUR;0
 DS460B;Hercules wind instrument stand for flute, TraveLite 148 mm high, weight: 0.1 kg;2;;EUR;0
 DS460BP;Hercules wind instrument stand for flute, TraveLite 148 mm high, weight: 0.1 kg;12;;EUR;0
 DS461B;Hercules wind instrument stand for flute, TraveLite 175 mm high, weight: 2.5 kg;14;;EUR;0
@@ -2755,12 +2755,12 @@ GS525B PLUS;Hercules guitar stand, for five guitars with wheels;2;;EUR;0
 GS526B PLUS;Hercules guitar stand, two-tier, for six guitars, modified AGS holder;3;;EUR;0
 GSB001;Hercules guitar stand case: GS412B, GS414B, GS415B, GS422B, GS432B, GS455B, GS405B;0;;EUR;0
 GSP38WB PLUS;Hercules guitar stand, wooden base, short arm, natural wood color;46;;EUR;0
-GSP38WBK PLUS;Hercules guitar stand, wooden base, short arm, painted black base;41;;EUR;0
+GSP38WBK PLUS;Hercules guitar stand, wooden base, short arm, painted black base;40;;EUR;0
 GSP38WBLT;Hercules guitar stand, wood base, short stem, painted black base, AGS plexi holder, limited edition;33;;EUR;0
 GSP38WBR PLUS;Hercules guitar stand, wooden base, short arm, painted red bottom;70;;EUR;0
 GSP38WBW PLUS;Hercules guitar stand, wooden base, short neck, painted dark brown base;36;;EUR;0
 GSP39SB PLUS;Hercules guitar holder, aluminum rail mountable, metal, short arm, AGS holder;12;;EUR;0
-GSP39WB PLUS;Hercules guitar holder, metal, short neck, AGS support;181;;EUR;0
+GSP39WB PLUS;Hercules guitar holder, metal, short neck, AGS support;180;;EUR;0
 GSP39WBLT;Hercules guitar stand, metal, short arm, AGS plexi holder, limited edition;26;;EUR;0
 GSP40B PLUS;Hercules guitar hanger, perforated transparent wall-mount, metal, long arm, AGS;40;;EUR;0
 GSP40HB PLUS;Hercules Guitar Holder, grid transparent wall-mountable, metal, long arm, modified AGS;0;;EUR;0
@@ -4286,7 +4286,7 @@ KIKKG6.0PPRT;Klotz instrument cable, metal Klotz Jack - 6m;0;;EUR;0
 KIKKG6.0PPSW;Klotz instrument cable, metal Klotz jack - 6m;0;;EUR;0
 KIKKG6.0PRBL;Klotz instrument cable, professional metal Klotz Jack - 6m;0;;EUR;0
 KIKKG6.0PRRT;Klotz instrument cable, metal Klotz Jack - 6m;0;;EUR;0
-KIKKG6.0PRSW;Klotz instrument cable, metal Klotz Jack - 6m;2;;EUR;0
+KIKKG6.0PRSW;Klotz instrument cable, metal Klotz Jack - 6m;1;;EUR;0
 KIKKG6.0RRSW;Klotz instrument cable, professional with metal Klotz Jack - 6m;0;;EUR;0
 KIKKG9.0PPBL;Klotz instrument cable, professional metal Klotz Jack - 9m;0;;EUR;0
 KIKKG9.0PPRT;Klotz instrument cable, metal jacks - 9m;0;;EUR;0
@@ -6385,7 +6385,7 @@ MY204RT.050;Klotz balanced patch and microphone cable, high shielding - PVC - 50
 MY204RT.100;Klotz balanced patch and microphone cable, high shielding - PVC - 100m;0;;EUR;0
 MY204RT.200;Klotz patch and microphone cable, high shielding - PVC - 200m;0;;EUR;0
 MY204RT.300;Klotz balanced patch and microphone cable, high shielding - PVC - 300m;0;;EUR;0
-MY204SW;Klotz balanced patch and microphone cable, high shielding - PVC;96;;EUR;0
+MY204SW;Klotz balanced patch and microphone cable, high shielding - PVC;88;;EUR;0
 MY204SW.050;Klotz balanced patch and microphone cable, high shielding - PVC - 50m;0;;EUR;0
 MY204SW.100;Klotz balanced patch and microphone cable, high shielding - PVC - 100m;0;;EUR;0
 MY204SW.200;Klotz balanced patch and microphone cable, high shielding - PVC - 200m;0;;EUR;0
@@ -10570,14 +10570,14 @@ GFW-TRIPODSCRIMB;Gator tripod cover, black, for 3-leg stands;0;;USD;0
 GFW-TRIPODSCRIMW;Gator tripod cover, white;0;;USD;0
 GHELIXFLOOR;Helix Floor Case W/ Wheels;0;;USD;0
 GK-1610;"Gator case ""micro"" for keyboards, controllers, and samplers, 40x25x8 cm";7;;USD;0
-GK-2110;"Gator bag ""micro"" for controllers, 57x29x10 cm";9;;USD;0
+GK-2110;"Gator bag ""micro"" for controllers, 57x29x10 cm";8;;USD;0
 GK-49;Gator case, lightweight EPS foam rigid keyboard case with wheels, for 49-key instruments;1;;USD;0
 GK-61;Gator keyboard case, lightweight EPS foam, rigid with wheels for 61-key instrument;6;;USD;0
 GK-61-SLIM;Gator keyboard case, slim, lightweight, rigid EPS foam with wheels, for 61-key instrument;0;;USD;0
 GK-76;Gator lightweight, EPS foam, rigid keyboard case with wheels, for 76-key instrument;0;;USD;0
 GK-76-SLIM;Gator keyboard case, slim, lightweight, rigid EPS foam, with wheels, for 76-key instrument;0;;USD;0
 GK-88;Gator lightweight, EPS foam, rigid keyboard case with wheels, for 88-key instrument;3;;USD;0
-GK-88 SLIM;Gator keyboard case, slim and lightweight, EPS foam, rigid with wheels, for 88-key instruments;9;;USD;0
+GK-88 SLIM;Gator keyboard case, slim and lightweight, EPS foam, rigid with wheels, for 88-key instruments;8;;USD;0
 GK-88 SLXL;Gator keyboard case, extra long, lightweight, EPS foam rigid, with wheels, for 88-key instrument;0;;USD;0
 GK-88 XL;Gator keyboard case, long, lightweight, EPS foam, rigid with wheels, for 88 keys instrument;0;;USD;0
 GK-LT25W;Gator case, lightweight rigid (EPS) for micro-controllers and laptops;0;;USD;0
@@ -10719,7 +10719,7 @@ GPA-STRETCH-15-W;Gator stretch cover, for 15″ speaker, white;0;;USD;0
 GPA-TOTE10;"Gator speaker tote bag, heavy-duty, fits 10"" speakers like QSC K10, Turbosound iQ10 and Yamaha DRX10";13;;USD;0
 GPA-TOTE12;"Gator speaker carry bag, heavy-duty, compatible with 12"" speakers like QSC K12, Turbosound iQ12";7;;USD;0
 GPA-TOTE15;"Gator speaker tote bag, heavy-duty 15"" fits QSC K15, Turbosound iQ15, and Yamaha DRX15";19;;USD;0
-GPA-TOTE8;"Gator speaker tote bag, heavy duty, fits 8"" speakers like QSC K8, Turbosound iQ8, Yamaha DRX8";2;;USD;0
+GPA-TOTE8;"Gator speaker tote bag, heavy duty, fits 8"" speakers like QSC K8, Turbosound iQ8, Yamaha DRX8";0;;USD;0
 GPT-BL-PWR-CE;Gator GPT-BL-PWR-CE;4;;USD;0
 GPT-BLACK;Gator GPT-BLACK;0;;USD;0
 GPT-PRO;Gator GPT-PRO;2;;USD;0
@@ -10900,7 +10900,7 @@ M12GSC-RED;"Levy's guitar strap, ""Galaxy"" patterned perforated leather, 5cm wi
 M12GSC-TAN;"Levy's guitar strap, ""Galaxy"" patterned punched leather, 5cm wide, 144cm long, tan";0;;USD;0
 M12GSC-WAL;"Levy's guitar strap, ""Galaxy"" patterned perforated leather, 5cm wide, 144cm long, walnut color";0;;USD;0
 M12MM-BLK;Levy's guitar strap, metal wire, 5cm wide, 137cm long, black;1;;USD;0
-M12SPOC-BLK;Levy's guitar strap, punched edge (square), leather, 5cm wide, 144cm long, black;3;;USD;0
+M12SPOC-BLK;Levy's guitar strap, punched edge (square), leather, 5cm wide, 144cm long, black;2;;USD;0
 M12SPOV-BLK;Levy's guitar strap, punched edge (square), polished leather, 5cm wide, 144cm long, black;2;;USD;0
 M12SPOV-BRN;Levy's guitar strap, punched edge (square), polished leather, 5cm wide, 144cm long, brown;0;;USD;0
 M12SPOV-TAN;Levy's guitar strap, punched edge (square), polished leather, 5cm wide, 144cm long, tan;1;;USD;0

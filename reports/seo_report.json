@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-28T15:58:00.072400Z",
+  "timestamp": "2026-11-29T16:00:30.478706Z",
   "site_url": "https://new.all4music.sk",
   "pages": [
     {
@@ -24,11 +24,11 @@
           "h1_texts": [
             "Guitars, basses & drums.Shipped worldwide."
           ],
-          "h2_count": 8
+          "h2_count": 7
         },
         "images": {
-          "total_images": 108,
-          "missing_alt_count": 80
+          "total_images": 98,
+          "missing_alt_count": 78
         },
         "structured_data": {
           "json_ld_count": 0,
@@ -37,7 +37,7 @@
         "page_speed": {
           "total_scripts": 10,
           "async_defer_scripts": 0,
-          "page_size_kb": 90.9,
+          "page_size_kb": 85.1,
           "is_https": true
         }
       },
@@ -48,7 +48,7 @@
         },
         {
           "severity": "warning",
-          "msg": "80 of 108 images missing alt text"
+          "msg": "78 of 98 images missing alt text"
         },
         {
           "severity": "warning",
@@ -82,11 +82,11 @@
           "h1_texts": [
             "Guitars, basses & drums.Shipped worldwide."
           ],
-          "h2_count": 8
+          "h2_count": 7
         },
         "images": {
-          "total_images": 108,
-          "missing_alt_count": 80
+          "total_images": 98,
+          "missing_alt_count": 78
         },
         "structured_data": {
           "json_ld_count": 0,
@@ -95,7 +95,7 @@
         "page_speed": {
           "total_scripts": 10,
           "async_defer_scripts": 0,
-          "page_size_kb": 90.9,
+          "page_size_kb": 85.1,
           "is_https": true
         }
       },
@@ -106,7 +106,7 @@
         },
         {
           "severity": "warning",
-          "msg": "80 of 108 images missing alt text"
+          "msg": "78 of 98 images missing alt text"
         },
         {
           "severity": "warning",

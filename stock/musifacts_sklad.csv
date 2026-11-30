@@ -77,7 +77,7 @@ RBC23SH;Expedition - Semi/Hollow Guitar Case (undefined) [expected 2026-11-20];0
 RBC23SKL;Expedition - Sidekick add on bag, Large (undefined) [expected 2026-11-20];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 RBC23SKS;Expedition - Sidekick add on bag, Small (undefined) [expected 2026-11-20];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 RBC23C3;Expedition - Small Body Acoustic Case (undefined) [expected 2026-11-20];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-CON-MIDI;MIDI Micro Module 5-PIN (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+CON-MIDI;MIDI Micro Module 5-PIN (undefined) [expected 2026-11-26];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 RBX-CM22;RBX - 22" Cymbal Case (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 RBX-ASX;RBX - Alto Sax Case (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 RBX-BP;RBX - Back Pack (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
@@ -125,11 +125,11 @@ MOD-PCON;PowerCon AC Mains Power Connector (undefined) [expected 2026-11-26];0;h
 TQR-L;Quick Release Pedal Plate - Large (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 TQR-S;Quick Release Pedal Plate - Small (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 TQR-LA;Replacement Adhesive Pads - Large (2 pcs) (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-TQR-MA;Replacement Adhesive Pads - Medium (2 pcs) (undefined);3;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+TQR-MA;Replacement Adhesive Pads - Medium (2 pcs) (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 TQR-SA;Replacement Adhesive Pads - Small (2 pcs) (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 SOLO-18-HC;SOLO 18 Flight Case (undefined) [expected 2027-03-31];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 TQR-SOLO;SOLO Mounting Bracket (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-SOLO-18-SC;SOLO-18 Soft Case (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+SOLO-18-SC;SOLO-18 Soft Case (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 MOD-SUMV2;Stereo Sum Module V2 (undefined);3;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 MOD-STUDIO;Studio Re-Amping Module (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 TQR-TRIO;TRIO Mounting Bracket (undefined) [expected 2026-11-26];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
@@ -149,12 +149,12 @@ TRIO-43-SC;TRIO-43 Soft Case (undefined);2;https://codots.app/availability-by-pr
 MOD-XLRFF;XLR Module, Female/Female (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 MOD-XLRMF;XLR Module, Male/Female (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 MOD-XLRMM;XLR Module, Male/Male (undefined) [expected 2026-11-26];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-101008;Atlacoya (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-101013;Atlanero (undefined) [expected 2026-11-25];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-101002;Atlaua (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+101008;Atlacoya (undefined);4;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+101013;Atlanero (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+101002;Atlaua (undefined);3;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 03-BUF-0001;Buffer (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-101010;Chantico (undefined) [expected 2026-11-25];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-101005;Cocomama (undefined) [expected 2026-11-25];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+101010;Chantico (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+101005;Cocomama (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 TKL8710;Concept 2.9 Dreadnought Molded Case (undefined);0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 TKL8710-CSB;Concept 2.9 Dreadnought Molded Case - Slate Blue (undefined);0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 TKL8720;Concept 2.9 Jumbo 6 / 12 String Molded Case (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
@@ -165,8 +165,8 @@ TKL9710-ALX;Concept 3.2 Dreadnought 6/12 String Case - Alumin-X (undefined);1;ht
 03-DAD-0002;Discovery (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 03-BST-0006;Dual Boost, Black (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 03-ECL-0004;Eclipse, Dual-Channel Overdrive/Distortion (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-101007;Ekkeko (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-101004;Huracan (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+101007;Ekkeko (undefined);3;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+101004;Huracan (undefined);3;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 03-JAC-0002;Jack Rabbit, Tremolo (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 03-KOJ-0002;Koji Compressor™, Black (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 03-BST-0003;Koko Boost Pedal (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
@@ -174,11 +174,11 @@ TKL9710-ALX;Concept 3.2 Dreadnought 6/12 String Case - Alumin-X (undefined);1;ht
 TKL8800/LTD;LTD Arch-Top Classical / 00 Hardshell Case (undefined);0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 TKL8801/LTD;LTD Arch-Top Square-Neck Dobro Hardshell Case (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 TKL8836/LTD;LTD Rectangular Jazz Bass Hardshell Case (undefined);0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-101001;Mama Cocha (undefined) [expected 2026-11-25];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-101020;Navajo (undefined) [expected 2026-11-25];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-101009;Oxomoco (undefined) [expected 2026-11-25];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-101003;Pacha Camac (undefined) [expected 2026-11-25];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-101012;Pacha Nero (undefined) [expected 2026-11-25];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+101001;Mama Cocha (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+101020;Navajo (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+101009;Oxomoco (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+101003;Pacha Camac (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+101012;Pacha Nero (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 TKL7900;Performer Classical / 00- Hardshell Case (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 TKL7955;Performer Hollowbody ES-335® Style Hardshell Case (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 TKL7920;Performer Jumbo 6 / 12-String Hardshell Case (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
@@ -195,7 +195,7 @@ TKL7925;Performer Single Cut / LP-Style Hardshell Case (undefined);1;https://cod
 03-SHI-0005;Shiba Drive, Black (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 03-SHI-0006;Shiba Mini Overdrive, Black (undefined) [expected 2027-01-29];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 03-SHI-0002;Shiba ReLoaded, Overdrive (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-101006;Toci (undefined) [expected 2026-11-25];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+101006;Toci (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 VTR-236;Vectra Stealth 2.6 IPX Double Electric Bass Soft Case (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 VTR-136-STH;Vectra Stealth 2.6 IPX Electric Bass Soft Case (undefined);0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 03-WSC-0001;Woodshed Comp, Andy Wood Signature (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
@@ -211,7 +211,7 @@ RV-412-RV30;4x12" Extension Cabinet, Black - RV30 (undefined);1;https://codots.a
 02-B18-0024;Badger 18, Amplifier Head 15W, 230V (undefined);0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 02-B30-0025;Badger 30, Amplifier Head 25W (UK), 240V (undefined);0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 02-B30-0019;Badger 30, Amplifier Head 25W,  Cream, 230V (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-02-B30-0024;Badger 30, Amplifier Head 25W, 230V (undefined);0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+02-B30-0024;Badger 30, Amplifier Head 25W, 230V (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 02-B30-0014;Badger 30, Amplifier Head 25W, Original, 230V (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 02-B35-0025;Badger 35, Amplifier Head 30W (UK), 240V (undefined);0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 02-B35-0024;Badger 35, Amplifier Head 30W, 230V (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
@@ -228,7 +228,7 @@ RV-412-RV30;4x12" Extension Cabinet, Black - RV30 (undefined);1;https://codots.a
 02-BEL-0023;Bella. Hand-Wired Head 44W, 230V (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 RV-G2GD;G2 - Preamp/Overdrive Pedal, Gold (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 RV-G2;G2 - Preamp/Overdrive Pedal, Green (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-RV-G8;G8 - Noise Gate Pedal, Black Sparkle (undefined);3;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+RV-G8;G8 - Noise Gate Pedal, Black Sparkle (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 TKL8851/LTD;LTD Arch-Top A-Style Hardshell Mandolin Case (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 TKL8815/LTD;LTD Arch-Top Dreadnought 6 / 12 String Hardshell Case (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 TKL8855/LTD;LTD Arch-Top Hollowbody 335-Style Hardshell Case (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
@@ -392,8 +392,8 @@ S7R16WB;RUN16: SX Carved Top 7-string, White/Black (undefined);14;https://codots
 04-63P-0006;Pickup. V63+. Single Coil. Middle. Black (undefined) [expected 2027-01-29];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 04-63P-0007;Pickup. V63+. Single Coil. Middle. Parchment (undefined) [expected 2027-01-29];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 04-63P-0008;Pickup. V63+. Single Coil. Middle. White (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-04-63P-0010;Pickup. V63+. Single Coil. Neck. Black (undefined) [expected 2027-01-29];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-04-63P-0011;Pickup. V63+. Single Coil. Neck. Parchment (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+04-63P-0010;Pickup. V63+. Single Coil. Neck. Black (undefined);0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+04-63P-0011;Pickup. V63+. Single Coil. Neck. Parchment (undefined) [expected 2026-12-23];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 04-63P-0012;Pickup. V63+. Single Coil. Neck. White (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 02-S67-0009;SL67 MkII. Hand-Wired Tube Head 50W (UK), 240V (undefined);0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 02-S67-0008;SL67 MkII. Hand-Wired Tube Head 50W, 230V (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
@@ -502,7 +502,7 @@ S7R16WB;RUN16: SX Carved Top 7-string, White/Black (undefined);14;https://codots
 05-SUR-0019;1x12 Cabinet, Black, Gold Grill, No speaker (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 04-VLP-0003;Pickup. V60 LP. Single Coil. Bridge. Parchment (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 04-VLP-0007;Pickup. V60 LP. Single Coil. Middle. Parchment (undefined) [expected 2026-11-30];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-04-VLP-0011;Pickup. V60 LP. Single Coil. Neck. Parchment (undefined) [expected 2026-11-30];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+04-VLP-0011;Pickup. V60 LP. Single Coil. Neck. Parchment (undefined);0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 04-V60-0008;Pickup. V60. Single Coil Pickup. Middle RWRP. White (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 04-V60-0010;Pickup. V60. Single Coil Pickup. Neck. Black (undefined);0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 04-V60-0012;Pickup. V60. Single Coil Pickup. Neck. White (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
@@ -1055,7 +1055,7 @@ RV-212V-CS;2x12" Cabinet 120-watt, Vertical Extension Cabinet - Custom Shop (und
 RV-212VSL-CS;2x12" Extension Cabinet, Vertical Slanted - CS (undefined);0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 RV-212VSL-RV30;2x12" Extension Cabinet, Vertical Slanted, Black, Black Grill - RV30 (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 RV-212VSL-RV90;2x12" Extension Cabinet, Vertical Slanted, Black, RV90 (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-03-BTB-0001;Brighton Treble Booster (undefined) [expected 2027-02-26];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+03-BTB-0001;Brighton Treble Booster (undefined);0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 CST-CEN;Centurio (undefined);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 RV-D25JLBF;D25, 1x12 Combo, Joey Landreth Edition, Limited Edition - Brown Face (undefined);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 RV-G25;G25 - Tube Head (undefined);3;https://codots.app/availability-by-product/buy/musifacts-europe-bv

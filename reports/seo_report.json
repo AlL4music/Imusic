@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T16:00:30.478706Z",
+  "timestamp": "2026-11-30T19:57:26.778373Z",
   "site_url": "https://new.all4music.sk",
   "pages": [
     {
@@ -27,8 +27,8 @@
           "h2_count": 7
         },
         "images": {
-          "total_images": 98,
-          "missing_alt_count": 78
+          "total_images": 35,
+          "missing_alt_count": 29
         },
         "structured_data": {
           "json_ld_count": 0,
@@ -37,7 +37,7 @@
         "page_speed": {
           "total_scripts": 10,
           "async_defer_scripts": 0,
-          "page_size_kb": 85.1,
+          "page_size_kb": 74.8,
           "is_https": true
         }
       },
@@ -48,7 +48,7 @@
         },
         {
           "severity": "warning",
-          "msg": "78 of 98 images missing alt text"
+          "msg": "29 of 35 images missing alt text"
         },
         {
           "severity": "warning",
@@ -85,8 +85,8 @@
           "h2_count": 7
         },
         "images": {
-          "total_images": 98,
-          "missing_alt_count": 78
+          "total_images": 35,
+          "missing_alt_count": 29
         },
         "structured_data": {
           "json_ld_count": 0,
@@ -95,7 +95,7 @@
         "page_speed": {
           "total_scripts": 10,
           "async_defer_scripts": 0,
-          "page_size_kb": 85.1,
+          "page_size_kb": 74.8,
           "is_https": true
         }
       },
@@ -106,7 +106,7 @@
         },
         {
           "severity": "warning",
-          "msg": "78 of 98 images missing alt text"
+          "msg": "29 of 35 images missing alt text"
         },
         {
           "severity": "warning",

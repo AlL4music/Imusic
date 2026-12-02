@@ -1,120 +1,24 @@
 {
-  "timestamp": "2026-11-30T19:57:26.778373Z",
+  "timestamp": "2026-12-02T03:58:58.570042Z",
   "site_url": "https://new.all4music.sk",
   "pages": [
     {
       "url": "https://new.all4music.sk/",
-      "status": 200,
-      "checks": {
-        "meta_tags": {
-          "title": "All4Music.sk | Guitars, Basses & Musical Instruments",
-          "meta_description": "Najväčší výber gitár, basov a hudobných nástrojov na Slovensku. Značky ako Ibanez, Music Man, ESP, Meinl a ďalšie.",
-          "canonical": "https://new.all4music.sk/",
-          "html_lang": "en",
-          "has_viewport": true,
-          "og_title": "All4Music.sk | Guitars, Basses & Musical Instruments",
-          "og_description": "Najväčší výber gitár, basov a hudobných nástrojov na Slovensku. Značky ako Ibanez, Music Man, ESP, Meinl a ďalšie.",
-          "og_image": "https://new.all4music.sk/catalog/view/theme/a4m/img/og-default.jpg"
-        },
-        "hreflang": {
-          "hreflang_tags": []
-        },
-        "headings": {
-          "h1_count": 1,
-          "h1_texts": [
-            "Guitars, basses & drums.Shipped worldwide."
-          ],
-          "h2_count": 7
-        },
-        "images": {
-          "total_images": 35,
-          "missing_alt_count": 29
-        },
-        "structured_data": {
-          "json_ld_count": 0,
-          "json_ld_types": []
-        },
-        "page_speed": {
-          "total_scripts": 10,
-          "async_defer_scripts": 0,
-          "page_size_kb": 74.8,
-          "is_https": true
-        }
-      },
+      "status": "error",
       "issues": [
         {
           "severity": "error",
-          "msg": "No hreflang tags found. Google cannot distinguish SK/EN versions. Add <link rel=\"alternate\" hreflang=\"sk\" href=\"...\"> and hreflang=\"en\" for each page."
-        },
-        {
-          "severity": "warning",
-          "msg": "29 of 35 images missing alt text"
-        },
-        {
-          "severity": "warning",
-          "msg": "No structured data (JSON-LD) found. Add Organization, Product, or BreadcrumbList schema for better Google results."
-        },
-        {
-          "severity": "warning",
-          "msg": "10 render-blocking scripts found. Consider adding async/defer."
+          "msg": "Could not fetch page (status: connection error)"
         }
       ]
     },
     {
       "url": "https://new.all4music.sk/index.php?route=common/home",
-      "status": 200,
-      "checks": {
-        "meta_tags": {
-          "title": "All4Music.sk | Guitars, Basses & Musical Instruments",
-          "meta_description": "Najväčší výber gitár, basov a hudobných nástrojov na Slovensku. Značky ako Ibanez, Music Man, ESP, Meinl a ďalšie.",
-          "canonical": "https://new.all4music.sk/",
-          "html_lang": "en",
-          "has_viewport": true,
-          "og_title": "All4Music.sk | Guitars, Basses & Musical Instruments",
-          "og_description": "Najväčší výber gitár, basov a hudobných nástrojov na Slovensku. Značky ako Ibanez, Music Man, ESP, Meinl a ďalšie.",
-          "og_image": "https://new.all4music.sk/catalog/view/theme/a4m/img/og-default.jpg"
-        },
-        "hreflang": {
-          "hreflang_tags": []
-        },
-        "headings": {
-          "h1_count": 1,
-          "h1_texts": [
-            "Guitars, basses & drums.Shipped worldwide."
-          ],
-          "h2_count": 7
-        },
-        "images": {
-          "total_images": 35,
-          "missing_alt_count": 29
-        },
-        "structured_data": {
-          "json_ld_count": 0,
-          "json_ld_types": []
-        },
-        "page_speed": {
-          "total_scripts": 10,
-          "async_defer_scripts": 0,
-          "page_size_kb": 74.8,
-          "is_https": true
-        }
-      },
+      "status": "error",
       "issues": [
         {
           "severity": "error",
-          "msg": "No hreflang tags found. Google cannot distinguish SK/EN versions. Add <link rel=\"alternate\" hreflang=\"sk\" href=\"...\"> and hreflang=\"en\" for each page."
-        },
-        {
-          "severity": "warning",
-          "msg": "29 of 35 images missing alt text"
-        },
-        {
-          "severity": "warning",
-          "msg": "No structured data (JSON-LD) found. Add Organization, Product, or BreadcrumbList schema for better Google results."
-        },
-        {
-          "severity": "warning",
-          "msg": "10 render-blocking scripts found. Consider adding async/defer."
+          "msg": "Could not fetch page (status: connection error)"
         }
       ]
     },
@@ -164,28 +68,21 @@
     },
     "language_separation": {
       "info": {
-        "language_versions": {
-          "sk": {
-            "url": "https://new.all4music.sk/index.php?route=common/home&language=en-gb",
-            "pattern": "query_param",
-            "html_lang": "en",
-            "title": "All4Music.sk | Guitars, Basses & Musical Instruments"
-          }
-        }
+        "language_versions": {}
       },
       "issues": [
         {
-          "severity": "warning",
-          "msg": "Only one language version detected. Could not find the other language."
+          "severity": "info",
+          "msg": "Could not auto-detect language URL patterns. Check manually."
         }
       ]
     }
   },
   "summary": {
     "errors": 5,
-    "warnings": 8,
-    "info": 1,
+    "warnings": 1,
+    "info": 2,
     "passed": 0,
-    "total_checks": 14
+    "total_checks": 8
   }
 }

@@ -9,5 +9,8 @@
     "name": "Nazov"
   },
   "match_by": "model",
-  "warehouse_id": 2
+  "warehouse_id": 2,
+  "brands": [
+    "Ludwig"
+  ]
 }

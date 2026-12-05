@@ -781,7 +781,7 @@ KRMS20FSGR;KORG MS-20 FS GR;0;https://www.music-park.sk/produkt/analogove-syntez
 KRMS20FSWH;KORG MS-20 FS WH;0;https://www.music-park.sk/produkt/analogove-syntezatory/2081/ms-20-fs-wh
 KRSQSCRCLWH;SEQUENZ RC-L WH;1;https://www.music-park.sk/produkt/obaly/2082/rc-l-wh
 KRSQSCRCLBK;SEQUENZ RC-L BK;0;https://www.music-park.sk/produkt/obaly/2083/rc-l-bk
-KRXE20SP;KORG XE20SP;1;https://www.music-park.sk/produkt/digitalni-piana/2084/xe20sp
+KRXE20SP;KORG XE20SP;0;https://www.music-park.sk/produkt/digitalni-piana/2084/xe20sp
 KRSQSCLARGEMSG;SEQUENZ SC LARGE MSG;0;https://www.music-park.sk/produkt/puzdra-na-klavesy/2085/sc-large-msg
 KRSQSCSBWH;SEQUENZ SB-KORG WH;0;https://www.music-park.sk/produkt/obaly/2086/sb-korg-wh
 KRSQSCSBPK;SEQUENZ SB-KORG PK;0;https://www.music-park.sk/produkt/obaly/2087/sb-korg-pk
@@ -1006,7 +1006,7 @@ VXVX50KB;VOX VX50-KB;5;https://www.music-park.sk/produkt/klavesove-ozvuceni/1053
 KRSQSONICBAR;SEQUENZ SonicBar;0;https://www.music-park.sk/produkt/klavesove-ozvuceni/1054/sonicbar
 KRDS1H;KORG DS-1H;5;https://www.music-park.sk/produkt/klavesove-pedaly/1055/ds-1h
 KREC5;KORG EC5;0;https://www.music-park.sk/produkt/klavesove-pedaly/1056/ec5
-KREXP2;KORG EXP-2;20;https://www.music-park.sk/produkt/klavesove-pedaly/1057/exp-2
+KREXP2;KORG EXP-2;15;https://www.music-park.sk/produkt/klavesove-pedaly/1057/exp-2
 KRPS1;KORG PS-1;20;https://www.music-park.sk/produkt/klavesove-pedaly/1058/ps-1
 KRPS3;KORG PS-3;20;https://www.music-park.sk/produkt/klavesove-pedaly/1059/ps-3
 KRPU2;KORG PU-2;15;https://www.music-park.sk/produkt/klavesove-pedaly/1060/pu-2
@@ -1957,7 +1957,7 @@ VXVFU1;VOX VFU-1 RW;2;https://www.music-park.sk/produkt/ukulele/3037/vfu-1-rw
 KRPAAS2;KORG PaAS MK2;5;https://www.music-park.sk/produkt/klavesove-ozvuceni/3038/paas-mk2
 KRSQSTWGS;SEQUENZ ST-WGS;4;https://www.music-park.sk/produkt/klavesove-stojany/3039/st-wgs
 KRMINILOGUEXDINV;KORG Minilogue XD Inverted;0;https://www.music-park.sk/produkt/digitalni-syntezatory/3040/minilogue-xd-inverted
-VXVALVENERGYFI;VOX Fuel Injector;15;https://www.music-park.sk/produkt/kytarove-efekty/3041/fuel-injector
+VXVALVENERGYFI;VOX Fuel Injector;10;https://www.music-park.sk/produkt/kytarove-efekty/3041/fuel-injector
 VXVALVENERGYPB;VOX Power Burst;15;https://www.music-park.sk/produkt/kytarove-efekty/3042/power-burst
 VXVALVENERGYSI;VOX Smooth Impact;5;https://www.music-park.sk/produkt/kytarove-efekty/3043/smooth-impact
 VXVALVENERGYTS;VOX Tone Sculptor;1;https://www.music-park.sk/produkt/kytarove-efekty/3044/tone-sculptor
@@ -2091,7 +2091,7 @@ QL10.00255;Quik Lok T-20 WH;5;https://www.music-park.sk/produkt/klavesove-stojan
 QL10.00256;Quik Lok BX-8 WH;5;https://www.music-park.sk/produkt/stolicky-a-lavice/3200/bx-8-wh
 GLTI-ACB-S71R20M36;G&L Tribute ASAT Classic Bluesboy Semi-Hollow 3-Tone Sunburst, MP;0;https://www.music-park.sk/produkt/elektricke-kytary/3205/tribute-asat-classic-bluesboy-semi-hollow-3-tone-sunburst-mp
 GLTI-ACB-S71R23R36;G&L Tribute ASAT Classic Bluesboy Semi-Hollow Red Burst, RW;3;https://www.music-park.sk/produkt/elektricke-kytary/3206/tribute-asat-classic-bluesboy-semi-hollow-red-burst-rw
-AGPREBCAM;Aguilar AG Preamp Pedal BCAM;1;https://www.music-park.sk/produkt/baskytarove-efekty/3207/ag-preamp-pedal-bcam
+AGPREBCAM;Aguilar AG Preamp Pedal BCAM;0;https://www.music-park.sk/produkt/baskytarove-efekty/3207/ag-preamp-pedal-bcam
 AGAMPLUGTH;Aguilar amPlug3 Tone Hammer;20;https://www.music-park.sk/produkt/baskytarove-efekty/3208/amplug3-tone-hammer
 GLTI-ASP-175R59R46;G&L Tribute ASAT Special Antique Sunburst, RW;0;https://www.music-park.sk/produkt/elektricke-kytary/3209/tribute-asat-special-antique-sunburst-rw
 GLTI-LGY-171R20R36;G&L Tribute Legacy 3-Tone Sunburst, RW;0;https://www.music-park.sk/produkt/elektricke-kytary/3210/tribute-legacy-3-tone-sunburst-rw

@@ -666,7 +666,7 @@ BULK230LU10;Proel cable, balanced black 10m, 6.3mm S5CPRO stereo jack plug and X
 BULK230LU2;Proel balanced cable P, 2m black, 6.3mm S5CPRO stereo jack and XLR 3MVPRO, HPC225 cable;0;;EUR;0
 BULK230LU3;Proel audio cable, 3m black, 6.3mm S5CPRO stereo jack plug and XLR 3MVPRO, HPC225 cable;0;;EUR;0
 BULK230LU5;Proel audio cable, 5m black with 6.3mm stereo jack plug and XLR HPC225 cable;14;;EUR;0
-BULK250LU05;Proel microphone cable, 0.5 m black, XLR 3FVPRO and XLR 3MVPRO, HPC225 cable with strain relief;30;;EUR;0
+BULK250LU05;Proel microphone cable, 0.5 m black, XLR 3FVPRO and XLR 3MVPRO, HPC225 cable with strain relief;28;;EUR;0
 BULK250LU1;Proel microphone cable, 1 m black, XLR 3FVPRO and XLR 3MVPRO, HPC225 cable with strain relief;14;;EUR;0
 BULK250LU10;Proel microphone cable, 10 m black, XLR 3FVPRO and XLR 3MVPRO, HPC225 cable with strain relief;0;;EUR;0
 BULK250LU15;Proel microphone cable, 15 m black, XLR 3FVPRO and XLR 3MVPRO, HPC225 cable with strain relief;10;;EUR;0
@@ -1207,7 +1207,7 @@ Cover PR:O 12, PR:O 12 D, PR:O 112 FD2;HK Audio protective cover, for PR:O 12, P
 Cover PR:O 15 XD and PR:O 115 XD2;HK Audio cover, PR:O 15 XD and PR:O 115 XD2 speaker;4;;EUR;0
 Cover PR:O 15, PR:O 15 D, PR:O 115 FD2;HK Audio protective cover, for PR:O 15, PR:O 15 D and PRO: 115 FD2 speakers;14;;EUR;0
 Cover PR:O 18 Sub, Sub A, PR:O 118 SubD2;HK Audio cover, for PR:O 18 Sub, PR:O 18 Sub A and PR:O 118 Sub D2 speakers;5;;EUR;0
-Cover SONAR 110 Xi;HK Audio cover, for SONAR 110 Xi speaker;4;;EUR;0
+Cover SONAR 110 Xi;HK Audio cover, for SONAR 110 Xi speaker;2;;EUR;0
 Cover SONAR 112 Xi;HK Audio cover, for SONAR 112 Xi speaker;8;;EUR;0
 Cover SONAR 115 Sub D;HK Audio cover, for SONAR 115 Sub D speaker;1;;EUR;0
 Cover SONAR 115 Xi;HK Audio cover, for SONAR 115 Xi speaker;5;;EUR;0
@@ -1731,7 +1731,7 @@ DS536B;Hercules stand for baritone and alto/tenor saxophone;1;;EUR;0
 DS537B;Hercules stand, double wind instrument for alto and tenor saxophone;5;;EUR;0
 DS538B;Hercules wind instrument stand, 5 instruments, for alto/tenor saxophone, soprano saxophone, flute/cl;5;;EUR;0
 DS543BB;Hercules wind instrument stand, for flute, clarinet, and piccolo;6;;EUR;0
-DS550BB;Hercules brass instrument stand, for horn (French horn) + case;3;;EUR;0
+DS550BB;Hercules brass instrument stand, for horn (French horn) + case;2;;EUR;0
 DS551B;Hercules instrument stand, for sousaphone;0;;EUR;0
 DS552B;Hercules instrument stand tuba, for baritone horn;0;;EUR;0
 DS553B;Hercules instrument stand pad, for tuba and baritone;2;;EUR;0
@@ -1783,7 +1783,7 @@ DX MSK;Dexibell plexi cover, for J7 and L3 organ;0;;EUR;0
 DX SP1;Dexibell sustain pedal, compatible with VIVO piano;0;;EUR;0
 DX STDL3;Dexibell piano stand for CLASSICO L3, black;0;;EUR;0
 DX SUBL3;Dexibell subwoofer for CLASSICO L3, without signal cable, black;0;;EUR;0
-DZ10;Rotosound electric guitar strings set, 10-60 Dark Zone nickel;20;;EUR;0
+DZ10;Rotosound electric guitar strings set, 10-60 Dark Zone nickel;19;;EUR;0
 EB 10 eye bolt, M10 x 30 mm black;HK Audio accessory, professional eye bolt, M10, black;0;;EUR;0
 EB 10 eye bolt, M10 x 30 mm silver;HK Audio accessory, professional eye bolt, M10, silver;0;;EUR;0
 EB 8 eye bolt, M8 x 17 mm black;HK Audio accessory, professional eye bolt, M8, black;0;;EUR;0
@@ -2755,12 +2755,12 @@ GS525B PLUS;Hercules guitar stand, for five guitars with wheels;1;;EUR;0
 GS526B PLUS;Hercules guitar stand, two-tier, for six guitars, modified AGS holder;3;;EUR;0
 GSB001;Hercules guitar stand case: GS412B, GS414B, GS415B, GS422B, GS432B, GS455B, GS405B;0;;EUR;0
 GSP38WB PLUS;Hercules guitar stand, wooden base, short arm, natural wood color;36;;EUR;0
-GSP38WBK PLUS;Hercules guitar stand, wooden base, short arm, painted black base;35;;EUR;0
+GSP38WBK PLUS;Hercules guitar stand, wooden base, short arm, painted black base;34;;EUR;0
 GSP38WBLT;Hercules guitar stand, wood base, short stem, painted black base, AGS plexi holder, limited edition;33;;EUR;0
 GSP38WBR PLUS;Hercules guitar stand, wooden base, short arm, painted red bottom;70;;EUR;0
 GSP38WBW PLUS;Hercules guitar stand, wooden base, short neck, painted dark brown base;36;;EUR;0
 GSP39SB PLUS;Hercules guitar holder, aluminum rail mountable, metal, short arm, AGS holder;12;;EUR;0
-GSP39WB PLUS;Hercules guitar holder, metal, short neck, AGS support;179;;EUR;0
+GSP39WB PLUS;Hercules guitar holder, metal, short neck, AGS support;178;;EUR;0
 GSP39WBLT;Hercules guitar stand, metal, short arm, AGS plexi holder, limited edition;26;;EUR;0
 GSP40B PLUS;Hercules guitar hanger, perforated transparent wall-mount, metal, long arm, AGS;40;;EUR;0
 GSP40HB PLUS;Hercules Guitar Holder, grid transparent wall-mountable, metal, long arm, modified AGS;0;;EUR;0
@@ -5162,7 +5162,7 @@ L84SXSPMMF3000;Klotz 8 x 4.0 mm² speaker cable eXtreme PVC speakON 8p female/ma
 L84SXSPMMF3500;Klotz speaker cable 8x4.0 mm², eXtreme PVC speakON 8p female/male with metal cover - 35m;0;;EUR;0
 LA-GPP0300;Klotz guitar cable, LaGrange supreme - 3m;0;;EUR;0
 LA-GPP0450;Klotz guitar cable, LaGrange supreme - 4.5m;0;;EUR;0
-LA-GPP0600;Klotz instrument cable, LaGrange supreme - 6m;1;;EUR;0
+LA-GPP0600;Klotz instrument cable, LaGrange supreme - 6m;0;;EUR;0
 LA-GPP0900;Klotz guitar cable, LaGrange supreme - 9m;0;;EUR;0
 LA-GPR0300;Klotz LaGrange supreme guitar cable, 3m;0;;EUR;0
 LA-GPR0450;Klotz guitar cable, LaGrange supreme - 4.5m;2;;EUR;0
@@ -10529,7 +10529,7 @@ GBE-AC-BASS;Gator gig bag for acoustic bass guitar, 10 mm padding;5;;USD;0
 GBE-BASS;Gator economy gig bag for bass guitar, 10 mm thick padding;43;;USD;0
 GBE-CLASSIC;Gator Economy soft case for classical guitar, 10 mm thick padding;76;;USD;0
 GBE-DREAD;Gator guitar gig bag, economy for dreadnought acoustic guitar, 10 mm padding;77;;USD;0
-GBE-ELECT;Gator economy gig bag for electric guitar, 10 mm thick padding;47;;USD;0
+GBE-ELECT;Gator economy gig bag for electric guitar, 10 mm thick padding;46;;USD;0
 GBE-EXTREME-1;Gator case, economy soft case for unique electric guitar shapes (Flying V, Explorer), 10 mm padding;15;;USD;0
 GBE-JMASTER;Gator gig bag for Jazzmaster style electric guitar, 10mm padding;0;;USD;0
 GBE-MINI-ACOU;Gator guitar case, Economy soft case for mini acoustic guitar, 10mm padding;17;;USD;0
@@ -11384,7 +11384,7 @@ RB 20507 B;RockBag Hollowbody Guitar Gig Bag, Water-resistant, Padded, Black;2;;
 RB 20508 B;RockBag Classical Guitar Gig Bag, water-resistant RokTex®, 20mm padding;60;;USD;0
 RB 20509 B;RockBag Acoustic Guitar Gig Bag, water-resistant, 20 mm padding, ergonomic design;45;;USD;0
 RB 20515 B;RockBag Electric Bass Gig Bag, water-resistant, padded, multiple pockets;93;;USD;0
-RB 20516 B;RockBag Electric Guitar Gig Bag, Water-Resistant, 10mm Padding, Black;193;;USD;0
+RB 20516 B;RockBag Electric Guitar Gig Bag, Water-Resistant, 10mm Padding, Black;192;;USD;0
 RB 20518 B;RockBag Classical Guitar Gig Bag, Water-Resistant, 10mm Padding, Black;233;;USD;0
 RB 20518 B/PLUS;RockBag Classical Guitar Gig Bag, Water-resistant RokTex, Foam Padding, Black;0;;USD;0
 RB 20519 B;RockBag Acoustic Guitar Gig Bag, water-resistant RokTex®, padded, black;167;;USD;0
@@ -12036,7 +12036,7 @@ TS12SCOVER;Alto Pro cover, case, for Alto Pro TS12S speaker;21;;USD;0
 TS12SXEU;"Alto Pro active speaker, sub, 2500 W peak, 12"", 130 dBSPL, 38Hz-110Hz, digital, DSP";12;;USD;0
 TS15SCOVER;Alto Pro cover, case, for Alto Pro TS15S speakers;5;;USD;0
 TS15SXEU;"Alto Pro active speaker, sub, 2500 W peak, 15"", 132 dBSPL, 31Hz-123Hz, digital, DSP";3;;USD;0
-TS18SCOVER;Alto Pro cover, case, for Alto Pro TS18S speaker;9;;USD;0
+TS18SCOVER;Alto Pro cover, case, for Alto Pro TS18S speaker;7;;USD;0
 TS18SXEU;"Alto Pro active speaker, sub, 2500 W peak, 18"", 137 dBSPL, 27Hz-111Hz, digital, DSP";12;;USD;0
 TS408COVER;Alto Pro cover, case, for Alto Pro TS408 speaker;10;;USD;0
 TS408XEU;"Alto Pro active speaker, 2000 W, 8""+1"", DSP, Bluetooth 5.0, TWS, App";17;;USD;0

@@ -45,19 +45,8 @@ jobs:
             fi
           }
 
-          run "Music Meyer (SOAP API)"   node music_meyer.js
-          run "Sound Service Labs"        node sound_service.js
-          run "3DMX"                      python -u 3dmx.py
+          # 2026-12-06: everything else runs on the hub (run_all.sh, 3x a day). Only Alexim stays here - alexim.cz blocks the hub IP.
           run "Alexim"                    python -u Alexim.py
-          run "Eprodance"                 python -u eprodance.py
-          run "iMusic Network"            python -u imusic.py
-          run "Kytary"                    python -u kytary.py
-          # Music Park moved to local PC scheduled task (run_and_push.py) - site blocks GH Actions IPs since ~Aug 2026, runner wasted ~1.5h/day finding 0 products
-          # run "Music Park"                python -u musicpark.py
-          run "Muziker"                   python -u muziker.py
-          # run "PMC"                     python -u pmc.py   # 2026-10-11: runs on the home server only (qty from music-city.cz cache)
-          run "Music Trade"               python -u musictrade.py
-          run "Rockster"                  python -u rockster.py
 
           if [ ${#FAILED[@]} -gt 0 ]; then
             echo ""
@@ -74,22 +63,12 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add stock/*.csv
+          git add stock/alexim_sklad.csv
 
           if git diff --staged --quiet; then
             echo "Ziadne zmeny v CSV suboroch."
           else
-            git commit -m "Auto-update: $(date +'%Y-%m-%d %H:%M')"
-            git pull --rebase origin main
+            git commit -m "Auto-update (Alexim): $(date +'%Y-%m-%d %H:%M')"
+            git pull --rebase --autostash origin main
             git push origin main
           fi
-
-      - name: Trigger DB Import (both shops)
-        if: always()
-        env:
-          CRON_TRIGGER_KEY: ${{ secrets.CRON_TRIGGER_KEY }}
-        run: |
-          echo "=== Waiting 60s for GitHub CDN cache ==="
-          sleep 60
-          echo "=== Triggering cron feed import ==="
-          curl -s "https://all4music.sk/cron_feed_import.php?key=${CRON_TRIGGER_KEY}"

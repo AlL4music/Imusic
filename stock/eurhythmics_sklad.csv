@@ -332,7 +332,7 @@ APM65;Proel microphone gooseneck, stand mountable, 30cm, 5/8-inch thread;0;;EUR;
 APM74;Proel microphone adapter, metal, for 4 microphones, T-bar;0;;EUR;0
 APOP50;Proel microphone pop filter, 270 mm gooseneck;0;;EUR;0
 AS-EX10300;Klotz headphone extension cable, mini Jack plug 3.5 mm to mini Jack socket 3.5 mm - 3m;0;;EUR;0
-AS-EX20300;Klotz headphone extension cable, jack plug 6.35 mm - jack plug 6.35 mm - 3m;1;;EUR;0
+AS-EX20300;Klotz headphone extension cable, jack plug 6.35 mm - jack plug 6.35 mm - 3m;0;;EUR;0
 AS-EX20600;Klotz headphone extension cable, 6.35 mm jack plug - 6.35 mm jack plug - 6m;3;;EUR;0
 AS-EX30300;Klotz headphone extension cable, mini jack 3.5 mm - jack socket 6.35 mm - 3m;2;;EUR;0
 AS-EX30600;Klotz headphone extension cable, 3.5 mm mini jack plug - 6.35 mm jack socket - 6m;0;;EUR;0
@@ -634,7 +634,7 @@ BULK100LU10;Proel instrument cable, 10 m 2x6.3 mm mono jack plug, nickel-plated 
 BULK100LU2;Proel instrument cable, 2 m, 2x6.3 mm S4CPRO mono jack plug, nickel-plated housing, HPC115 cable;0;;EUR;0
 BULK100LU3;Proel instrument cable 3 m 2x6.3 mm S4CPRO mono jack plug, nickel-plated metal housing, HPC115 cable;0;;EUR;0
 BULK100LU5;Proel instrument cable, 5 m 2x6.3 mm mono jack plug, nickel-plated metal housing, HPC115 cable;8;;EUR;0
-BULK100LU6;Proel instrument cable, 6 m 2x6.3 mm S4CPRO mono jack plug, nickel-plated housing, HPC115 cable;6;;EUR;0
+BULK100LU6;Proel instrument cable, 6 m 2x6.3 mm S4CPRO mono jack plug, nickel-plated housing, HPC115 cable;4;;EUR;0
 BULK120LU3;Proel instrument cable, 3 m 6.3 mm S4CPRO mono jack plug and 6.3 mm S4RCS mono right-angle jack plug;0;;EUR;0
 BULK120LU5;Proel instrument cable, 5 m 6.3 mm S4CPRO mono jack plug and 6.3 mm S4RCS mono right-angle jack plug;20;;EUR;0
 BULK120LU6;Proel instrument cable, 6m 6.3mm S4CPRO mono jack plug and 6.3mm S4RCS mono angled jack plug;8;;EUR;0
@@ -643,7 +643,7 @@ BULK130LU03;Proel instrument cable, 0.3 m 2x6.3 mm mono angled jack plug, nickel
 BULK130LU05;Proel instrument cable, 0.5 m 2x6.3 mm right-angle jack plug, nickel-plated, HPC115;0;;EUR;0
 BULK130LU1;Proel instrument cable, 1 m 2x6.3 mm S4RCS mono right-angle jack plug, nickel-plated housing, HPC115;0;;EUR;0
 BULK130LU2;Proel instrument cable 2 m 2x6.3 mm S4RCS mono right-angle jack plug, nickel-plated housing, HPC115;0;;EUR;0
-BULK140LU1;Proel balanced cable 1 m black, 2x 6.3 mm S5CPRO stereo jack plugs metal connectors;5;;EUR;0
+BULK140LU1;Proel balanced cable 1 m black, 2x 6.3 mm S5CPRO stereo jack plugs metal connectors;4;;EUR;0
 BULK140LU2;Proel balanced cable 2 m black, 2x 6.3 mm S5CPRO stereo jack plug with metal connectors;16;;EUR;0
 BULK140LU3;Proel balanced cable 3 m black, 2x 6.3 mm S5CPRO stereo jack plug with metal connectors;0;;EUR;0
 BULK200LU10;Proel unbalanced cable M, 10m black, 6.3mm S4CPRO mono jack plug and XLR 3FVPRO, HPC225 cable;0;;EUR;0
@@ -1488,7 +1488,7 @@ DC9V-5;Klotz DC 9V extension cable, 2.5m;0;;EUR;0
 DFP;HK Audio mounting set, 2 pcs M20 threaded speaker stand for LINEAR 5 LTS / LTS A;0;;EUR;0
 DG107B;Hercules tabletop podcast microphone/camera stand, adjustable at 3 points;7;;EUR;0
 DG137B;Hercules multifunctional holder, for microphone or other stand-mounted devices;14;;EUR;0
-DG207B;"Hercules phone holder, 4.7""- 6.9"" screen size";20;;EUR;0
+DG207B;"Hercules phone holder, 4.7""- 6.9"" screen size";19;;EUR;0
 DG307B;"Hercules phone and tablet holder, 4-point grip, 6.1""-13"" screen size";0;;EUR;0
 DG307BFS1;Hercules DG307BFS1;0;;EUR;0
 DG307BTS2;Hercules DG307BTS2;9;;EUR;0
@@ -1719,7 +1719,7 @@ DS461B;Hercules wind instrument stand for flute, TraveLite 175 mm high, weight: 
 DS501B;Hercules wind instrument peg stand, for trumpet, cornet;0;;EUR;0
 DS503B;Hercules stand, peg holder for soprano saxophone;2;;EUR;0
 DS504B;Hercules wind instrument peg, for piccolo;36;;EUR;0
-DS510BB;Hercules wind instrument stand, for trumpet/cornet + case;4;;EUR;0
+DS510BB;Hercules wind instrument stand, for trumpet/cornet + case;0;;EUR;0
 DS513BB;Hercules stand for 3 instruments (trumpet, cornett, and horn) + case;6;;EUR;0
 DS520B;Hercules instrument stand, for trombone;27;;EUR;0
 DS530BB;Hercules saxophone stand, alto/tenor + case;10;;EUR;0
@@ -1735,10 +1735,10 @@ DS550BB;Hercules brass instrument stand, for horn (French horn) + case;2;;EUR;0
 DS551B;Hercules instrument stand, for sousaphone;0;;EUR;0
 DS552B;Hercules instrument stand tuba, for baritone horn;0;;EUR;0
 DS553B;Hercules instrument stand pad, for tuba and baritone;2;;EUR;0
-DS561B;Hercules stand, bass clarinet and bassoon holder;1;;EUR;0
+DS561B;Hercules stand, bass clarinet and bassoon holder;0;;EUR;0
 DS571BB;Hercules violin/viola stand, with case;8;;EUR;0
-DS580B;Hercules cello stand, secure support, adjustable height;5;;EUR;0
-DS590B;Hercules double bass stand, sturdy and adjustable;1;;EUR;0
+DS580B;Hercules cello stand, secure support, adjustable height;4;;EUR;0
+DS590B;Hercules double bass stand, sturdy and adjustable;0;;EUR;0
 DS602B;Hercules stand, clarinet and flute holder;1;;EUR;0
 DS630BB;Hercules saxophone stand, with automatic grip lock small+ case;6;;EUR;0
 DS640BB;Hercules telescopic flute/clarinet stand;7;;EUR;0
@@ -2755,7 +2755,7 @@ GS525B PLUS;Hercules guitar stand, for five guitars with wheels;1;;EUR;0
 GS526B PLUS;Hercules guitar stand, two-tier, for six guitars, modified AGS holder;3;;EUR;0
 GSB001;Hercules guitar stand case: GS412B, GS414B, GS415B, GS422B, GS432B, GS455B, GS405B;0;;EUR;0
 GSP38WB PLUS;Hercules guitar stand, wooden base, short arm, natural wood color;36;;EUR;0
-GSP38WBK PLUS;Hercules guitar stand, wooden base, short arm, painted black base;34;;EUR;0
+GSP38WBK PLUS;Hercules guitar stand, wooden base, short arm, painted black base;33;;EUR;0
 GSP38WBLT;Hercules guitar stand, wood base, short stem, painted black base, AGS plexi holder, limited edition;33;;EUR;0
 GSP38WBR PLUS;Hercules guitar stand, wooden base, short arm, painted red bottom;70;;EUR;0
 GSP38WBW PLUS;Hercules guitar stand, wooden base, short neck, painted dark brown base;36;;EUR;0
@@ -6356,7 +6356,7 @@ MS401B PLUS;Hercules MS401B PLUS;12;;EUR;0
 MS432B;Hercules Microphone Stand, 2 in 1 boom 875-1475mm, EZ Glide, 3 legs, fixed 780mm quick-clamp boom;16;;EUR;0
 MS434B;Hercules microphone stand, height: 970 mm - 1680 mm, 3 in 1 boom, 3 legs, fixed 780mm quick clamp;2;;EUR;0
 MS520BPRO;Hercules MS520BPRO;5;;EUR;0
-MS523BPRO;Hercules MS523BPRO;8;;EUR;0
+MS523BPRO;Hercules MS523BPRO;7;;EUR;0
 MS531B;Hercules microphone stand, 2 in 1 boom 1145-1680mm, EZ Glide, 3 legs, fixed 780mm quick clamp boom;8;;EUR;0
 MS532B;Hercules microphone stand, 2 in 1 boom 1145-1680 mm, EZ Glide, 3 legs, fixed 780mm quick clamp boom;3;;EUR;0
 MS533B;Hercules microphone stand, hideaway boom 1070-2400 mm, EZ Glide, 3 legs, fixed 780mm quick clamp arm;9;;EUR;0
@@ -8220,7 +8220,7 @@ RS995LDG;Rotosound bass guitar string set, PSD, stainless steel, 45 65 85 105 13
 RS99LDG;Rotosound bass guitar string set, PSD, stainless steel, 45 65 85 105;0;;EUR;0
 RSM100BK;Proel microphone stand black, h: 950-1600 mm, boom: 750 mm;0;;EUR;0
 RSM170;Proel microphone stand, chrome height: 950-1500 mm, boom: 750 mm;9;;EUR;0
-RSM180;Proel microphone stand, black h: 950-1500 mm, boom: 750 mm;36;;EUR;0
+RSM180;Proel microphone stand, black h: 950-1500 mm, boom: 750 mm;35;;EUR;0
 RSM181;Proel microphone stand, black, height: 500-850 mm;0;;EUR;0
 RSM195BK;Proel microphone stand, height: 975-1580 mm, boom: 820 mm, black;0;;EUR;0
 RSM200BK;Proel microphone stand black, height: 950-1600 mm, boom: 565 mm-860 mm;0;;EUR;0
@@ -8653,7 +8653,7 @@ SM55;Rotosound bass guitar string set, steel wrap, 40 60 80 100;6;;EUR;0
 SM66;Rotosound bass guitar string set, stainless steel, hybrid, 40 60 80 100;9;;EUR;0
 SM665;Rotosound bass guitar string set, stainless steel, 5 strings, 40 60 80 100 125;5;;EUR;0
 SM666;Rotosound bass guitar string set, stainless steel, 6 strings, 30 40 60 80 100 125;6;;EUR;0
-SM66N;Rotosound bass guitar string set, nickel, 40 60 80 100;9;;EUR;0
+SM66N;Rotosound bass guitar string set, nickel, 40 60 80 100;8;;EUR;0
 SM77;Rotosound bass guitar string set, monel, ground wound, hybrid, 40 60 80 100;7;;EUR;0
 SMY414K-015;Klotz stereo microphone Y-cable, XLR 5p female - 2 x XLR 3p male Klotz connectors - 1.5m;0;;EUR;0
 SMY414K-030;Klotz SMY stereo microphone Y-cable XLR 5p female - 2 x XLR 3p male Klotz connectors - 3m;0;;EUR;0
@@ -10241,7 +10241,7 @@ BPF560T608;RF Venue RF bandpass filter, 560-608MHz;0;;USD;0
 BRH440M-LC;SHURE broadcast headset, double-sided, closed, headphones + microphone, wireless!;1;;USD;1
 BT51A;Yealink Bluetooth Dongle, USB-A, plug-and-play;0;;USD;0
 BT51C;Yealink Bluetooth Dongle, USB-C Port, High-Performance Wireless Connectivity;0;;USD;0
-BTTOTALMK2;Alto Pro wireless audio receiver, stereo link, Bluetooth 5.0;21;;USD;0
+BTTOTALMK2;Alto Pro wireless audio receiver, stereo link, Bluetooth 5.0;20;;USD;0
 BTULTIMATE;Alto Pro wireless audio receiver, stereo link, True Stereo, BT 5.0;34;;USD;0
 BUSKERCOVER;Alto Pro BUSKERCOVER;0;;USD;0
 BUSKERXEU;Alto Pro portable, battery-powered speaker, 2 mic/line inputs, effects and bluetooth connectivity;19;;USD;0
@@ -10410,7 +10410,7 @@ FRFR108MK2XEUK;"HeadRush active speaker, 2000 W, 8""+1.4"", 126 dB SPL, biamp, d
 FRFR112MK2XEUK;"HeadRush active speaker, 2500 W, 12""+1.4"", 128 dB SPL, biamp, digital, Bluetooth";15;;USD;0
 FRFR12CABXEU;"HeadRush active speaker, 2000 W, 8""+1.4"", 126 dB SPL, biamp, digital, Bluetooth";0;;USD;0
 FRFR8CABXEU;"HeadRush active speaker, 2000 W, 8""+1.4"", 126 dB SPL, biamp, digital, Bluetooth";3;;USD;0
-FRFRGOXEU;"HeadRush active speaker, 2500 W, 12""+1.4"", 128 dB SPL, biamp, digital, Bluetooth";8;;USD;0
+FRFRGOXEU;"HeadRush active speaker, 2500 W, 12""+1.4"", 128 dB SPL, biamp, digital, Bluetooth";7;;USD;0
 G-12;SHURE gooseneck tube, 30 cm microphone arm;0;;USD;0
 G-18;"SHURE corrugated tube 45 cm, 5/8"" threads on both ends, chrome-plated";0;;USD;0
 G-CLUB BAKPAK-LG;"Gator G-Club backpack (max 27"") for laptop, DJ midi controller and headphones, for traveling DJs";0;;USD;0
@@ -10480,7 +10480,7 @@ G-MULTIFX-2411;Gator bag for effect pedals, for multi-effects, 61x28 cm;4;;USD;0
 G-PA TRANSPORT-LG;Gator case for portable PA systems, Fender, Yamaha, Behringer etc.;0;;USD;0
 G-PA TRANSPORT-SM;Gator case, portable PA systems (Fender, Roland, Samson, Yamaha, etc.);0;;USD;0
 G-PAR 64LED4;Gator case, lightweight for 4 PAR 64 LED lights, with wheels, dividers, and retractable handle;0;;USD;0
-G-PG ACOUSTIC;Gator Pro-Go series, acoustic guitar bag, wool interior, removable straps;6;;USD;0
+G-PG ACOUSTIC;Gator Pro-Go series, acoustic guitar bag, wool interior, removable straps;5;;USD;0
 G-PG BASS;Gator Pro-Go series, bass guitar bag, wool interior, removable straps;10;;USD;0
 G-PG BASS 2X;Gator bass guitar bag, Pro-Go series, holds two, fleece interior, removable straps;8;;USD;0
 G-PG CLASSIC;Gator guitar bag, Pro-Go series, wool interior, removable straps;3;;USD;0
@@ -10805,7 +10805,7 @@ GTSA-MIX222506;"Gator hard plastic case for mixer or accessories, TSA latches, 2
 GTSA-MIX222508;"Gator hard molded plastic case for mixers or accessories, with TSA locks, 22""x25""x8""";0;;USD;0
 GU-EVA-3519-3;Gator storage case, extra large Eva;0;;USD;0
 GW-335-BROWN;Gator guitar case, deluxe wood case for 335 style hollow body electric guitars;0;;USD;0
-GW-BASS;Gator deluxe wooden hard case, for bass guitar;2;;USD;0
+GW-BASS;Gator deluxe wooden hard case, for bass guitar;1;;USD;0
 GW-CLASSIC;Gator case, deluxe wooden hard case for classical guitar;6;;USD;0
 GW-DREAD;Gator deluxe hard case, dreadnought acoustic guitar;8;;USD;0
 GW-ELECT-VIN;Gator deluxe wood hard case for electric guitar, brown vintage cover;0;;USD;0
@@ -11436,7 +11436,7 @@ RBO B 2.0 DUO B;RockBoard Pedalboard, lightweight aluminum, fits 3-5 pedals, inc
 RBO B 2.1 DUO B;RockBoard Pedalboard, lightweight aluminum, fits 4-7 pedals, includes gig bag;0;;USD;0
 RBO B 2.1 DUO C;RockBoard Pedalboard with flight case, lightweight aluminum, holds 4-7 pedals;13;;USD;0
 RBO B 2.2 DUO B;RockBoard Pedalboard, lightweight, robust aluminum, fits 5-9 pedals, includes gig bag;0;;USD;0
-RBO B 2.3 DUO B;RockBoard Pedalboard, accommodates 7-11 pedals, includes gig bag, lightweight aluminum;3;;USD;0
+RBO B 2.3 DUO B;RockBoard Pedalboard, accommodates 7-11 pedals, includes gig bag, lightweight aluminum;2;;USD;0
 RBO B 2.3 DUO C;RockBoard Pedalboard with Flight Case, Aluminum, 7-11 Pedals Capacity;10;;USD;0
 RBO B 3.0 TRES B;RockBoard Pedalboard, lightweight aluminum, gig bag, 5-10 pedals;0;;USD;0
 RBO B 3.0 TRES C;RockBoard Pedalboard with Flight Case, lightweight aluminum, non-slip feet;8;;USD;0
@@ -12039,7 +12039,7 @@ TS15SXEU;"Alto Pro active speaker, sub, 2500 W peak, 15"", 132 dBSPL, 31Hz-123Hz
 TS18SCOVER;Alto Pro cover, case, for Alto Pro TS18S speaker;7;;USD;0
 TS18SXEU;"Alto Pro active speaker, sub, 2500 W peak, 18"", 137 dBSPL, 27Hz-111Hz, digital, DSP";12;;USD;0
 TS408COVER;Alto Pro cover, case, for Alto Pro TS408 speaker;10;;USD;0
-TS408XEU;"Alto Pro active speaker, 2000 W, 8""+1"", DSP, Bluetooth 5.0, TWS, App";17;;USD;0
+TS408XEU;"Alto Pro active speaker, 2000 W, 8""+1"", DSP, Bluetooth 5.0, TWS, App";16;;USD;0
 TS410COVER;Alto Pro cover, case for Alto Pro TS410 speaker;30;;USD;0
 TS410XEU;"Alto Pro active speaker, 2000 W, 10""+1"", DSP, Bluetooth 5.0, TWS, App";2;;USD;0
 TS412COVER;Alto Pro cover, case, for Alto Pro TS412 speakers;0;;USD;0
@@ -12047,7 +12047,7 @@ TS412XEU;"Alto Pro active speaker, 2500 W, 12""+1"", DSP, Bluetooth 5.0, TWS, Ap
 TS415COVER;Alto Pro cover, case, for Alto Pro TS415 speaker;0;;USD;0
 TS415XEU;"Alto Pro active loudspeaker, 2500W, 15""+1"", DSP, Bluetooth 5.0, TWS, App";27;;USD;0
 TURBOMESHKITXEUK;Alesis electronic drum set, 120 sounds, 7 triggers, dual-zone snare, mesh pads;8;;USD;0
-TURBOPROXEUK;Alesis electronic drum set, 120 sounds, 7 triggers, dual-zone snare, mesh pads;9;;USD;0
+TURBOPROXEUK;Alesis electronic drum set, 120 sounds, 7 triggers, dual-zone snare, mesh pads;8;;USD;0
 TV-Clip Mount;Yealink TV-Top Mount Kit, compatible with UVC40, MeetingBar A20, MeetingEye 400;0;;USD;0
 TX12SXEU;Alto Pro TX12SXEU;8;;USD;0
 TX18SXEU;Alto Pro TX18SXEU;21;;USD;0

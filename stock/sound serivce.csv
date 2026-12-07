@@ -57,7 +57,7 @@
 20007529,Markbass,"[B-Stock] Markbass Standard 102 HF - 8 Ohm 2 x 10"" Bass Cabinet",0,,8033829130551,"2027-03-06 00:00:00",0
 10007536,Markbass,"Markbass Standard 108 HR 8 x 10"" Bass Cabinet",0,"",8033829130735,"2027-03-06 00:00:00",0
 20007536,Markbass,"[B-Stock] Markbass Standard 108 HR 8 x 10"" Bass Cabinet",0,,8033829130735,"2027-03-06 00:00:00",0
-10009297,Markbass,Markbass Nano Mark II Bass Amplifier,0,"",8033829133408,,1
+10009297,Markbass,Markbass Nano Mark II Bass Amplifier,1,"",8033829133408,,1
 20009297,Markbass,[B-Stock] Markbass Nano Mark II Bass Amplifier,0,,8033829133408,,1
 10010208,Markbass,Markbass Little Mark 58R Head 300W Bass Head,1,"",8059307421881,,0
 20010208,Markbass,[B-Stock] Markbass Little Mark 58R Head 300W Bass Head,0,,8059307421881,,0
@@ -71,8 +71,8 @@
 20010218,Markbass,"[B-Stock] Markbass MB58R 122 Energy - 4 Ohm 2x12"" Neodym Cabinet 4 Ohm 2x12"" Neodym 800W Bass Cabinet",0,,8059307421959,,0
 10010230,Markbass,"Markbass MB58R 151 Pure - 8 Ohm 1x15"" Neodym Cabinet 8 Ohm 1x15"" Neodym 400W Bass Cabinet",1,"",8059307422048,,0
 20010230,Markbass,"[B-Stock] Markbass MB58R 151 Pure - 8 Ohm 1x15"" Neodym Cabinet 8 Ohm 1x15"" Neodym 400W Bass Cabinet",0,,8059307422048,,0
-10010231,Markbass,"Markbass MB58R 102 P - 8 Ohm 2x10"" Ceramic Cabinet 8 Ohm 2x10"" Ceramic 300W Bass Cabinet",0,"",8059307422055,"2026-12-08 00:00:00",0
-20010231,Markbass,"[B-Stock] Markbass MB58R 102 P - 8 Ohm 2x10"" Ceramic Cabinet 8 Ohm 2x10"" Ceramic 300W Bass Cabinet",0,,8059307422055,"2026-12-08 00:00:00",0
+10010231,Markbass,"Markbass MB58R 102 P - 8 Ohm 2x10"" Ceramic Cabinet 8 Ohm 2x10"" Ceramic 300W Bass Cabinet",1,"",8059307422055,,0
+20010231,Markbass,"[B-Stock] Markbass MB58R 102 P - 8 Ohm 2x10"" Ceramic Cabinet 8 Ohm 2x10"" Ceramic 300W Bass Cabinet",0,,8059307422055,,0
 10010236,Markbass,"Markbass MB58R 104 P - 4 Ohm 4x10"" Ceramic Cabinet 4 Ohm 4x10"" Ceramic 600W Bass Cabinet",1,"",8059307422086,,0
 20010236,Markbass,"[B-Stock] Markbass MB58R 104 P - 4 Ohm 4x10"" Ceramic Cabinet 4 Ohm 4x10"" Ceramic 600W Bass Cabinet",0,,8059307422086,,0
 10010242,Markbass,"Markbass MB58R CMD 121 Pure 1x12"" Neodym Combo 1x12"" Neodym 500W Bass Cabinet with LM MB58R",0,"",8059307422154,"2027-03-06 00:00:00",0
@@ -125,16 +125,16 @@
 20010241,Markbass,"[B-Stock] Markbass MB58R CMD 102 Pure 2x10"" Neodym Combo 2x10"" Neodym 500W Bass Cabinet with LM MB58R",0,,8059307422147,,0
 10010247,Markbass,"Markbass MB58R CMD 151 P 1x15"" Ceramic Combo 1x15"" Ceramic 300W Bass Cabinet",1,"",8059307422215,,0
 20010247,Markbass,"[B-Stock] Markbass MB58R CMD 151 P 1x15"" Ceramic Combo 1x15"" Ceramic 300W Bass Cabinet",0,,8059307422215,,0
-10010209,Markbass,"Markbass MB58R 102 Energy - 8 Ohm 2x10"" Neodym Cabinet 8 Ohm 2x10"" Neodym 400W Bass Cabinet",0,"",8059307421898,"2026-12-08 00:00:00",0
-20010209,Markbass,"[B-Stock] Markbass MB58R 102 Energy - 8 Ohm 2x10"" Neodym Cabinet 8 Ohm 2x10"" Neodym 400W Bass Cabinet",0,,8059307421898,"2026-12-08 00:00:00",0
+10010209,Markbass,"Markbass MB58R 102 Energy - 8 Ohm 2x10"" Neodym Cabinet 8 Ohm 2x10"" Neodym 400W Bass Cabinet",1,"",8059307421898,,0
+20010209,Markbass,"[B-Stock] Markbass MB58R 102 Energy - 8 Ohm 2x10"" Neodym Cabinet 8 Ohm 2x10"" Neodym 400W Bass Cabinet",0,,8059307421898,,0
 10010212,Markbass,"Markbass MB58R 102 XL Energy - 4 Ohm 2x10"" Neodym Cabinet 4 Ohm 2x10"" Neodym 400W XL Bass Cabinet",1,"",8059307422598,,0
 20010212,Markbass,"[B-Stock] Markbass MB58R 102 XL Energy - 4 Ohm 2x10"" Neodym Cabinet 4 Ohm 2x10"" Neodym 400W XL Bass Cabinet",0,,8059307422598,,0
 10010220,Markbass,"Markbass MB58R 102 Pure - 8 Ohm 2x10"" Neodym Cabinet 8 Ohm 2x10"" Neodym 400W Bass Cabinet",1,"",8059307421973,,0
 20010220,Markbass,"[B-Stock] Markbass MB58R 102 Pure - 8 Ohm 2x10"" Neodym Cabinet 8 Ohm 2x10"" Neodym 400W Bass Cabinet",0,,8059307421973,,0
 10010221,Markbass,"Markbass MB58R 102 Pure - 4 Ohm 2x10"" Neodym Cabinet 4 Ohm 2x10"" Neodym 400W Bass Cabinet",1,"",8059307421980,,0
 20010221,Markbass,"[B-Stock] Markbass MB58R 102 Pure - 4 Ohm 2x10"" Neodym Cabinet 4 Ohm 2x10"" Neodym 400W Bass Cabinet",0,,8059307421980,,0
-10010227,Markbass,"Markbass MB58R 121 Pure - 8 Ohm 1x12"" Neodym Cabinet 8 Ohm 1x12"" Neodym 400W Bass Cabinet",0,"",8059307422017,"2026-12-08 00:00:00",0
-20010227,Markbass,"[B-Stock] Markbass MB58R 121 Pure - 8 Ohm 1x12"" Neodym Cabinet 8 Ohm 1x12"" Neodym 400W Bass Cabinet",0,,8059307422017,"2026-12-08 00:00:00",0
+10010227,Markbass,"Markbass MB58R 121 Pure - 8 Ohm 1x12"" Neodym Cabinet 8 Ohm 1x12"" Neodym 400W Bass Cabinet",1,"",8059307422017,,0
+20010227,Markbass,"[B-Stock] Markbass MB58R 121 Pure - 8 Ohm 1x12"" Neodym Cabinet 8 Ohm 1x12"" Neodym 400W Bass Cabinet",0,,8059307422017,,0
 10010229,Markbass,"Markbass MB58R 122 Pure - 4 Ohm 2x12"" Neodym Cabinet 4 Ohm 2x12"" Neodym 800W Bass Cabinet",1,"",8059307422031,,0
 20010229,Markbass,"[B-Stock] Markbass MB58R 122 Pure - 4 Ohm 2x12"" Neodym Cabinet 4 Ohm 2x12"" Neodym 800W Bass Cabinet",0,,8059307422031,,0
 10010232,Markbass,"Markbass MB58R 102 P - 4 Ohm 2x10"" Ceramic Cabinet 4 Ohm 2x10"" Ceramic 300W Bass Cabinet",0,"",8059307422062,"2027-01-10 00:00:00",0
@@ -541,8 +541,8 @@
 20000438,DiMarzio,[B-Stock] DiMarzio DP 104FCR Super 2,0,,663334003392,"2027-03-06 00:00:00",0
 10000451,DiMarzio,DiMarzio DP 215FBK EVO 2 Bridge,0,"",663334025097,"2027-02-28 00:00:00",0
 20000451,DiMarzio,[B-Stock] DiMarzio DP 215FBK EVO 2 Bridge,0,,663334025097,"2027-02-28 00:00:00",0
-10000457,DiMarzio,DiMarzio DP 210CR P 90 Tone Zone,1,"",663334023925,,0
-20000457,DiMarzio,[B-Stock] DiMarzio DP 210CR P 90 Tone Zone,0,,663334023925,,0
+10000457,DiMarzio,DiMarzio DP 210CR P 90 Tone Zone,0,"",663334023925,"2026-12-26 00:00:00",0
+20000457,DiMarzio,[B-Stock] DiMarzio DP 210CR P 90 Tone Zone,0,,663334023925,"2026-12-26 00:00:00",0
 10000468,DiMarzio,DiMarzio DP 211CR EJ Custom Neck,0,"",663334024038,"2027-03-06 00:00:00",0
 20000468,DiMarzio,[B-Stock] DiMarzio DP 211CR EJ Custom Neck,0,,663334024038,"2027-03-06 00:00:00",0
 10000475,DiMarzio,DiMarzio DP 416BK Area 61,1,"",663334026902,,0
@@ -563,8 +563,8 @@
 20000520,DiMarzio,[B-Stock] DiMarzio DP 223BK PAF Bridge,0,,663334029620,,0
 10000521,DiMarzio,DiMarzio DP 175BK True Velvet Neck,1,"",663334029538,,0
 20000521,DiMarzio,[B-Stock] DiMarzio DP 175BK True Velvet Neck,0,,663334029538,,0
-10000522,DiMarzio,DiMarzio DP 175W True Velvet Neck,1,"",663334029569,,0
-20000522,DiMarzio,[B-Stock] DiMarzio DP 175W True Velvet Neck,0,,663334029569,,0
+10000522,DiMarzio,DiMarzio DP 175W True Velvet Neck,0,"",663334029569,"2027-03-07 00:00:00",0
+20000522,DiMarzio,[B-Stock] DiMarzio DP 175W True Velvet Neck,0,,663334029569,"2027-03-07 00:00:00",0
 10000535,DiMarzio,DiMarzio DP 223CR PAF Bridge,1,"",663334029637,,0
 20000535,DiMarzio,[B-Stock] DiMarzio DP 223CR PAF Bridge,0,,663334029637,,0
 10000542,DiMarzio,DiMarzio DP 421BK Area Hot T Bridge,0,"",663334033207,"2026-12-28 00:00:00",0
@@ -615,8 +615,8 @@
 20000268,DiMarzio,[B-Stock] DiMarzio DP 101CR Dual Sound,0,,663334002289,"2027-03-06 00:00:00",0
 10000272,DiMarzio,DiMarzio DP 102CR X2N Universal Spacing,0,"",663334002715,"2027-01-28 00:00:00",0
 20000272,DiMarzio,[B-Stock] DiMarzio DP 102CR X2N Universal Spacing,0,,663334002715,"2027-01-28 00:00:00",0
-10000278,DiMarzio,DiMarzio DP 104BK Super 2,0,"",663334003224,"2026-12-26 00:00:00",0
-20000278,DiMarzio,[B-Stock] DiMarzio DP 104BK Super 2,0,,663334003224,"2026-12-26 00:00:00",0
+10000278,DiMarzio,DiMarzio DP 104BK Super 2,0,"",663334003224,"2027-02-28 00:00:00",0
+20000278,DiMarzio,[B-Stock] DiMarzio DP 104BK Super 2,0,,663334003224,"2027-02-28 00:00:00",0
 10000300,DiMarzio,DiMarzio DP 153BK The Fred,0,"",663334006409,"2027-03-06 00:00:00",0
 20000300,DiMarzio,[B-Stock] DiMarzio DP 153BK The Fred,0,,663334006409,"2027-03-06 00:00:00",0
 10000303,DiMarzio,DiMarzio DP 155BK The Tone Zone,1,"",663334006836,,0
@@ -651,8 +651,8 @@
 20000375,DiMarzio,[B-Stock] DiMarzio DP 158FBC Evolution Neck,0,,663334007734,"2027-03-06 00:00:00",0
 10000378,DiMarzio,DiMarzio DP 160FBC Norton,0,"",663334008540,"2027-03-06 00:00:00",0
 20000378,DiMarzio,[B-Stock] DiMarzio DP 160FBC Norton,0,,663334008540,"2027-03-06 00:00:00",0
-10000384,DiMarzio,DiMarzio DP 188BK Pro Track,0,"",663334010796,"2026-12-26 00:00:00",0
-20000384,DiMarzio,[B-Stock] DiMarzio DP 188BK Pro Track,0,,663334010796,"2026-12-26 00:00:00",0
+10000384,DiMarzio,DiMarzio DP 188BK Pro Track,0,"",663334010796,"2027-03-07 00:00:00",0
+20000384,DiMarzio,[B-Stock] DiMarzio DP 188BK Pro Track,0,,663334010796,"2027-03-07 00:00:00",0
 10000385,DiMarzio,DiMarzio DP 188W Pro Track,0,"",663334010871,"2026-12-10 00:00:00",0
 20000385,DiMarzio,[B-Stock] DiMarzio DP 188W Pro Track,0,,663334010871,"2026-12-10 00:00:00",0
 10000386,DiMarzio,DiMarzio DP 165BK The Breed Neck,0,"",663334009288,"2027-01-28 00:00:00",0
@@ -793,8 +793,8 @@
 20000191,DiMarzio,[B-Stock] DiMarzio DP 158FV Evolution Neck,0,,663334007901,"2027-03-06 00:00:00",0
 10000261,DiMarzio,DiMarzio DP 100BC Super Distortion,1,"",663334001794,,0
 20000261,DiMarzio,[B-Stock] DiMarzio DP 100BC Super Distortion,0,,663334001794,,0
-10000263,DiMarzio,DiMarzio DP 100CR Super Distortion,1,"",663334001879,,0
-20000263,DiMarzio,[B-Stock] DiMarzio DP 100CR Super Distortion,0,,663334001879,,0
+10000263,DiMarzio,DiMarzio DP 100CR Super Distortion,0,"",663334001879,"2026-12-26 00:00:00",0
+20000263,DiMarzio,[B-Stock] DiMarzio DP 100CR Super Distortion,0,,663334001879,"2026-12-26 00:00:00",0
 10000269,DiMarzio,DiMarzio DP 101FBK Dual Sound,0,"",663334002326,"2027-03-06 00:00:00",0
 20000269,DiMarzio,[B-Stock] DiMarzio DP 101FBK Dual Sound,0,,663334002326,"2027-03-06 00:00:00",0
 10000287,DiMarzio,DiMarzio DP 122BK Model P-Bass,1,"",663334004719,,0
@@ -1227,8 +1227,8 @@
 20001375,DiMarzio,[B-Stock] DiMarzio DP 207FCM D Sonic Custom,0,,,"2027-03-06 00:00:00",0
 10001394,DiMarzio,DiMarzio DP 159FBKRD Evolution Bridge,0,"",,"2027-03-06 00:00:00",0
 20001394,DiMarzio,[B-Stock] DiMarzio DP 159FBKRD Evolution Bridge,0,,,"2027-03-06 00:00:00",0
-10001402,DiMarzio,DiMarzio DP 184CR The Chopper,0,"",663334010482,"2027-02-28 00:00:00",0
-20001402,DiMarzio,[B-Stock] DiMarzio DP 184CR The Chopper,0,,663334010482,"2027-02-28 00:00:00",0
+10001402,DiMarzio,DiMarzio DP 184CR The Chopper,0,"",663334010482,"2027-03-07 00:00:00",0
+20001402,DiMarzio,[B-Stock] DiMarzio DP 184CR The Chopper,0,,663334010482,"2027-03-07 00:00:00",0
 10001424,DiMarzio,DiMarzio DP 151GN PAF Pro,0,"",663334005914,"2027-03-06 00:00:00",0
 20001424,DiMarzio,[B-Stock] DiMarzio DP 151GN PAF Pro,0,,663334005914,"2027-03-06 00:00:00",0
 10001442,DiMarzio,DiMarzio DP 186BL The Cruiser Neck,0,"",,"2027-03-06 00:00:00",0
@@ -1237,8 +1237,8 @@
 20000190,DiMarzio,[B-Stock] DiMarzio DP 158FRD Evolution Neck,0,,663334007888,"2027-03-06 00:00:00",0
 10000265,DiMarzio,DiMarzio DP 100FCR Super Distortion,0,"",663334001985,"2026-12-10 00:00:00",0
 20000265,DiMarzio,[B-Stock] DiMarzio DP 100FCR Super Distortion,0,,663334001985,"2026-12-10 00:00:00",0
-10000266,DiMarzio,DiMarzio DP 101BC Dual Sound,0,"",663334002203,"2027-03-06 00:00:00",0
-20000266,DiMarzio,[B-Stock] DiMarzio DP 101BC Dual Sound,0,,663334002203,"2027-03-06 00:00:00",0
+10000266,DiMarzio,DiMarzio DP 101BC Dual Sound,0,"",663334002203,"2027-03-07 00:00:00",0
+20000266,DiMarzio,[B-Stock] DiMarzio DP 101BC Dual Sound,0,,663334002203,"2027-03-07 00:00:00",0
 10000275,DiMarzio,DiMarzio DP 103CR PAF,0,"",663334002920,"2026-12-26 00:00:00",0
 20000275,DiMarzio,[B-Stock] DiMarzio DP 103CR PAF,0,,663334002920,"2026-12-26 00:00:00",0
 10000283,DiMarzio,DiMarzio DP 116W HS-2,1,"",663334004443,,0
@@ -1305,8 +1305,8 @@
 20000462,DiMarzio,[B-Stock] DiMarzio DP 213FBC PAF Joe,0,,663334024168,"2027-03-06 00:00:00",0
 10000463,DiMarzio,DiMarzio DP 207FBC D Sonic,0,"",663334023024,"2027-03-06 00:00:00",0
 20000463,DiMarzio,[B-Stock] DiMarzio DP 207FBC D Sonic,0,,663334023024,"2027-03-06 00:00:00",0
-10000465,DiMarzio,DiMarzio DP 148CR Ultra Jazz Bridge cream,0,"",663334024397,"2027-03-06 00:00:00",0
-20000465,DiMarzio,[B-Stock] DiMarzio DP 148CR Ultra Jazz Bridge cream,0,,663334024397,"2027-03-06 00:00:00",0
+10000465,DiMarzio,DiMarzio DP 148CR Ultra Jazz Bridge cream,0,"",663334024397,"2027-03-07 00:00:00",0
+20000465,DiMarzio,[B-Stock] DiMarzio DP 148CR Ultra Jazz Bridge cream,0,,663334024397,"2027-03-07 00:00:00",0
 10000472,DiMarzio,DiMarzio DP 704BC Evolution 7,0,"",663334021372,"2027-03-06 00:00:00",0
 20000472,DiMarzio,[B-Stock] DiMarzio DP 704BC Evolution 7,0,,663334021372,"2027-03-06 00:00:00",0
 10000473,DiMarzio,DiMarzio DP 216BK Mo Joe,1,"",663334026612,,0
@@ -1433,8 +1433,8 @@
 20001536,DiMarzio,[B-Stock] DiMarzio DP 159FBKGN Evolution Bridge,0,,,"2027-03-06 00:00:00",0
 10001546,DiMarzio,DiMarzio DP 222GN D Activator-X Bridge green,0,"",,"2027-03-06 00:00:00",0
 20001546,DiMarzio,[B-Stock] DiMarzio DP 222GN D Activator-X Bridge green,0,,,"2027-03-06 00:00:00",0
-10001584,DiMarzio,DiMarzio DP 420AW Virtual Solo,0,"",663334029415,"2027-02-28 00:00:00",0
-20001584,DiMarzio,[B-Stock] DiMarzio DP 420AW Virtual Solo,0,,663334029415,"2027-02-28 00:00:00",0
+10001584,DiMarzio,DiMarzio DP 420AW Virtual Solo,0,"",663334029415,"2027-03-07 00:00:00",0
+20001584,DiMarzio,[B-Stock] DiMarzio DP 420AW Virtual Solo,0,,663334029415,"2027-03-07 00:00:00",0
 10001595,DiMarzio,DiMarzio DP 219W+BK D Activator Neck w. BK polep.,0,"",,"2027-03-06 00:00:00",0
 20001595,DiMarzio,[B-Stock] DiMarzio DP 219W+BK D Activator Neck w. BK polep.,0,,,"2027-03-06 00:00:00",0
 10001604,DiMarzio,DiMarzio DP 110GN FS-1,0,"",663334004009,"2027-03-06 00:00:00",0
@@ -3745,8 +3745,8 @@
 20007173,DiMarzio,[B-Stock] DiMarzio DP 268FY Dark Matter 2 Bridge F-Spaced/Yellow,0,,663334180307,"2027-03-06 00:00:00",0
 10007178,DiMarzio,DiMarzio DP 756KK+N Illuminator 7 Neck Black Metal Cover/Nickel Pole Pieces,1,"",663334042292,,0
 20007178,DiMarzio,[B-Stock] DiMarzio DP 756KK+N Illuminator 7 Neck Black Metal Cover/Nickel Pole Pieces,0,,663334042292,,0
-10007181,DiMarzio,DiMarzio DP 296GB RELENTLESS Middle Black Metal Cover,1,"",663334171725,,0
-20007181,DiMarzio,[B-Stock] DiMarzio DP 296GB RELENTLESS Middle Black Metal Cover,0,,663334171725,,0
+10007181,DiMarzio,DiMarzio DP 296GB RELENTLESS Middle Black Metal Cover,0,"",663334171725,"2026-12-28 00:00:00",0
+20007181,DiMarzio,[B-Stock] DiMarzio DP 296GB RELENTLESS Middle Black Metal Cover,0,,663334171725,"2026-12-28 00:00:00",0
 10007312,DiMarzio,DiMarzio DP 180PK Air Norton S Pink,0,"",663334183360,"2027-03-06 00:00:00",0
 20007312,DiMarzio,[B-Stock] DiMarzio DP 180PK Air Norton S Pink,0,,663334183360,"2027-03-06 00:00:00",0
 10007350,DiMarzio,DiMarzio DP 177BK True Velvet T Neck Black Metal Cover,0,"",663334040670,"2027-03-06 00:00:00",0
@@ -3883,8 +3883,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20007182,DiMarzio,[B-Stock] DiMarzio DP 296G RELENTLESS Middle Gold Cover,0,,663334171732,"2027-03-06 00:00:00",0
 10007246,DiMarzio,DiMarzio DP 285FBK+G IGNO Bridge,0,"",663334166004,"2027-03-06 00:00:00",0
 20007246,DiMarzio,[B-Stock] DiMarzio DP 285FBK+G IGNO Bridge,0,,663334166004,"2027-03-06 00:00:00",0
-10007270,DiMarzio,DiMarzio DP 287FSGW UtoPIA Neck F-Spaced White,1,"",663334171091,,0
-20007270,DiMarzio,[B-Stock] DiMarzio DP 287FSGW UtoPIA Neck F-Spaced White,0,,663334171091,,0
+10007270,DiMarzio,DiMarzio DP 287FSGW UtoPIA Neck F-Spaced White,0,"",663334171091,"2027-03-07 00:00:00",0
+20007270,DiMarzio,[B-Stock] DiMarzio DP 287FSGW UtoPIA Neck F-Spaced White,0,,663334171091,"2027-03-07 00:00:00",0
 10007285,DiMarzio,DiMarzio DP 427W+N Sugar Chakra White/Nickel Pole Pieces,0,"",663334173545,"2027-02-04 00:00:00",0
 20007285,DiMarzio,[B-Stock] DiMarzio DP 427W+N Sugar Chakra White/Nickel Pole Pieces,0,,663334173545,"2027-02-04 00:00:00",0
 10007314,DiMarzio,DiMarzio DP 103KK+N PAF® 36th Anniversary Neck Black Metal Cover/Nickel Pole Pieces,0,"",663334003156,"2027-03-06 00:00:00",0
@@ -21559,8 +21559,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20021504,DiMarzio,"[B-Stock] DiMarzio DP 381V+G Fast Track T Purple, Gold Pole Pieces",0,,,"2027-03-06 00:00:00",0
 10021506,DiMarzio,"DiMarzio DP 381W+G Fast Track T White, Gold Pole Pieces",0,"",,"2027-03-06 00:00:00",0
 20021506,DiMarzio,"[B-Stock] DiMarzio DP 381W+G Fast Track T White, Gold Pole Pieces",0,,,"2027-03-06 00:00:00",0
-10021510,DiMarzio,DiMarzio DP 384AW The Chopper T Bridge Aged White,0,"",663334199453,"2027-03-06 00:00:00",0
-20021510,DiMarzio,[B-Stock] DiMarzio DP 384AW The Chopper T Bridge Aged White,0,,663334199453,"2027-03-06 00:00:00",0
+10021510,DiMarzio,DiMarzio DP 384AW The Chopper T Bridge Aged White,0,"",663334199453,"2027-03-07 00:00:00",0
+20021510,DiMarzio,[B-Stock] DiMarzio DP 384AW The Chopper T Bridge Aged White,0,,663334199453,"2027-03-07 00:00:00",0
 10021532,DiMarzio,"DiMarzio DP 384PK+G The Chopper T Bridge Pink, Gold Pole Pieces",0,"",,"2027-03-06 00:00:00",0
 20021532,DiMarzio,"[B-Stock] DiMarzio DP 384PK+G The Chopper T Bridge Pink, Gold Pole Pieces",0,,,"2027-03-06 00:00:00",0
 10021533,DiMarzio,"DiMarzio DP 384PK+N The Chopper T Bridge Pink, Nickel Pole Pieces",0,"",,"2027-03-06 00:00:00",0
@@ -24095,8 +24095,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20001476,DiMarzio,[B-Stock] DiMarzio DD 2200BK Nylon ClipLock Strap Black,0,,663334000018,,0
 10001477,DiMarzio,DiMarzio DD 2200BL Nylon ClipLock Strap Blue,1,"",663334000025,,0
 20001477,DiMarzio,[B-Stock] DiMarzio DD 2200BL Nylon ClipLock Strap Blue,0,,663334000025,,0
-10001481,DiMarzio,DiMarzio DD 2200PK Nylon ClipLock Strap Neon Pink,1,"",663334000100,,0
-20001481,DiMarzio,[B-Stock] DiMarzio DD 2200PK Nylon ClipLock Strap Neon Pink,0,,663334000100,,0
+10001481,DiMarzio,DiMarzio DD 2200PK Nylon ClipLock Strap Neon Pink,0,"",663334000100,"2027-01-28 00:00:00",0
+20001481,DiMarzio,[B-Stock] DiMarzio DD 2200PK Nylon ClipLock Strap Neon Pink,0,,663334000100,"2027-01-28 00:00:00",0
 10001486,DiMarzio,DiMarzio DD 2200CBK Cotton ClipLock Strap Black,0,"",663334000032,"2026-12-26 00:00:00",0
 20001486,DiMarzio,[B-Stock] DiMarzio DD 2200CBK Cotton ClipLock Strap Black,0,,663334000032,"2026-12-26 00:00:00",0
 10001489,DiMarzio,DiMarzio DD 3100BK Cordura with Leather Ends Black,0,"",663334026650,"2027-03-06 00:00:00",0
@@ -24879,8 +24879,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20000918,DiMarzio,"[B-Stock] DiMarzio GH 1000BK Screws for Gibson®-style, Black, Set/24",0,,663334016798,"2027-03-06 00:00:00",0
 10001082,DiMarzio,DiMarzio 033CAPH Capacitor .033 microfarad,1,"",663334030503,,1
 20001082,DiMarzio,[B-Stock] DiMarzio 033CAPH Capacitor .033 microfarad,0,,663334030503,,1
-10001155,DiMarzio,DiMarzio DM 2001PK Strat® Pickup Cover Pink - Set of 3,0,"",663334000988,"2027-03-06 00:00:00",0
-20001155,DiMarzio,[B-Stock] DiMarzio DM 2001PK Strat® Pickup Cover Pink - Set of 3,0,,663334000988,"2027-03-06 00:00:00",0
+10001155,DiMarzio,DiMarzio DM 2001PK Strat® Pickup Cover Pink - Set of 3,0,"",663334000988,"2027-03-07 00:00:00",0
+20001155,DiMarzio,[B-Stock] DiMarzio DM 2001PK Strat® Pickup Cover Pink - Set of 3,0,,663334000988,"2027-03-07 00:00:00",0
 10001215,DiMarzio,DiMarzio DM 2001Y Strat® Pickup Cover Yellow - Set of 3,0,"",663334001022,"2027-03-06 00:00:00",0
 20001215,DiMarzio,[B-Stock] DiMarzio DM 2001Y Strat® Pickup Cover Yellow - Set of 3,0,,663334001022,"2027-03-06 00:00:00",0
 10001218,DiMarzio,DiMarzio DM 1301GN Mounting Ring Bridge Green,0,"",663334000834,"2027-03-06 00:00:00",0
@@ -24905,8 +24905,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20001216,DiMarzio,[B-Stock] DiMarzio DM 2002MG Fast Track™ PU Cover Mint Green - Set/3,0,,663334024373,,0
 10001217,DiMarzio,DiMarzio GG 1600BK Humbucking Pickup Cover Black,0,"",663334037335,"2026-12-10 00:00:00",0
 20001217,DiMarzio,[B-Stock] DiMarzio GG 1600BK Humbucking Pickup Cover Black,0,,663334037335,"2026-12-10 00:00:00",0
-10001325,DiMarzio,DiMarzio DM 2001W Strat® Pickup Covers White - Set of 3,1,"",663334001015,,0
-20001325,DiMarzio,[B-Stock] DiMarzio DM 2001W Strat® Pickup Covers White - Set of 3,0,,663334001015,,0
+10001325,DiMarzio,DiMarzio DM 2001W Strat® Pickup Covers White - Set of 3,0,"",663334001015,"2027-03-07 00:00:00",0
+20001325,DiMarzio,[B-Stock] DiMarzio DM 2001W Strat® Pickup Covers White - Set of 3,0,,663334001015,"2027-03-07 00:00:00",0
 10001330,DiMarzio,DiMarzio DM 2002W Fast Track™ Pickup Cover White - Set of 3,0,"",663334001107,"2027-03-06 00:00:00",0
 20001330,DiMarzio,[B-Stock] DiMarzio DM 2002W Fast Track™ Pickup Cover White - Set of 3,0,,663334001107,"2027-03-06 00:00:00",0
 10001517,DiMarzio,"DiMarzio FH 1100 Neck Plate Screws, Set of 4, Nickel",0,"",663334016347,"2027-03-06 00:00:00",0
@@ -25325,8 +25325,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20002677,LTD,[B-Stock] LTD AS-1FR BLKAQSB ALEX SKOLNICK SIGNATURE Incl. Case BLACK AQUA SUNBURST,0,,799493255188,,1
 10002679,LTD,LTD BB-600 BARITONE STBLKSBS BEN BURNLEY - Incl. Case SEE THRU BLACK SUNBURST SATIN,1,"",799493255393,,0
 20002679,LTD,[B-Stock] LTD BB-600 BARITONE STBLKSBS BEN BURNLEY - Incl. Case SEE THRU BLACK SUNBURST SATIN,0,,799493255393,,0
-10002697,LTD,LTD KH-202 BLK KIRK HAMMETT SIGNATURE BLACK,0,"",840248009829,"2027-01-25 00:00:00",0
-20002697,LTD,[B-Stock] LTD KH-202 BLK KIRK HAMMETT SIGNATURE BLACK,0,,840248009829,"2027-01-25 00:00:00",0
+10002697,LTD,LTD KH-202 BLK KIRK HAMMETT SIGNATURE BLACK,0,"",840248009829,"2026-12-28 00:00:00",0
+20002697,LTD,[B-Stock] LTD KH-202 BLK KIRK HAMMETT SIGNATURE BLACK,0,,840248009829,"2026-12-28 00:00:00",0
 10002723,LTD,LTD SNAKEBYTE SW JAMES HETFIELD - Incl. Case SNOW WHITE,0,"",840248016063,"2026-12-29 00:00:00",0
 20002723,LTD,[B-Stock] LTD SNAKEBYTE SW JAMES HETFIELD - Incl. Case SNOW WHITE,0,,840248016063,"2026-12-29 00:00:00",0
 10002724,LTD,LTD SNAKEBYTE SW LH JAMES HETFIELD - Incl. Case SNOW WHITE - LEFTHAND,0,"",840248026086,"2027-01-28 00:00:00",0
@@ -25543,8 +25543,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20007848,LTD,[B-Stock] LTD EC-1000 BLUNFD LH BLUE NATURAL FADE LEFTHAND EC Series Guitars,0,,799493272734,,1
 10007873,LTD,LTD MH-1000 EVERTUNE SW EVERTUNE SNOW WHITE MH Series Guitars,0,"",799493273342,,1
 20007873,LTD,[B-Stock] LTD MH-1000 EVERTUNE SW EVERTUNE SNOW WHITE MH Series Guitars,0,,799493273342,,1
-10007899,E-II,E-II HORIZON FR-II TESB Tiger Eye Sunburst,0,"",799493254778,"2027-04-28 00:00:00",0
-20007899,E-II,[B-Stock] E-II HORIZON FR-II TESB Tiger Eye Sunburst,0,,799493254778,"2027-04-28 00:00:00",0
+10007899,E-II,E-II HORIZON FR-II TESB Tiger Eye Sunburst,0,"",799493254778,"2026-12-28 00:00:00",0
+20007899,E-II,[B-Stock] E-II HORIZON FR-II TESB Tiger Eye Sunburst,0,,799493254778,"2026-12-28 00:00:00",0
 10007900,E-II,E-II HORIZON NT-II STBCSB See Thru Black Cherry Sunburst,0,"",799493275094,"2027-10-28 00:00:00",0
 20007900,E-II,[B-Stock] E-II HORIZON NT-II STBCSB See Thru Black Cherry Sunburst,0,,799493275094,"2027-10-28 00:00:00",0
 10007901,E-II,E-II M-II 7B BARITONE EVERTUNE GRANITE SPARKLE Granite Sparkle,0,"",799493275193,"2027-11-01 00:00:00",0
@@ -26835,8 +26835,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20022980,ESP USA,"[B-Stock] ESP USA V-II FR SAPPHIRE BLK FL BH Sapphire Black Metallic, Fluence Modern",0,,,"2027-11-01 00:00:00",0
 10022982,ESP USA,"ESP USA M-II DX GHOST FLAME EMG GH Aqua Marine Sunburst, 81-X/ 85-X",0,"",4250673500291,"2027-11-01 00:00:00",0
 20022982,ESP USA,"[B-Stock] ESP USA M-II DX GHOST FLAME EMG GH Aqua Marine Sunburst, 81-X/ 85-X",0,,4250673500291,"2027-11-01 00:00:00",0
-10022983,ESP USA,ESP USA M-I NTB NT JAWBREAKER FL BH Fluence Modern,1,"",,,0
-20022983,ESP USA,[B-Stock] ESP USA M-I NTB NT JAWBREAKER FL BH Fluence Modern,0,,,,0
+10022983,ESP USA,ESP USA M-I NTB NT JAWBREAKER FL BH Fluence Modern,0,"",,"2027-11-02 00:00:00",0
+20022983,ESP USA,[B-Stock] ESP USA M-I NTB NT JAWBREAKER FL BH Fluence Modern,0,,,"2027-11-02 00:00:00",0
 10022984,ESP USA,"ESP USA HORIZON II FM CRSB SD GH Cranberry Sunburst, Custom 14 Set",0,"",,"2027-11-01 00:00:00",0
 20022984,ESP USA,"[B-Stock] ESP USA HORIZON II FM CRSB SD GH Cranberry Sunburst, Custom 14 Set",0,,,"2027-11-01 00:00:00",0
 10022985,ESP USA,ESP USA HORIZON II QM STBLKSB FL BH Fluence Modern Set,0,"",,"2027-11-01 00:00:00",0
@@ -27427,8 +27427,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20002727,LTD,[B-Stock] LTD TA-204 FRX BLKS TOM ARAYA SIGNATURE BLACK SATIN,2,,799493255201,,0
 10002827,LTD,LTD B-10 KIT BLKS BLACK SATIN B Series Basses,1,"",799493261752,,0
 20002827,LTD,[B-Stock] LTD B-10 KIT BLKS BLACK SATIN B Series Basses,0,,799493261752,,0
-10002830,LTD,LTD B-204SM NS NATURAL SATIN B Series Basses,0,"",840248027526,"2027-01-25 00:00:00",0
-20002830,LTD,[B-Stock] LTD B-204SM NS NATURAL SATIN B Series Basses,0,,840248027526,"2027-01-25 00:00:00",0
+10002830,LTD,LTD B-204SM NS NATURAL SATIN B Series Basses,0,"",840248027526,"2026-12-28 00:00:00",0
+20002830,LTD,[B-Stock] LTD B-204SM NS NATURAL SATIN B Series Basses,0,,840248027526,"2026-12-28 00:00:00",0
 10002853,LTD,LTD GB-4 SFG SEAFOAM GREEN GB Series Basses,0,"",799493262001,,1
 20002853,LTD,[B-Stock] LTD GB-4 SFG SEAFOAM GREEN GB Series Basses,0,,799493262001,,1
 10002858,LTD,LTD B-1005 MULTI-SCALE NS NATURAL SATIN B Series Basses,0,"",799493260687,,1
@@ -27615,8 +27615,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20002903,LTD,[B-Stock] LTD CSNAKEBYTEFFLH - SNAKEBYTE FF CASE LH ESP / LTD Form Fit Case,0,,840248026123,,0
 10002909,LTD,LTD CSTFFLH - ST-TE LH GUITAR FF CASE ESP / LTD Form Fit Case,1,"",840248001229,,0
 20002909,LTD,[B-Stock] LTD CSTFFLH - ST-TE LH GUITAR FF CASE ESP / LTD Form Fit Case,0,,840248001229,,0
-10002915,LTD,LTD CTOMBMHFF - TOMBSTONE MH FORM FIT CASE Tombstone Cases ESP / LTD,0,"",840248012003,"2027-03-06 00:00:00",0
-20002915,LTD,[B-Stock] LTD CTOMBMHFF - TOMBSTONE MH FORM FIT CASE Tombstone Cases ESP / LTD,0,,840248012003,"2027-03-06 00:00:00",0
+10002915,LTD,LTD CTOMBMHFF - TOMBSTONE MH FORM FIT CASE Tombstone Cases ESP / LTD,0,"",840248012003,"2027-03-07 00:00:00",0
+20002915,LTD,[B-Stock] LTD CTOMBMHFF - TOMBSTONE MH FORM FIT CASE Tombstone Cases ESP / LTD,0,,840248012003,"2027-03-07 00:00:00",0
 10005329,LTD,LTD CTARAYAFF - T ARAYA BASS FF CASE ESP / LTD Form Fit Case,1,"",840248029896,,1
 20005329,LTD,[B-Stock] LTD CTARAYAFF - T ARAYA BASS FF CASE ESP / LTD Form Fit Case,0,,840248029896,,1
 10002864,LTD,LTD CAPBASSFF - AP BASS FORM FIT CASE ESP / LTD Form Fit Case,1,"",840248008778,,0
@@ -27853,8 +27853,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20010659,Gator,[B-Stock] Gator GBE-CLASSIC Classic Guitar Gig Bag with fixed Backpack Straps,0,,716408505220,,0
 10010661,Gator,Gator GBE-ELECT Gig Bag Electric with fixed Backpack Straps,1,"",716408504483,,0
 20010661,Gator,[B-Stock] Gator GBE-ELECT Gig Bag Electric with fixed Backpack Straps,0,,716408504483,,0
-10010664,Gator,Gator GC-335 Semi-Hollow Style Guitar Case,0,"",716408501574,"2026-12-18 00:00:00",0
-20010664,Gator,[B-Stock] Gator GC-335 Semi-Hollow Style Guitar Case,0,,716408501574,"2026-12-18 00:00:00",0
+10010664,Gator,Gator GC-335 Semi-Hollow Style Guitar Case,0,"",716408501574,"2027-01-21 00:00:00",0
+20010664,Gator,[B-Stock] Gator GC-335 Semi-Hollow Style Guitar Case,0,,716408501574,"2027-01-21 00:00:00",0
 10010717,Gator,Gator GL-DREAD-12 12 String Dreadnought Guitar Lightweight Case,0,"",716408501901,"2027-01-21 00:00:00",0
 20010717,Gator,[B-Stock] Gator GL-DREAD-12 12 String Dreadnought Guitar Lightweight Case,0,,716408501901,"2027-01-21 00:00:00",0
 10010730,Gator,Gator GL-JUMBO Jumbo Acoustic Guitar Lightweight Case,1,"",716408502069,,0
@@ -29811,14 +29811,14 @@ John Petrucci Signature Model",0,83.7,,"",0
 20003955,Dixon,[B-Stock] Dixon PSOB-36CB Flex Rack Curved Extension Bar 36'',0,,4718981420866,,0
 10003957,Dixon,"Dixon PSOB-43B Flex Rack Extension Bar 43""",1,"",4718981406488,,0
 20003957,Dixon,"[B-Stock] Dixon PSOB-43B Flex Rack Extension Bar 43""",0,,4718981406488,,0
-10003961,Dixon,"Dixon PSOB-MTLA Mini Flex Rack T Leg 12""",0,"",4718981428749,"2027-05-15 00:00:00",0
-20003961,Dixon,"[B-Stock] Dixon PSOB-MTLA Mini Flex Rack T Leg 12""",0,,4718981428749,"2027-05-15 00:00:00",0
+10003961,Dixon,"Dixon PSOB-MTLA Mini Flex Rack T Leg 12""",0,"",4718981428749,"2027-05-16 00:00:00",0
+20003961,Dixon,"[B-Stock] Dixon PSOB-MTLA Mini Flex Rack T Leg 12""",0,,4718981428749,"2027-05-16 00:00:00",0
 10004031,Dixon,"Dixon PKS314-0-HP 14"" Power Hoop Chrome 10 Ears, 2,3mm Snare Side",1,"",4718981411161,,0
 20004031,Dixon,"[B-Stock] Dixon PKS314-0-HP 14"" Power Hoop Chrome 10 Ears, 2,3mm Snare Side",0,,4718981411161,,0
 10004033,Dixon,Dixon PXB500/2-HP Konzertschlägel Aluminium,0,"",4718981448822,"2027-05-15 00:00:00",0
 20004033,Dixon,[B-Stock] Dixon PXB500/2-HP Konzertschlägel Aluminium,0,,4718981448822,"2027-05-15 00:00:00",0
-10004037,Dixon,Dixon PX-H-HP Drumstick Holder,0,"",4718981402770,"2027-05-15 00:00:00",0
-20004037,Dixon,[B-Stock] Dixon PX-H-HP Drumstick Holder,0,,4718981402770,"2027-05-15 00:00:00",0
+10004037,Dixon,Dixon PX-H-HP Drumstick Holder,0,"",4718981402770,"2027-05-16 00:00:00",0
+20004037,Dixon,[B-Stock] Dixon PX-H-HP Drumstick Holder,0,,4718981402770,"2027-05-16 00:00:00",0
 10004059,Dixon,"Dixon PDSW424A Snappy Snare For 14"" Drums, 24 Strands",1,"",4718981415312,,0
 20004059,Dixon,"[B-Stock] Dixon PDSW424A Snappy Snare For 14"" Drums, 24 Strands",0,,4718981415312,,0
 10004068,Dixon,"Dixon PDP1511 Tunable Practice Pad w/ Stand, 8""",0,"",4718981411116,"2027-05-15 00:00:00",0
@@ -30351,8 +30351,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20025290,Dixon,[B-Stock] Dixon PARF-TVM1-HP Sound Shaper Sascha Waack Gummifuß,0,,,,0
 10000031,Masterwork,Masterwork Custom 11'' Splash,1,"",4250673501205,,0
 20000031,Masterwork,[B-Stock] Masterwork Custom 11'' Splash,0,,4250673501205,,0
-10000056,Masterwork,Masterwork Custom 22'' Ride Rock,1,"",4250673501571,,0
-20000056,Masterwork,[B-Stock] Masterwork Custom 22'' Ride Rock,0,,4250673501571,,0
+10000056,Masterwork,Masterwork Custom 22'' Ride Rock,0,"",4250673501571,"2027-03-07 00:00:00",0
+20000056,Masterwork,[B-Stock] Masterwork Custom 22'' Ride Rock,0,,4250673501571,"2027-03-07 00:00:00",0
 10000057,Masterwork,Masterwork Custom 12'' China,1,"",4250673501595,,0
 20000057,Masterwork,[B-Stock] Masterwork Custom 12'' China,0,,4250673501595,,0
 10000061,Masterwork,Masterwork Custom 20'' China,0,"",4250673501632,"2026-12-18 00:00:00",0
@@ -30841,8 +30841,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20012604,Dixon,"[B-Stock] Dixon PYOS-03-BX 14""HH/16""CR/ 20""R bulk box packed",0,,,"2027-05-15 00:00:00",0
 10012938,Masterwork,Masterwork Natural FX Stack 11''/13''/15'',0,"",,"2027-03-06 00:00:00",0
 20012938,Masterwork,[B-Stock] Masterwork Natural FX Stack 11''/13''/15'',0,,,"2027-03-06 00:00:00",0
-10012740,Masterwork,"Masterwork Troy Traditional 14"" Hi-Hat",1,"",4250673500093,,0
-20012740,Masterwork,"[B-Stock] Masterwork Troy Traditional 14"" Hi-Hat",0,,4250673500093,,0
+10012740,Masterwork,"Masterwork Troy Traditional 14"" Hi-Hat",0,"",4250673500093,"2026-12-18 00:00:00",0
+20012740,Masterwork,"[B-Stock] Masterwork Troy Traditional 14"" Hi-Hat",0,,4250673500093,"2026-12-18 00:00:00",0
 10013033,Masterwork,Masterwork Custom Pointer 22'' China,1,"",,,1
 20013033,Masterwork,[B-Stock] Masterwork Custom Pointer 22'' China,0,,,,1
 10013046,Masterwork,Masterwork Troy Traditional FX Stack 9''/11''/13'',1,"",4250673500215,,0
@@ -30863,8 +30863,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20012605,Dixon,"[B-Stock] Dixon PYOS-02-BX 14""HH/16""CR/18''CR/ 20""R bulk box packed",0,,,"2027-05-15 00:00:00",0
 10012649,Masterwork,Masterwork Verve 20'' Sizzle Ride / 3 Rivets,0,"",,"2027-03-06 00:00:00",0
 20012649,Masterwork,[B-Stock] Masterwork Verve 20'' Sizzle Ride / 3 Rivets,0,,,"2027-03-06 00:00:00",0
-10013041,Masterwork,Masterwork Troy Traditional 16'' Crash,1,"",4250673500130,,0
-20013041,Masterwork,[B-Stock] Masterwork Troy Traditional 16'' Crash,0,,4250673500130,,0
+10013041,Masterwork,Masterwork Troy Traditional 16'' Crash,0,"",4250673500130,"2026-12-18 00:00:00",0
+20013041,Masterwork,[B-Stock] Masterwork Troy Traditional 16'' Crash,0,,4250673500130,"2026-12-18 00:00:00",0
 10023563,Masterwork,Masterwork Jazz Master 15'' Hi-Hat Paper Thin without M Logo,1,"",,,0
 20023563,Masterwork,[B-Stock] Masterwork Jazz Master 15'' Hi-Hat Paper Thin without M Logo,0,,,,0
 10023564,Masterwork,"Masterwork Jazz Master 19"" Crash Paper Thin without M Logo",0,"",,"2027-03-06 00:00:00",0
@@ -31292,7 +31292,7 @@ John Petrucci Signature Model",0,83.7,,"",0
 10010041,Zoom,Zoom AMS-24 Audio Interface for Music & Streaming,1,"",4515260025947,,0
 20010041,Zoom,[B-Stock] Zoom AMS-24 Audio Interface for Music & Streaming,0,,4515260025947,,0
 10010042,Zoom,Zoom AMS-44 Audio Interface for Music & Streaming,1,"",4515260025978,,0
-20010042,Zoom,[B-Stock] Zoom AMS-44 Audio Interface for Music & Streaming,2,,4515260025978,,0
+20010042,Zoom,[B-Stock] Zoom AMS-44 Audio Interface for Music & Streaming,0,,4515260025978,,0
 10011084,Zoom,Zoom UAC-232 32-Bit Float Audio Interface,1,"",4515260028948,,0
 20011084,Zoom,[B-Stock] Zoom UAC-232 32-Bit Float Audio Interface,0,,4515260028948,,0
 10005886,Sonstige,"Sonstige iM/One MIDI Interface for iOS Mac & PC 1-In, 2-Out",0,"",8809105167012,,0
@@ -31414,7 +31414,7 @@ John Petrucci Signature Model",0,83.7,,"",0
 10010179,Zoom,Zoom F8nPro (UK) MultiTrack Field Recorder,0,"",4515260027910,,0
 20010179,Zoom,[B-Stock] Zoom F8nPro (UK) MultiTrack Field Recorder,0,,4515260027910,,0
 10009575,Zoom,Zoom R20 MultiTrak (EU) Multi Track Recorder,1,"",4515260025862,,0
-20009575,Zoom,[B-Stock] Zoom R20 MultiTrak (EU) Multi Track Recorder,1,,4515260025862,,0
+20009575,Zoom,[B-Stock] Zoom R20 MultiTrak (EU) Multi Track Recorder,0,,4515260025862,,0
 10012068,Zoom,Zoom H4essential Handy Recorder,1,"",4515260029389,,0
 20012068,Zoom,[B-Stock] Zoom H4essential Handy Recorder,0,,4515260029389,,0
 10009616,Zoom,Zoom Q8n-4K Handy Video Recorder,1,"",4515260025817,,0
@@ -31548,7 +31548,7 @@ John Petrucci Signature Model",0,83.7,,"",0
 10007197,Zoom,Zoom TPS-4 Tripod Stand for Microphones,1,"",4515260023820,,0
 20007197,Zoom,[B-Stock] Zoom TPS-4 Tripod Stand for Microphones,0,,4515260023820,,0
 10007202,Zoom,Zoom ZDM-1PMP Podcast Mic Pack,1,"",4515260023783,,0
-20007202,Zoom,[B-Stock] Zoom ZDM-1PMP Podcast Mic Pack,3,,4515260023783,,0
+20007202,Zoom,[B-Stock] Zoom ZDM-1PMP Podcast Mic Pack,2,,4515260023783,,0
 10002248,Zoom,Zoom AD-17E (EU) AC Adapter USB - DC5V,1,"",4515260016624,,0
 20002248,Zoom,[B-Stock] Zoom AD-17E (EU) AC Adapter USB - DC5V,0,,4515260016624,,0
 10002059,Zoom,Zoom AD-16F (UK) AC Adapter DC 9 V / 500 mA,1,"",4515260008759,,0
@@ -31839,8 +31839,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20012407,Gator Frameworks,[B-Stock] Gator Frameworks GFW-ELITESPKSTMN-MPL Elite Series Monitor Speaker Stand in Maple,0,,716408558899,,0
 10023143,Gator Frameworks,Gator Frameworks GFWMICBCBMEXT Extension Adapter f. Broadcast Boom Arms,0,"",716408566764,"2027-06-14 00:00:00",0
 20023143,Gator Frameworks,[B-Stock] Gator Frameworks GFWMICBCBMEXT Extension Adapter f. Broadcast Boom Arms,0,,716408566764,"2027-06-14 00:00:00",0
-10023658,Samson,Samson S-PATCH+ 48-point Patchbay,1,"",809164003144,,0
-20023658,Samson,[B-Stock] Samson S-PATCH+ 48-point Patchbay,0,,809164003144,,0
+10023658,Samson,Samson S-PATCH+ 48-point Patchbay,0,"",809164003144,"2026-12-15 00:00:00",0
+20023658,Samson,[B-Stock] Samson S-PATCH+ 48-point Patchbay,0,,809164003144,"2026-12-15 00:00:00",0
 10023669,Samson,Samson QH4 4-Channel Mini Headphone Amp,1,"",809164019886,,0
 20023669,Samson,[B-Stock] Samson QH4 4-Channel Mini Headphone Amp,0,,809164019886,,0
 10023792,Samson,"Samson SP01 Shock Mount for C01, C03",1,"",809164002925,,0
@@ -32353,7 +32353,7 @@ John Petrucci Signature Model",0,83.7,,"",0
 20010581,JBL Bags,[B-Stock] JBL Bags EONONECOMPACT-CVR-WX EON ONE COMPACT,0,,716408553450,,0
 10010966,JBL Bags,JBL Bags JBL-EONONECOMPACT-BAG Tote Bag for EON ONE COMPACT,1,"",716408553436,,0
 20010966,JBL Bags,[B-Stock] JBL Bags JBL-EONONECOMPACT-BAG Tote Bag for EON ONE COMPACT,0,,716408553436,,0
-10011044,JBL Bags,JBL Bags EONONECOMPACT-STRETCHCVR-WH White Stretchy Cover For Eon One Portable,1,"",716408553375,,1
+10011044,JBL Bags,JBL Bags EONONECOMPACT-STRETCHCVR-WH White Stretchy Cover For Eon One Portable,0,"",716408553375,,1
 20011044,JBL Bags,[B-Stock] JBL Bags EONONECOMPACT-STRETCHCVR-WH White Stretchy Cover For Eon One Portable,0,,716408553375,,1
 10010861,JBL Bags,JBL Bags PRX908-CVR Cover for JBL PRX908,1,"",716408562285,,0
 20010861,JBL Bags,[B-Stock] JBL Bags PRX908-CVR Cover for JBL PRX908,0,,716408562285,,0
@@ -32477,8 +32477,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20010959,Gator Frameworks,[B-Stock] Gator Frameworks GFW-SPK-WM100 Adjustable Wall Mountable Speaker Stands Pair,0,,716408532899,"2027-06-14 00:00:00",0
 10011523,Gator Frameworks,Gator Frameworks GFW-ID-SPKR Speaker Stand piston driven,0,"",716408532844,"2027-06-14 00:00:00",0
 20011523,Gator Frameworks,[B-Stock] Gator Frameworks GFW-ID-SPKR Speaker Stand piston driven,0,,716408532844,"2027-06-14 00:00:00",0
-10010409,Gator Frameworks,Gator Frameworks GFW-CABLEHANGER Wall Mountable Cable Hanger And Organizer,0,"",716408551265,"2027-06-15 00:00:00",0
-20010409,Gator Frameworks,[B-Stock] Gator Frameworks GFW-CABLEHANGER Wall Mountable Cable Hanger And Organizer,0,,716408551265,"2027-06-15 00:00:00",0
+10010409,Gator Frameworks,Gator Frameworks GFW-CABLEHANGER Wall Mountable Cable Hanger And Organizer,0,"",716408551265,"2027-01-29 00:00:00",0
+20010409,Gator Frameworks,[B-Stock] Gator Frameworks GFW-CABLEHANGER Wall Mountable Cable Hanger And Organizer,0,,716408551265,"2027-01-29 00:00:00",0
 10010448,Gator Frameworks,Gator Frameworks GFW-MIC-0501 Round Base Desktop Mic Stand,1,"",716408555805,,0
 20010448,Gator Frameworks,[B-Stock] Gator Frameworks GFW-MIC-0501 Round Base Desktop Mic Stand,0,,716408555805,,0
 10010450,Gator Frameworks,Gator Frameworks GFW-MIC-0601 Desktop Mic Stand with Round Base & Twist Clutch,1,"",716408532721,,0
@@ -32691,8 +32691,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20013048,Zoom,[B-Stock] Zoom PodTrak P2 Podcast Recorder,0,,4515260029945,,0
 10012758,Zoom,Zoom LiveTrak L6 (UK) 10-Channel Mixer & Recorder,0,"",4515260030156,"2027-03-06 00:00:00",0
 20012758,Zoom,[B-Stock] Zoom LiveTrak L6 (UK) 10-Channel Mixer & Recorder,0,,4515260030156,"2027-03-06 00:00:00",0
-10012618,Zoom,Zoom LiveTrak L6 (EU) 10-Channel Mixer & Recorder,0,"",4515260030163,"2027-02-28 00:00:00",0
-20012618,Zoom,[B-Stock] Zoom LiveTrak L6 (EU) 10-Channel Mixer & Recorder,0,,4515260030163,"2027-02-28 00:00:00",0
+10012618,Zoom,Zoom LiveTrak L6 (EU) 10-Channel Mixer & Recorder,0,"",4515260030163,"2026-12-10 00:00:00",0
+20012618,Zoom,[B-Stock] Zoom LiveTrak L6 (EU) 10-Channel Mixer & Recorder,0,,4515260030163,"2026-12-10 00:00:00",0
 10023494,Zoom,Zoom LiveTrak L6max 12-Channel Mixer & Recorder (EU),0,"",4515260030071,"2026-12-17 00:00:00",0
 20023494,Zoom,[B-Stock] Zoom LiveTrak L6max 12-Channel Mixer & Recorder (EU),0,,4515260030071,"2026-12-17 00:00:00",0
 10023495,Zoom,Zoom PodTrak P4next 4-Track Podcast Recorder,1,"",4515260030392,,0
@@ -32937,8 +32937,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20011140,Gator,[B-Stock] Gator G-TOUR-88V2SL 88 Slim Note Road Case w/ Wheels,0,,716408531601,,0
 10010608,Gator,Gator G-PG-61 Pro-Go Series 61-note Keyboard Bag,1,"",716408537917,,0
 20010608,Gator,[B-Stock] Gator G-PG-61 Pro-Go Series 61-note Keyboard Bag,0,,716408537917,,0
-10010792,Gator,Gator GTSA-KEY88D 88 Keys Polethylen TSA Lock Case Deep,1,"",716408539546,,0
-20010792,Gator,[B-Stock] Gator GTSA-KEY88D 88 Keys Polethylen TSA Lock Case Deep,0,,716408539546,,0
+10010792,Gator,Gator GTSA-KEY88D 88 Keys Polethylen TSA Lock Case Deep,0,"",716408539546,"2027-01-21 00:00:00",0
+20010792,Gator,[B-Stock] Gator GTSA-KEY88D 88 Keys Polethylen TSA Lock Case Deep,0,,716408539546,"2027-01-21 00:00:00",0
 10010795,Gator,Gator GTSA-KEY76D 76 Keys Polethylen TSA Lock Case DEEP,1,"",716408539522,,0
 20010795,Gator,[B-Stock] Gator GTSA-KEY76D 76 Keys Polethylen TSA Lock Case DEEP,0,,716408539522,,0
 10010805,Gator,Gator GKBE-61 61 Keys Economy Keyboard Gig Bag,1,"",716408507279,,0

@@ -57,7 +57,7 @@ KRPA500;KORG PA500;0;https://www.music-park.sk/produkt/aranzery/123/pa500
 KRPA50SD;KORG Pa50SD;0;https://www.music-park.sk/produkt/aranzery/124/pa50sd
 KRPA588;KORG PA588;0;https://www.music-park.sk/produkt/aranzery/125/pa588
 KRPA600;KORG Pa600;4;https://www.music-park.sk/produkt/aranzery/127/pa600
-KRPA700;KORG Pa700;2;https://www.music-park.sk/produkt/aranzery/128/pa700
+KRPA700;KORG Pa700;1;https://www.music-park.sk/produkt/aranzery/128/pa700
 KRPA700OR;KORG Pa700 Oriental;3;https://www.music-park.sk/produkt/aranzery/129/pa700-oriental
 KRPA800;KORG PA800;0;https://www.music-park.sk/produkt/aranzery/131/pa800
 KRPA900;KORG Pa900;0;https://www.music-park.sk/produkt/aranzery/132/pa900
@@ -373,7 +373,7 @@ VXAC2RV;VOX AC2 RhythmVOX;0;https://www.music-park.sk/produkt/kytarova-komba/711
 VXAC30C2;VOX AC30C2;0;https://www.music-park.sk/produkt/kytarova-komba/712/ac30c2
 KRTUWDT1;KORG WDT-1;0;https://www.music-park.sk/produkt/kytarove-a-basove-ladicky/715/wdt-1
 VXAC30C2CM;VOX AC30C2 Cream;0;https://www.music-park.sk/produkt/kytarova-komba/716/ac30c2-cream
-ET11SP;Esteve 11 SP;0;https://www.music-park.sk/produkt/klasicke-kytary/3576/11-sp
+ET11SP;Esteve 11 SP;1;https://www.music-park.sk/produkt/klasicke-kytary/3576/11-sp
 KRXE20SPXX;KORG XE20SP (Rozbalené);1;https://www.music-park.sk/produkt/digitalni-piana/3577/xe20sp-rozbalene
 PHSM303A;Phonic Smartman 303A;5;https://www.music-park.sk/produkt/reproboxy/1437/smartman-303a
 PHSM703A;Phonic Smartman 703A;3;https://www.music-park.sk/produkt/reproboxy/1438/smartman-703a
@@ -1413,7 +1413,7 @@ KRLIANOWH;KORG Liano Pearl White;0;https://www.music-park.sk/produkt/digitalni-p
 KRPA5X61;KORG Pa5X-61;5;https://www.music-park.sk/produkt/aranzery/2373/pa5x-61
 KRPA5X76;KORG Pa5X-76;1;https://www.music-park.sk/produkt/aranzery/2374/pa5x-76
 KRPA5X88;KORG Pa5X-88;3;https://www.music-park.sk/produkt/aranzery/2375/pa5x-88
-GLTI-ACL-115R01M86;G&L Tribute ASAT Classic Gloss Black, MP;2;https://www.music-park.sk/produkt/elektricke-kytary/2376/tribute-asat-classic-gloss-black-mp
+GLTI-ACL-115R01M86;G&L Tribute ASAT Classic Gloss Black, MP;1;https://www.music-park.sk/produkt/elektricke-kytary/2376/tribute-asat-classic-gloss-black-mp
 GLTI-ACL-120R39M56;G&L Tribute ASAT Classic Butterscotch Blonde, MP;0;https://www.music-park.sk/produkt/elektricke-kytary/2377/tribute-asat-classic-butterscotch-blonde-mp
 GLTI-ACB-115R03R46;G&L Tribute ASAT Classic Bluesboy Candy Apple Red, RW;0;https://www.music-park.sk/produkt/elektricke-kytary/2378/tribute-asat-classic-bluesboy-candy-apple-red-rw
 GLTI-ACB-S71R46M76;G&L Tribute ASAT Classic Bluesboy Semi-Hollow Clear Orange, MP;0;https://www.music-park.sk/produkt/elektricke-kytary/2379/tribute-asat-classic-bluesboy-semi-hollow-clear-orange-mp
@@ -1671,7 +1671,7 @@ DR1NMR45;DR Strings Sunbeams NMR-45;10;https://www.music-park.sk/produkt/struny-
 DR1NLR540;DR Strings Sunbeams NLR5-40;5;https://www.music-park.sk/produkt/struny-na-baskytary/2692/sunbeams-nlr5-40
 DR1NMR545;DR Strings Sunbeams NMR5-45;5;https://www.music-park.sk/produkt/struny-na-baskytary/2693/sunbeams-nmr5-45
 EK06201009;EKO CS-10 Natural;5;https://www.music-park.sk/produkt/klasicke-kytary/2694/cs-10-natural
-KRNAUTILUS61AT;KORG Nautilus 61 AT;4;https://www.music-park.sk/produkt/workstation/2696/nautilus-61-at
+KRNAUTILUS61AT;KORG Nautilus 61 AT;3;https://www.music-park.sk/produkt/workstation/2696/nautilus-61-at
 KRNAUTILUS88AT;KORG Nautilus 88 AT;0;https://www.music-park.sk/produkt/workstation/2697/nautilus-88-at
 KROPSIXSE;KORG Opsix SE;0;https://www.music-park.sk/produkt/digitalni-syntezatory/2698/opsix-se
 KRWAVESTATESE;KORG Wavestate SE;0;https://www.music-park.sk/produkt/digitalni-syntezatory/2699/wavestate-se
@@ -1717,7 +1717,7 @@ DR3HA12;DR Strings Hi-Beam 80/20 HA-12;15;https://www.music-park.sk/produkt/stru
 DR3HA13;DR Strings Hi-Beam 80/20 HA-13;20;https://www.music-park.sk/produkt/struny-na-akusticke-kytary/2739/hi-beam-80-20-ha-13
 DR3NMCA10;DR Strings Neon Multi-Color NMCA-10;20;https://www.music-park.sk/produkt/potazene-struny-na-akusticke-kytary/2740/neon-multi-color-nmca-10
 DR3NMCA11;DR Strings Neon Multi-Color NMCA-11;20;https://www.music-park.sk/produkt/potazene-struny-na-akusticke-kytary/2741/neon-multi-color-nmca-11
-DR3NMCA12;DR Strings Neon Multi-Color NMCA-12;15;https://www.music-park.sk/produkt/potazene-struny-na-akusticke-kytary/2742/neon-multi-color-nmca-12
+DR3NMCA12;DR Strings Neon Multi-Color NMCA-12;10;https://www.music-park.sk/produkt/potazene-struny-na-akusticke-kytary/2742/neon-multi-color-nmca-12
 DR1NLLH40;DR Strings Nickel Lo-Rider NLLH-40;0;https://www.music-park.sk/produkt/struny-na-baskytary/2743/nickel-lo-rider-nllh-40
 DR1NLH40;DR Strings Nickel Lo-Rider NLH-40;3;https://www.music-park.sk/produkt/struny-na-baskytary/2744/nickel-lo-rider-nlh-40
 DR1NMLH45;DR Strings Nickel Lo-Rider NMLH-45;0;https://www.music-park.sk/produkt/struny-na-baskytary/2745/nickel-lo-rider-nmlh-45
@@ -1837,7 +1837,7 @@ DR2EH113PK;DR Strings Tite-Fit EH-11 3-Pack;10;https://www.music-park.sk/produkt
 DR2DEQ103PK;DR Strings Dragon Skin+ DEQ-10 3-Pack;10;https://www.music-park.sk/produkt/potazene-struny-na-elektricke-kytary/2892/dragon-skin-deq-10-3-pack
 DR2DDT123PK;DR Strings Drop-Down Tuning DDT-12 3-Pack;5;https://www.music-park.sk/produkt/struny-na-elektricke-kytary/2893/drop-down-tuning-ddt-12-3-pack
 EK05130920;EKO MM-300 Black;2;https://www.music-park.sk/produkt/elektricke-baskytary/2900/mm-300-black
-EK06130128;EKO CS-10 Natural Satin;4;https://www.music-park.sk/produkt/klasicke-kytary/2901/cs-10-natural-satin
+EK06130128;EKO CS-10 Natural Satin;3;https://www.music-park.sk/produkt/klasicke-kytary/2901/cs-10-natural-satin
 EK05130940;EKO MM-300 Metallic Blue;3;https://www.music-park.sk/produkt/elektricke-baskytary/2902/mm-300-metallic-blue
 EK05130930;EKO MM-300 Chrome Red;3;https://www.music-park.sk/produkt/elektricke-baskytary/2903/mm-300-chrome-red
 EK06130125;EKO CS-5 White Satin;5;https://www.music-park.sk/produkt/klasicke-kytary/2904/cs-5-white-satin
@@ -2130,7 +2130,7 @@ QL10.01071;Quik Lok SW-702;5;https://www.music-park.sk/produkt/kytarove-stojany/
 GLFDASATZ3-3TS-RW;G&L USA Fullerton Deluxe ASAT Z-3 3-Tone Sunburst;0;https://www.music-park.sk/produkt/elektricke-kytary/3258/usa-fullerton-deluxe-asat-z-3-3-tone-sunburst
 KRB2+BK;KORG B2+ BK;20;https://www.music-park.sk/produkt/digitalni-piana/3259/b2-bk
 KRB2+WH;KORG B2+ WH;10;https://www.music-park.sk/produkt/digitalni-piana/3260/b2-wh
-KRB2+SPBK;KORG B2+SP BK;3;https://www.music-park.sk/produkt/digitalni-piana/3261/b2sp-bk
+KRB2+SPBK;KORG B2+SP BK;2;https://www.music-park.sk/produkt/digitalni-piana/3261/b2sp-bk
 KRB2+SPWH;KORG B2+SP WH;0;https://www.music-park.sk/produkt/digitalni-piana/3262/b2sp-wh
 KRE1AIRBK;KORG E1 Air BK;15;https://www.music-park.sk/produkt/digitalni-piana/3263/e1-air-bk
 KRBM1;KORG BM-1;20;https://www.music-park.sk/produkt/midi-kontrolery/3264/bm-1
@@ -2362,13 +2362,13 @@ EK05134023;EKO LS-300 Gold;3;https://www.music-park.sk/produkt/elektricke-kytary
 EK05134024;EKO LS-300 Honey Burst;0;https://www.music-park.sk/produkt/elektricke-kytary/3557/ls-300-honey-burst
 EK05134025;EKO LS-300 Cherry Sunburst;4;https://www.music-park.sk/produkt/elektricke-kytary/3558/ls-300-cherry-sunburst
 EK05134051;EKO LS-300 Blue Quilted;4;https://www.music-park.sk/produkt/elektricke-kytary/3559/ls-300-blue-quilted
-ET4STCD;Esteve 4ST CD;0;https://www.music-park.sk/produkt/klasicke-kytary/3566/4st-cd
-ET4STSP;Esteve 4ST SP;0;https://www.music-park.sk/produkt/klasicke-kytary/3567/4st-sp
-ET4STECD;Esteve 4STE CD;0;https://www.music-park.sk/produkt/klasicke-kytary/3568/4ste-cd
-ET4STESP;Esteve 4STE SP;0;https://www.music-park.sk/produkt/klasicke-kytary/3569/4ste-sp
-ET9CBSP;Esteve 9CB SP;0;https://www.music-park.sk/produkt/klasicke-kytary/3570/9cb-sp
-ET8SP;Esteve 8 SP;0;https://www.music-park.sk/produkt/klasicke-kytary/3571/8-sp
-ET8CD;Esteve 8 SP;0;https://www.music-park.sk/produkt/klasicke-kytary/3572/8-sp
-ET7SRSP;Esteve 7SR SP;0;https://www.music-park.sk/produkt/klasicke-kytary/3573/7sr-sp
-ET7SMSP;Esteve 7SM SP;0;https://www.music-park.sk/produkt/klasicke-kytary/3574/7sm-sp
-ET6PSSP;Esteve 6PS SP;0;https://www.music-park.sk/produkt/klasicke-kytary/3575/6ps-sp
+ET4STCD;Esteve 4ST CD;1;https://www.music-park.sk/produkt/klasicke-kytary/3566/4st-cd
+ET4STSP;Esteve 4ST SP;1;https://www.music-park.sk/produkt/klasicke-kytary/3567/4st-sp
+ET4STECD;Esteve 4STE CD;1;https://www.music-park.sk/produkt/klasicke-kytary/3568/4ste-cd
+ET4STESP;Esteve 4STE SP;1;https://www.music-park.sk/produkt/klasicke-kytary/3569/4ste-sp
+ET9CBSP;Esteve 9CB SP;1;https://www.music-park.sk/produkt/klasicke-kytary/3570/9cb-sp
+ET8SP;Esteve 8 SP;1;https://www.music-park.sk/produkt/klasicke-kytary/3571/8-sp
+ET8CD;Esteve 8 SP;1;https://www.music-park.sk/produkt/klasicke-kytary/3572/8-sp
+ET7SRSP;Esteve 7SR SP;1;https://www.music-park.sk/produkt/klasicke-kytary/3573/7sr-sp
+ET7SMSP;Esteve 7SM SP;1;https://www.music-park.sk/produkt/klasicke-kytary/3574/7sm-sp
+ET6PSSP;Esteve 6PS SP;2;https://www.music-park.sk/produkt/klasicke-kytary/3575/6ps-sp

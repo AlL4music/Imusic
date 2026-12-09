@@ -1,0 +1,88 @@
+{
+  "timestamp": "2026-12-09T22:04:49.361224Z",
+  "site_url": "https://new.all4music.sk",
+  "pages": [
+    {
+      "url": "https://new.all4music.sk/",
+      "status": "error",
+      "issues": [
+        {
+          "severity": "error",
+          "msg": "Could not fetch page (status: connection error)"
+        }
+      ]
+    },
+    {
+      "url": "https://new.all4music.sk/index.php?route=common/home",
+      "status": "error",
+      "issues": [
+        {
+          "severity": "error",
+          "msg": "Could not fetch page (status: connection error)"
+        }
+      ]
+    },
+    {
+      "url": "https://new.all4music.sk/index.php?route=product/category",
+      "status": "error",
+      "issues": [
+        {
+          "severity": "error",
+          "msg": "Could not fetch page (status: connection error)"
+        }
+      ]
+    }
+  ],
+  "global_checks": {
+    "robots_txt": {
+      "info": {
+        "exists": true,
+        "content": "User-agent: *\nDisallow: /\n",
+        "has_sitemap": false
+      },
+      "issues": [
+        {
+          "severity": "warning",
+          "msg": "robots.txt does not reference a Sitemap"
+        },
+        {
+          "severity": "error",
+          "msg": "robots.txt is blocking all crawlers with \"Disallow: /\""
+        },
+        {
+          "severity": "info",
+          "msg": "Consider adding \"Allow: /\" to explicitly allow crawling of non-blocked paths"
+        }
+      ]
+    },
+    "sitemap": {
+      "info": {
+        "url": null
+      },
+      "issues": [
+        {
+          "severity": "error",
+          "msg": "No sitemap.xml found"
+        }
+      ]
+    },
+    "language_separation": {
+      "info": {
+        "language_versions": {}
+      },
+      "issues": [
+        {
+          "severity": "info",
+          "msg": "Could not auto-detect language URL patterns. Check manually."
+        }
+      ]
+    }
+  },
+  "summary": {
+    "errors": 5,
+    "warnings": 1,
+    "info": 2,
+    "passed": 0,
+    "total_checks": 8
+  }
+}

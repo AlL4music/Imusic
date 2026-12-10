@@ -57,7 +57,7 @@ KRPA500;KORG PA500;0;https://www.music-park.sk/produkt/aranzery/123/pa500
 KRPA50SD;KORG Pa50SD;0;https://www.music-park.sk/produkt/aranzery/124/pa50sd
 KRPA588;KORG PA588;0;https://www.music-park.sk/produkt/aranzery/125/pa588
 KRPA600;KORG Pa600;3;https://www.music-park.sk/produkt/aranzery/127/pa600
-KRPA700;KORG Pa700;1;https://www.music-park.sk/produkt/aranzery/128/pa700
+KRPA700;KORG Pa700;0;https://www.music-park.sk/produkt/aranzery/128/pa700
 KRPA700OR;KORG Pa700 Oriental;3;https://www.music-park.sk/produkt/aranzery/129/pa700-oriental
 KRPA800;KORG PA800;0;https://www.music-park.sk/produkt/aranzery/131/pa800
 KRPA900;KORG Pa900;0;https://www.music-park.sk/produkt/aranzery/132/pa900
@@ -420,7 +420,7 @@ QL30.01964;Quik Lok RKSA-110-3;20;https://www.music-park.sk/produkt/propojovaci-
 QL30.00284;Quik Lok RKSA-110-5;20;https://www.music-park.sk/produkt/propojovaci-kabely/1480/rksa-110-5
 QL30.00317;Quik Lok RKSA-120-2;5;https://www.music-park.sk/produkt/propojovaci-kabely/1481/rksa-120-2
 QL30.01960;Quik Lok RKSA-130-1;10;https://www.music-park.sk/produkt/propojovaci-kabely/1482/rksa-130-1
-QL30.00285;Quik Lok RKSA-130-2;20;https://www.music-park.sk/produkt/propojovaci-kabely/1483/rksa-130-2
+QL30.00285;Quik Lok RKSA-130-2;15;https://www.music-park.sk/produkt/propojovaci-kabely/1483/rksa-130-2
 QL30.00286;Quik Lok RKSA-130-5;20;https://www.music-park.sk/produkt/propojovaci-kabely/1484/rksa-130-5
 QL30.01975;Quik Lok RKSA-140-1;5;https://www.music-park.sk/produkt/propojovaci-kabely/1485/rksa-140-1
 QL30.00287;Quik Lok RKSA-140-2;5;https://www.music-park.sk/produkt/propojovaci-kabely/1486/rksa-140-2
@@ -446,7 +446,7 @@ PHSAF2DC;Phonic Safari 2000DC;2;https://www.music-park.sk/produkt/prislusenstvi-
 PHSAF3DC;Phonic Safari 3000DC;4;https://www.music-park.sk/produkt/prislusenstvi-pro-reproboxy/1509/safari-3000dc
 PHUSBR1;Phonic USBR-1;5;https://www.music-park.sk/produkt/prislusenstvi-pro-reproboxy/1510/usbr-1
 KRELECTR2B;KORG Electribe BL;15;https://www.music-park.sk/produkt/produkcni-nastroje/1514/electribe-bl
-KRELECTR2SR;KORG Electribe Sampler RD;1;https://www.music-park.sk/produkt/produkcni-nastroje/1516/electribe-sampler-rd
+KRELECTR2SR;KORG Electribe Sampler RD;0;https://www.music-park.sk/produkt/produkcni-nastroje/1516/electribe-sampler-rd
 KRKAOSSDJ;KORG Kaoss DJ;0;https://www.music-park.sk/produkt/produkcni-nastroje/1523/kaoss-dj
 KRKO2S;KORG Kaossilator 2S;0;https://www.music-park.sk/produkt/produkcni-nastroje/1529/kaossilator-2s
 KRKOPRO+;KORG Kaossilator Pro+;0;https://www.music-park.sk/produkt/produkcni-nastroje/1532/kaossilator-pro
@@ -691,7 +691,7 @@ KRMINILOGUEXDPW;KORG Minilogue XD PW;0;https://www.music-park.sk/produkt/digital
 KRNTS1;KORG NTS-1;0;https://www.music-park.sk/produkt/digitalni-syntezatory/1937/nts-1
 SACAJ100W;Sakae CAJ-100W;0;https://www.music-park.sk/produkt/cajony/1938/caj-100w
 SACAJ100;Sakae CAJ-100;0;https://www.music-park.sk/produkt/cajony/1939/caj-100
-SAAXP1000;Sakae AXP-1000;3;https://www.music-park.sk/produkt/hardware-pro-bici/1940/axp-1000
+SAAXP1000;Sakae AXP-1000;2;https://www.music-park.sk/produkt/hardware-pro-bici/1940/axp-1000
 SAAXP1002;Sakae AXP-1002;3;https://www.music-park.sk/produkt/hardware-pro-bici/1941/axp-1002
 QL10.00927;Quik Lok QLY-42;2;https://www.music-park.sk/produkt/klavesove-stojany/1942/qly-42
 QLSSL914;Quik Lok SL-914ALU;20;https://www.music-park.sk/produkt/klavesove-stojany/1943/sl-914alu
@@ -716,7 +716,7 @@ PHER12GE;Phonic ER-12GE;4;https://www.music-park.sk/produkt/prislusenstvi-pro-mi
 PHER14GE;Phonic ER-14GE;3;https://www.music-park.sk/produkt/prislusenstvi-pro-mixpulty/1964/er-14ge
 KRG1BAIRBK;KORG G1B Air BK;2;https://www.music-park.sk/produkt/digitalni-piana/1965/g1b-air-bk
 KRG1BAIRBR;KORG G1B Air BR;3;https://www.music-park.sk/produkt/digitalni-piana/1966/g1b-air-br
-KRG1BAIRWH;KORG G1B Air WH;2;https://www.music-park.sk/produkt/digitalni-piana/1967/g1b-air-wh
+KRG1BAIRWH;KORG G1B Air WH;1;https://www.music-park.sk/produkt/digitalni-piana/1967/g1b-air-wh
 VXCAMBRIDGE50;VOX Cambridge50;5;https://www.music-park.sk/produkt/kytarova-komba/1968/cambridge50
 KRTUVPT1;KORG VPT-1;20;https://www.music-park.sk/produkt/chromaticke-ladicky/1969/vpt-1
 VXTUVXT1;VOX VXT-1;10;https://www.music-park.sk/produkt/chromaticke-ladicky/1970/vxt-1
@@ -727,7 +727,7 @@ AGSL410X8RP;Aguilar SL 410X-8 Royal Purple;0;https://www.music-park.sk/produkt/b
 AGSL1154RP;Aguilar SL 115-4 Royal Purple;0;https://www.music-park.sk/produkt/baskytarove-reproboxy/1981/sl-115-4-royal-purple
 AGSL1158RP;Aguilar SL 115-8 Royal Purple;0;https://www.music-park.sk/produkt/baskytarove-reproboxy/1982/sl-115-8-royal-purple
 VXTELSTARMA;VOX Telstar Maple;0;https://www.music-park.sk/produkt/bici-soupravy/2016/telstar-maple
-SACH102;Sakae CH-102;4;https://www.music-park.sk/produkt/hardware-pro-bici/2017/ch-102
+SACH102;Sakae CH-102;3;https://www.music-park.sk/produkt/hardware-pro-bici/2017/ch-102
 SAAD12;Sakae AD-12;3;https://www.music-park.sk/produkt/hardware-pro-bici/2018/ad-12
 SASD1365MAMLG;Sakae SD1365MA/M-LG;1;https://www.music-park.sk/produkt/snare-bubinky/2021/sd1365ma-m-lg
 SASD1455MARLG;Sakae SD1455MA/R-LG;1;https://www.music-park.sk/produkt/snare-bubinky/2024/sd1455ma-r-lg
@@ -1097,7 +1097,7 @@ KRNANOKO2ORGR;KORG NanoKONTROL2-ORGR;0;https://www.music-park.sk/produkt/midi-ko
 KRNANOKO2W;KORG nanoKONTROL2-WH;10;https://www.music-park.sk/produkt/midi-kontrolery/1167/nanokontrol2-wh
 KRNANOKOST;KORG nanoKONTROL Studio;10;https://www.music-park.sk/produkt/midi-kontrolery/1168/nanokontrol-studio
 KRNANOKST;KORG nanoKEY Studio;3;https://www.music-park.sk/produkt/midi-kontrolery/1169/nanokey-studio
-KRNANOP2B;KORG nanoPAD2-BK;2;https://www.music-park.sk/produkt/midi-kontrolery/1170/nanopad2-bk
+KRNANOP2B;KORG nanoPAD2-BK;3;https://www.music-park.sk/produkt/midi-kontrolery/1170/nanopad2-bk
 KRNANOP2BLYL;KORG NanoPAD2-BLYL;0;https://www.music-park.sk/produkt/midi-kontrolery/1171/nanopad2-blyl
 KRNANOP2ORGR;KORG NnanoPAD2-ORGR;0;https://www.music-park.sk/produkt/midi-kontrolery/1172/nnanopad2-orgr
 KRNANOP2W;KORG nanoPAD2-WH;1;https://www.music-park.sk/produkt/midi-kontrolery/1173/nanopad2-wh
@@ -1151,7 +1151,7 @@ QL30.01477;Quik Lok RKSA-180-5;5;https://www.music-park.sk/produkt/propojovaci-k
 QL30.02099;Quik Lok MCR-614K-4,5 BK;20;https://www.music-park.sk/produkt/mikrofonni-kabely/1228/mcr-614k-45-bk
 QL30.02186;Quik Lok MCR-614K-6 BK;15;https://www.music-park.sk/produkt/mikrofonni-kabely/1229/mcr-614k-6-bk
 QL30.02176;Quik Lok STR-616K-2 BK;5;https://www.music-park.sk/produkt/propojovaci-kabely/1230/str-616k-2-bk
-QL10.01036;Quik Lok SL-931;1;https://www.music-park.sk/produkt/klavesove-stojany/1231/sl-931
+QL10.01036;Quik Lok SL-931;0;https://www.music-park.sk/produkt/klavesove-stojany/1231/sl-931
 QLCMCR615K2BK;Quik Lok MCR-615K-2 BK;0;https://www.music-park.sk/produkt/mikrofonni-kabely/1232/mcr-615k-2-bk
 QL30.01957;Quik Lok RKSA-120-1;15;https://www.music-park.sk/produkt/propojovaci-kabely/1233/rksa-120-1
 QL30.00322;Quik Lok RKSA-120-5;20;https://www.music-park.sk/produkt/propojovaci-kabely/1234/rksa-120-5
@@ -1262,7 +1262,7 @@ QL30.02082;Quik Lok STR-601K-9 BK;3;https://www.music-park.sk/produkt/nastrojove
 QL30.02204;Quik Lok STR-610K-2 BK;5;https://www.music-park.sk/produkt/propojovaci-kabely/1351/str-610k-2-bk
 QL30.02168;Quik Lok STR-604K-0,5 BK;5;https://www.music-park.sk/produkt/nastrojove-kabely/1352/str-604k-05-bk
 QL30.02169;Quik Lok STR-604K-1 BK;5;https://www.music-park.sk/produkt/nastrojove-kabely/1353/str-604k-1-bk
-QL30.02175;Quik Lok STR-602K-4,5 BK;2;https://www.music-park.sk/produkt/nastrojove-kabely/1354/str-602k-45-bk
+QL30.02175;Quik Lok STR-602K-4,5 BK;0;https://www.music-park.sk/produkt/nastrojove-kabely/1354/str-602k-45-bk
 QL30.02166;Quik Lok STR-603K-4,5 BK;0;https://www.music-park.sk/produkt/nastrojove-kabely/1355/str-603k-45-bk
 QL30.02124;Quik Lok STR-603K-6 BK;0;https://www.music-park.sk/produkt/nastrojove-kabely/1356/str-603k-6-bk
 QL30.02149;Quik Lok STR-604K-0,2 BK;5;https://www.music-park.sk/produkt/nastrojove-kabely/1357/str-604k-02-bk
@@ -1413,7 +1413,7 @@ KRLIANOWH;KORG Liano Pearl White;0;https://www.music-park.sk/produkt/digitalni-p
 KRPA5X61;KORG Pa5X-61;5;https://www.music-park.sk/produkt/aranzery/2373/pa5x-61
 KRPA5X76;KORG Pa5X-76;1;https://www.music-park.sk/produkt/aranzery/2374/pa5x-76
 KRPA5X88;KORG Pa5X-88;3;https://www.music-park.sk/produkt/aranzery/2375/pa5x-88
-GLTI-ACL-115R01M86;G&L Tribute ASAT Classic Gloss Black, MP;0;https://www.music-park.sk/produkt/elektricke-kytary/2376/tribute-asat-classic-gloss-black-mp
+GLTI-ACL-115R01M86;G&L Tribute ASAT Classic Gloss Black, MP;1;https://www.music-park.sk/produkt/elektricke-kytary/2376/tribute-asat-classic-gloss-black-mp
 GLTI-ACL-120R39M56;G&L Tribute ASAT Classic Butterscotch Blonde, MP;0;https://www.music-park.sk/produkt/elektricke-kytary/2377/tribute-asat-classic-butterscotch-blonde-mp
 GLTI-ACB-115R03R46;G&L Tribute ASAT Classic Bluesboy Candy Apple Red, RW;0;https://www.music-park.sk/produkt/elektricke-kytary/2378/tribute-asat-classic-bluesboy-candy-apple-red-rw
 GLTI-ACB-S71R46M76;G&L Tribute ASAT Classic Bluesboy Semi-Hollow Clear Orange, MP;0;https://www.music-park.sk/produkt/elektricke-kytary/2379/tribute-asat-classic-bluesboy-semi-hollow-clear-orange-mp
@@ -1658,7 +1658,7 @@ DR1NPB545;DR Strings Neon Pink NPB5-45;10;https://www.music-park.sk/produkt/pota
 DR1LH40;DR Strings Lo-Rider LH-40;15;https://www.music-park.sk/produkt/struny-na-baskytary/2679/lo-rider-lh-40
 DR1MLH45;DR Strings Lo-Rider MLH-45;10;https://www.music-park.sk/produkt/struny-na-baskytary/2680/lo-rider-mlh-45
 DR1MH45;DR Strings Lo-Rider MH-45;3;https://www.music-park.sk/produkt/struny-na-baskytary/2681/lo-rider-mh-45
-DR1LH540;DR Strings Lo-Rider LH5-40;3;https://www.music-park.sk/produkt/struny-na-baskytary/2682/lo-rider-lh5-40
+DR1LH540;DR Strings Lo-Rider LH5-40;2;https://www.music-park.sk/produkt/struny-na-baskytary/2682/lo-rider-lh5-40
 DR1MH545;DR Strings Lo-Rider MH5-45;4;https://www.music-park.sk/produkt/struny-na-baskytary/2683/lo-rider-mh5-45
 DR1PB40;DR Strings Pure Blues PB-40;15;https://www.music-park.sk/produkt/struny-na-baskytary/2684/pure-blues-pb-40
 DR1PB45100;DR Strings Pure Blues PB-45/100;10;https://www.music-park.sk/produkt/struny-na-baskytary/2685/pure-blues-pb-45-100
@@ -1671,7 +1671,7 @@ DR1NMR45;DR Strings Sunbeams NMR-45;10;https://www.music-park.sk/produkt/struny-
 DR1NLR540;DR Strings Sunbeams NLR5-40;5;https://www.music-park.sk/produkt/struny-na-baskytary/2692/sunbeams-nlr5-40
 DR1NMR545;DR Strings Sunbeams NMR5-45;5;https://www.music-park.sk/produkt/struny-na-baskytary/2693/sunbeams-nmr5-45
 EK06201009;EKO CS-10 Natural;5;https://www.music-park.sk/produkt/klasicke-kytary/2694/cs-10-natural
-KRNAUTILUS61AT;KORG Nautilus 61 AT;2;https://www.music-park.sk/produkt/workstation/2696/nautilus-61-at
+KRNAUTILUS61AT;KORG Nautilus 61 AT;3;https://www.music-park.sk/produkt/workstation/2696/nautilus-61-at
 KRNAUTILUS88AT;KORG Nautilus 88 AT;0;https://www.music-park.sk/produkt/workstation/2697/nautilus-88-at
 KROPSIXSE;KORG Opsix SE;0;https://www.music-park.sk/produkt/digitalni-syntezatory/2698/opsix-se
 KRWAVESTATESE;KORG Wavestate SE;0;https://www.music-park.sk/produkt/digitalni-syntezatory/2699/wavestate-se
@@ -1837,7 +1837,7 @@ DR2EH113PK;DR Strings Tite-Fit EH-11 3-Pack;10;https://www.music-park.sk/produkt
 DR2DEQ103PK;DR Strings Dragon Skin+ DEQ-10 3-Pack;10;https://www.music-park.sk/produkt/potazene-struny-na-elektricke-kytary/2892/dragon-skin-deq-10-3-pack
 DR2DDT123PK;DR Strings Drop-Down Tuning DDT-12 3-Pack;5;https://www.music-park.sk/produkt/struny-na-elektricke-kytary/2893/drop-down-tuning-ddt-12-3-pack
 EK05130920;EKO MM-300 Black;2;https://www.music-park.sk/produkt/elektricke-baskytary/2900/mm-300-black
-EK06130128;EKO CS-10 Natural Satin;2;https://www.music-park.sk/produkt/klasicke-kytary/2901/cs-10-natural-satin
+EK06130128;EKO CS-10 Natural Satin;3;https://www.music-park.sk/produkt/klasicke-kytary/2901/cs-10-natural-satin
 EK05130940;EKO MM-300 Metallic Blue;3;https://www.music-park.sk/produkt/elektricke-baskytary/2902/mm-300-metallic-blue
 EK05130930;EKO MM-300 Chrome Red;3;https://www.music-park.sk/produkt/elektricke-baskytary/2903/mm-300-chrome-red
 EK06130125;EKO CS-5 White Satin;5;https://www.music-park.sk/produkt/klasicke-kytary/2904/cs-5-white-satin
@@ -1889,7 +1889,7 @@ KRPOETRY;KORG Poetry;0;https://www.music-park.sk/produkt/digitalni-piana/2964/po
 KRMICRO2;KORG microKORG2;5;https://www.music-park.sk/produkt/digitalni-syntezatory/2965/microkorg2
 KROPSIXMK2;KORG Opsix mk II;5;https://www.music-park.sk/produkt/digitalni-syntezatory/2966/opsix-mk-ii
 KRMODWAVEM;KORG Modwave Module;5;https://www.music-park.sk/produkt/digitalni-syntezatory/2967/modwave-module
-KROPSIXM;KORG Opsix Module;4;https://www.music-park.sk/produkt/digitalni-syntezatory/2968/opsix-module
+KROPSIXM;KORG Opsix Module;5;https://www.music-park.sk/produkt/digitalni-syntezatory/2968/opsix-module
 KRWAVESTATEM;KORG Wavestate Module;5;https://www.music-park.sk/produkt/digitalni-syntezatory/2969/wavestate-module
 VXV846V;VOX V846 Vintage Wah;0;https://www.music-park.sk/produkt/kytarove-efekty/2970/v846-vintage-wah
 VXVRM1;VOX Real McCoy Wah;5;https://www.music-park.sk/produkt/kytarove-efekty/2971/real-mccoy-wah

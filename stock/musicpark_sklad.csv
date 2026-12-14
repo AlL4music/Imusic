@@ -48,7 +48,7 @@ KRPA300;KORG Pa300;0;https://www.music-park.sk/produkt/aranzery/112/pa300
 KRPA3X61;KORG Pa3X-61;0;https://www.music-park.sk/produkt/aranzery/113/pa3x-61
 KRPA3X76;KORG Pa3X-76;0;https://www.music-park.sk/produkt/aranzery/114/pa3x-76
 KRPA3XLE76;KORG Pa3X-Le;0;https://www.music-park.sk/produkt/aranzery/115/pa3x-le
-QL10.00100;Quik Lok MS-334;20;https://www.music-park.sk/produkt/notove-stojany/116/ms-334
+QL10.00100;Quik Lok MS-334;15;https://www.music-park.sk/produkt/notove-stojany/116/ms-334
 KRPA4X61;KORG Pa4X-61;0;https://www.music-park.sk/produkt/aranzery/117/pa4x-61
 KRPA4X76;KORG Pa4X-76;0;https://www.music-park.sk/produkt/aranzery/119/pa4x-76
 KRPA4X76O;KORG Pa4X Oriental 76;0;https://www.music-park.sk/produkt/aranzery/120/pa4x-oriental-76
@@ -262,7 +262,7 @@ KRWDX;KORG Wavedrum;0;https://www.music-park.sk/produkt/elektronicke-bici/537/wa
 KRWDXGLB;KORG WAVEDRUM Global Edition;0;https://www.music-park.sk/produkt/elektronicke-bici/539/wavedrum-global-edition
 KRWDXORT;KORG Wavedrum Oriental;0;https://www.music-park.sk/produkt/elektronicke-bici/540/wavedrum-oriental
 VXVFS1;VOX VFS-1;0;https://www.music-park.sk/produkt/nozni-prepinace-a-ovladace/541/vfs-1
-QL30.01978;Quik Lok RKSA-192-3;1;https://www.music-park.sk/produkt/propojovaci-kabely/542/rksa-192-3
+QL30.01978;Quik Lok RKSA-192-3;0;https://www.music-park.sk/produkt/propojovaci-kabely/542/rksa-192-3
 QL30.01665;Quik Lok RKSI-202-3;15;https://www.music-park.sk/produkt/nastrojove-kabely/543/rksi-202-3
 KRNCEP1BK;KORG NC-EP-1 BK;5;https://www.music-park.sk/produkt/sluchatka/544/nc-ep-1-bk
 KRTUTM60RD;KORG TM-60 RD;0;https://www.music-park.sk/produkt/chromaticke-ladicky/548/tm-60-rd
@@ -403,7 +403,7 @@ PHPPODK16;Phonic Powerpod K-16;0;https://www.music-park.sk/produkt/powermixy/145
 QL30.00219;Quik Lok AD-12-3K;1;https://www.music-park.sk/produkt/propojovaci-kabely/1460/ad-12-3k
 GLL1000-CLF-OST-CR;G&L USA CLF Research L-1000 Old School Tobacco, CR;0;https://www.music-park.sk/produkt/elektricke-baskytary/1462/usa-clf-research-l-1000-old-school-tobacco-cr
 QL30.00224;Quik Lok AD-13-5K;2;https://www.music-park.sk/produkt/propojovaci-kabely/1463/ad-13-5k
-QL30.00231;Quik Lok AD-15-3K;5;https://www.music-park.sk/produkt/propojovaci-kabely/1464/ad-15-3k
+QL30.00231;Quik Lok AD-15-3K;4;https://www.music-park.sk/produkt/propojovaci-kabely/1464/ad-15-3k
 GLL1000-CLF-NAT-MP;G&L USA CLF Research L-1000 Natural;0;https://www.music-park.sk/produkt/elektricke-baskytary/1465/usa-clf-research-l-1000-natural
 QLCAD303K;Quik Lok AD-30-3K;0;https://www.music-park.sk/produkt/propojovaci-kabely/1466/ad-30-3k
 QL30.00248;Quik Lok AD-40-3K;0;https://www.music-park.sk/produkt/propojovaci-kabely/1467/ad-40-3k
@@ -447,7 +447,7 @@ EK06216943;EKO Ranger XII VR EQ Honey Burst;0;https://www.music-park.sk/produkt/
 PHSAF2DC;Phonic Safari 2000DC;2;https://www.music-park.sk/produkt/prislusenstvi-pro-reproboxy/1508/safari-2000dc
 PHSAF3DC;Phonic Safari 3000DC;4;https://www.music-park.sk/produkt/prislusenstvi-pro-reproboxy/1509/safari-3000dc
 PHUSBR1;Phonic USBR-1;5;https://www.music-park.sk/produkt/prislusenstvi-pro-reproboxy/1510/usbr-1
-KRELECTR2B;KORG Electribe BL;15;https://www.music-park.sk/produkt/produkcni-nastroje/1514/electribe-bl
+KRELECTR2B;KORG Electribe BL;10;https://www.music-park.sk/produkt/produkcni-nastroje/1514/electribe-bl
 KRELECTR2SR;KORG Electribe Sampler RD;0;https://www.music-park.sk/produkt/produkcni-nastroje/1516/electribe-sampler-rd
 KRKAOSSDJ;KORG Kaoss DJ;0;https://www.music-park.sk/produkt/produkcni-nastroje/1523/kaoss-dj
 KRKO2S;KORG Kaossilator 2S;0;https://www.music-park.sk/produkt/produkcni-nastroje/1529/kaossilator-2s
@@ -460,7 +460,7 @@ KRVOLCABASS;KORG Volca Bass;20;https://www.music-park.sk/produkt/produkcni-nastr
 KRVOLCABEAT;KORG Volca Beats;10;https://www.music-park.sk/produkt/produkcni-nastroje/1545/volca-beats
 KRVOLCAFM;KORG Volca FM;0;https://www.music-park.sk/produkt/produkcni-nastroje/1546/volca-fm
 KRVOLCAKEYS;KORG Volca Keys;15;https://www.music-park.sk/produkt/produkcni-nastroje/1547/volca-keys
-KRVOLCAKICK;KORG Volca Kick;20;https://www.music-park.sk/produkt/produkcni-nastroje/1548/volca-kick
+KRVOLCAKICK;KORG Volca Kick;15;https://www.music-park.sk/produkt/produkcni-nastroje/1548/volca-kick
 KRVOLCAMIX;KORG Volca Mix;15;https://www.music-park.sk/produkt/produkcni-nastroje/1549/volca-mix
 KRVOLCASAMP;KORG Volca Sample;0;https://www.music-park.sk/produkt/produkcni-nastroje/1551/volca-sample
 QL10.00166;Quik Lok RS-513;2;https://www.music-park.sk/produkt/rackove-stojany/1552/rs-513
@@ -501,7 +501,7 @@ QL10.00315;Quik Lok SB-205;0;https://www.music-park.sk/produkt/stojany-pro-repro
 QL10.00775;Quik Lok SLS-15;0;https://www.music-park.sk/produkt/stojany-pro-repro-a-svetla/1625/sls-15
 QL10.00201;Quik Lok SP-180;2;https://www.music-park.sk/produkt/stojany-pro-repro-a-svetla/1626/sp-180
 QL10.01037;Quik Lok SP-282 BK;3;https://www.music-park.sk/produkt/stojany-pro-repro-a-svetla/1627/sp-282-bk
-KRPC300BK;KORG PC-300BK;20;https://www.music-park.sk/produkt/stolicky-a-lavice/1628/pc-300bk
+KRPC300BK;KORG PC-300BK;15;https://www.music-park.sk/produkt/stolicky-a-lavice/1628/pc-300bk
 KRPC300WH;KORG PC-300WH;20;https://www.music-park.sk/produkt/stolicky-a-lavice/1629/pc-300wh
 KRPC550WH;KORG PC-550-WH;0;https://www.music-park.sk/produkt/stolicky-a-lavice/1631/pc-550-wh
 KRPC770BK;KORG PC-770-BK;0;https://www.music-park.sk/produkt/stolicky-a-lavice/1632/pc-770-bk
@@ -908,7 +908,7 @@ VXV212HWX;VOX V212HWX;0;https://www.music-park.sk/produkt/kytarove-zesilovace/85
 VXV212NTG2;VOX V212NT G2;0;https://www.music-park.sk/produkt/kytarove-reproboxy/860/v212nt-g2
 QL10.00239;Quik Lok Z-728 EU;3;https://www.music-park.sk/produkt/klavesove-stojany/863/z-728-eu
 QL10.00088;Quik Lok GS-437;0;https://www.music-park.sk/produkt/kytarove-stojany/876/gs-437
-QL10.00081;Quik Lok FS-01;20;https://www.music-park.sk/produkt/kytarove-stojany/878/fs-01
+QL10.00081;Quik Lok FS-01;15;https://www.music-park.sk/produkt/kytarove-stojany/878/fs-01
 QL10.01022;Quik Lok GI-8;20;https://www.music-park.sk/produkt/kytarove-stojany/879/gi-8
 QL10.01014;Quik Lok GS-350-BB;5;https://www.music-park.sk/produkt/kytarove-stojany/880/gs-350-bb
 QL10.00083;Quik Lok GS-403;20;https://www.music-park.sk/produkt/kytarove-stojany/881/gs-403
@@ -1361,7 +1361,7 @@ QL99.00024;Quik Lok QMG-800 BK;2;https://www.music-park.sk/produkt/mikrofony/225
 AGDCB4P;Aguilar DCB-4P;0;https://www.music-park.sk/produkt/baskytarove-snimace/2271/dcb-4p
 KRARP2600M25;KORG ARP 2600 M;0;https://www.music-park.sk/produkt/analogove-syntezatory/2274/arp-2600-m
 QL10.00974;Quik Lok WS-422;5;https://www.music-park.sk/produkt/klavesove-stojany/2276/ws-422
-QL10.00777;Quik Lok WS-420;3;https://www.music-park.sk/produkt/klavesove-stojany/2277/ws-420
+QL10.00777;Quik Lok WS-420;2;https://www.music-park.sk/produkt/klavesove-stojany/2277/ws-420
 QL10.01083;Quik Lok GS-438-BB;20;https://www.music-park.sk/produkt/kytarove-stojany/2278/gs-438-bb
 QL30.00781;Quik Lok CM-186-4,5PN BK;1;https://www.music-park.sk/produkt/mikrofonni-kabely/2279/cm-186-45pn-bk
 QL30.01647;Quik Lok S-160-6AM BK;20;https://www.music-park.sk/produkt/nastrojove-kabely/2280/s-160-6am-bk

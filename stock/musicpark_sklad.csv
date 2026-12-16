@@ -18,7 +18,7 @@ KRMINILOGUE;KORG Minilogue;15;https://www.music-park.sk/produkt/analogove-syntez
 KRMINILOGUEPG;KORG Minilogue PG;0;https://www.music-park.sk/produkt/analogove-syntezatory/79/minilogue-pg
 KRMNT;KORG Monotron;0;https://www.music-park.sk/produkt/analogove-syntezatory/80/monotron
 KRMNTB;KORG Monotribe;0;https://www.music-park.sk/produkt/analogove-syntezatory/81/monotribe
-KRMONODELAY;KORG Monotron DELAY;4;https://www.music-park.sk/produkt/analogove-syntezatory/82/monotron-delay
+KRMONODELAY;KORG Monotron DELAY;3;https://www.music-park.sk/produkt/analogove-syntezatory/82/monotron-delay
 KRMONODUO;KORG Monotron DUO;20;https://www.music-park.sk/produkt/analogove-syntezatory/83/monotron-duo
 KRMONOLOGBK;KORG Monologue Black;15;https://www.music-park.sk/produkt/analogove-syntezatory/84/monologue-black
 KRMONOLOGBL;KORG Monologue Blue;15;https://www.music-park.sk/produkt/analogove-syntezatory/85/monologue-blue
@@ -447,7 +447,7 @@ EK06216943;EKO Ranger XII VR EQ Honey Burst;0;https://www.music-park.sk/produkt/
 PHSAF2DC;Phonic Safari 2000DC;2;https://www.music-park.sk/produkt/prislusenstvi-pro-reproboxy/1508/safari-2000dc
 PHSAF3DC;Phonic Safari 3000DC;4;https://www.music-park.sk/produkt/prislusenstvi-pro-reproboxy/1509/safari-3000dc
 PHUSBR1;Phonic USBR-1;5;https://www.music-park.sk/produkt/prislusenstvi-pro-reproboxy/1510/usbr-1
-KRELECTR2B;KORG Electribe BL;15;https://www.music-park.sk/produkt/produkcni-nastroje/1514/electribe-bl
+KRELECTR2B;KORG Electribe BL;10;https://www.music-park.sk/produkt/produkcni-nastroje/1514/electribe-bl
 KRELECTR2SR;KORG Electribe Sampler RD;0;https://www.music-park.sk/produkt/produkcni-nastroje/1516/electribe-sampler-rd
 KRKAOSSDJ;KORG Kaoss DJ;0;https://www.music-park.sk/produkt/produkcni-nastroje/1523/kaoss-dj
 KRKO2S;KORG Kaossilator 2S;0;https://www.music-park.sk/produkt/produkcni-nastroje/1529/kaossilator-2s
@@ -718,7 +718,7 @@ PHER12GE;Phonic ER-12GE;4;https://www.music-park.sk/produkt/prislusenstvi-pro-mi
 PHER14GE;Phonic ER-14GE;3;https://www.music-park.sk/produkt/prislusenstvi-pro-mixpulty/1964/er-14ge
 KRG1BAIRBK;KORG G1B Air BK;2;https://www.music-park.sk/produkt/digitalni-piana/1965/g1b-air-bk
 KRG1BAIRBR;KORG G1B Air BR;3;https://www.music-park.sk/produkt/digitalni-piana/1966/g1b-air-br
-KRG1BAIRWH;KORG G1B Air WH;1;https://www.music-park.sk/produkt/digitalni-piana/1967/g1b-air-wh
+KRG1BAIRWH;KORG G1B Air WH;0;https://www.music-park.sk/produkt/digitalni-piana/1967/g1b-air-wh
 VXCAMBRIDGE50;VOX Cambridge50;5;https://www.music-park.sk/produkt/kytarova-komba/1968/cambridge50
 KRTUVPT1;KORG VPT-1;20;https://www.music-park.sk/produkt/chromaticke-ladicky/1969/vpt-1
 VXTUVXT1;VOX VXT-1;10;https://www.music-park.sk/produkt/chromaticke-ladicky/1970/vxt-1
@@ -870,7 +870,7 @@ VXMINI5RMBK;VOX MINI5 RM-BK;0;https://www.music-park.sk/produkt/kytarova-komba/7
 VXMINI5RMCL;VOX MINI5 RM-CL;0;https://www.music-park.sk/produkt/kytarova-komba/779/mini5-rm-cl
 VXMINI5RMIV;VOX MINI5 RM-IV;0;https://www.music-park.sk/produkt/kytarova-komba/781/mini5-rm-iv
 VXMSB25;VOX Mini SuperBeetle;0;https://www.music-park.sk/produkt/kytarova-komba/782/mini-superbeetle
-VXMVX150C1;VOX MVX150C1;1;https://www.music-park.sk/produkt/kytarova-komba/783/mvx150c1
+VXMVX150C1;VOX MVX150C1;0;https://www.music-park.sk/produkt/kytarova-komba/783/mvx150c1
 VXNT15C1;VOX NT15C1;0;https://www.music-park.sk/produkt/kytarova-komba/784/nt15c1
 VXPF10;VOX Pathfinder 10;20;https://www.music-park.sk/produkt/kytarova-komba/786/pathfinder-10
 VXSBMINIBK;VOX Soundbox Mini BK;0;https://www.music-park.sk/produkt/kytarova-komba/792/soundbox-mini-bk
@@ -908,7 +908,7 @@ VXV212HWX;VOX V212HWX;0;https://www.music-park.sk/produkt/kytarove-zesilovace/85
 VXV212NTG2;VOX V212NT G2;0;https://www.music-park.sk/produkt/kytarove-reproboxy/860/v212nt-g2
 QL10.00239;Quik Lok Z-728 EU;3;https://www.music-park.sk/produkt/klavesove-stojany/863/z-728-eu
 QL10.00088;Quik Lok GS-437;0;https://www.music-park.sk/produkt/kytarove-stojany/876/gs-437
-QL10.00081;Quik Lok FS-01;20;https://www.music-park.sk/produkt/kytarove-stojany/878/fs-01
+QL10.00081;Quik Lok FS-01;15;https://www.music-park.sk/produkt/kytarove-stojany/878/fs-01
 QL10.01022;Quik Lok GI-8;20;https://www.music-park.sk/produkt/kytarove-stojany/879/gi-8
 QL10.01014;Quik Lok GS-350-BB;5;https://www.music-park.sk/produkt/kytarove-stojany/880/gs-350-bb
 QL10.00083;Quik Lok GS-403;20;https://www.music-park.sk/produkt/kytarove-stojany/881/gs-403
@@ -1032,7 +1032,7 @@ QL10.00065;Quik Lok BS-619;3;https://www.music-park.sk/produkt/klavesove-stojany
 QL10.00070;Quik Lok BX-718;5;https://www.music-park.sk/produkt/stolicky-a-lavice/1082/bx-718
 QL10.00095;Quik Lok M-91;3;https://www.music-park.sk/produkt/klavesove-stojany/1083/m-91
 QL10.00973;Quik Lok QL-742;10;https://www.music-park.sk/produkt/klavesove-stojany/1084/ql-742
-QL10.00133;Quik Lok QLX-3;3;https://www.music-park.sk/produkt/klavesove-stojany/1085/qlx-3
+QL10.00133;Quik Lok QLX-3;2;https://www.music-park.sk/produkt/klavesove-stojany/1085/qlx-3
 QL10.00135;Quik Lok QLX-4 EU;3;https://www.music-park.sk/produkt/klavesove-stojany/1086/qlx-4-eu
 QL10.00926;Quik Lok QLY-40;3;https://www.music-park.sk/produkt/klavesove-stojany/1087/qly-40
 QLSSL911BK;Quik Lok SL-911ALU BK;0;https://www.music-park.sk/produkt/klavesove-stojany/1088/sl-911alu-bk
@@ -1430,7 +1430,7 @@ GLTI-ASTD-C38R21R0;G&L Tribute ASAT Deluxe Carved Top Bright Blueburst, RW;3;htt
 GLTI-ASTD-C38R43R0;G&L Tribute ASAT Deluxe Carved Top Trans Black, RW;0;https://www.music-park.sk/produkt/elektricke-kytary/2388/tribute-asat-deluxe-carved-top-trans-black-rw
 GLTI-ASP-115R01M46;G&L Tribute ASAT Special Gloss Black, MP;1;https://www.music-park.sk/produkt/elektricke-kytary/2389/tribute-asat-special-gloss-black-mp
 GLTI-ASP-115R51M16;G&L Tribute ASAT Special Surf Green, MP;0;https://www.music-park.sk/produkt/elektricke-kytary/2390/tribute-asat-special-surf-green-mp
-GLTI-ASP-165R44R26;G&L Tribute ASAT Special Irish Ale, RW;5;https://www.music-park.sk/produkt/elektricke-kytary/2391/tribute-asat-special-irish-ale-rw
+GLTI-ASP-165R44R26;G&L Tribute ASAT Special Irish Ale, RW;4;https://www.music-park.sk/produkt/elektricke-kytary/2391/tribute-asat-special-irish-ale-rw
 GLTI-ASP-175R24R46;G&L Tribute ASAT Special Tobacco Sunburst, RW;0;https://www.music-park.sk/produkt/elektricke-kytary/2392/tribute-asat-special-tobacco-sunburst-rw
 GLTI-COM-111R56R46;G&L Tribute Comanche Olympic White, RW;0;https://www.music-park.sk/produkt/elektricke-kytary/2393/tribute-comanche-olympic-white-rw
 GLTI-COM-111R63M36;G&L Tribute Comanche Emerald Blue, MP;0;https://www.music-park.sk/produkt/elektricke-kytary/2394/tribute-comanche-emerald-blue-mp
@@ -2153,7 +2153,7 @@ GLFDJBMFD-SIL-RW;G&L USA Fullerton Deluxe JB MFD - Silver Metallic;0;https://www
 DR1DBQ5135;DR Strings Dragon Skin+ DBQ5-135;5;https://www.music-park.sk/produkt/potazene-struny-na-baskytary/3280/dragon-skin-dbq5-135
 DR1DBQ6135;DR Strings Dragon Skin+ DBQ6-135;5;https://www.music-park.sk/produkt/potazene-struny-na-baskytary/3281/dragon-skin-dbq6-135
 GLFDKIL5-BLB-MP;G&L USA Fullerton Deluxe Kiloton 5 - Blueburst;1;https://www.music-park.sk/produkt/elektricke-baskytary/3282/usa-fullerton-deluxe-kiloton-5-blueburst
-DXVIVOH1BK;Dexibell Vivo H1;2;https://www.music-park.sk/produkt/digitalni-piana/3283/vivo-h1
+DXVIVOH1BK;Dexibell Vivo H1;0;https://www.music-park.sk/produkt/digitalni-piana/3283/vivo-h1
 DXVIVOH5WH;Dexibell Vivo H5 White;0;https://www.music-park.sk/produkt/digitalni-piana/3284/vivo-h5-white
 DXVIVOH5BK;Dexibell Vivo H5 Black;0;https://www.music-park.sk/produkt/digitalni-piana/3285/vivo-h5-black
 DXVIVOH6WH;Dexibell Vivo H6 White;2;https://www.music-park.sk/produkt/digitalni-piana/3286/vivo-h6-white
@@ -2312,7 +2312,7 @@ ASUKRBM500;Ashdown UK-RBM-500;0;https://www.music-park.sk/produkt/baskytarove-ze
 ASUKRBM800;Ashdown UK-RBM-800;0;https://www.music-park.sk/produkt/baskytarove-zesilovace/3483/uk-rbm-800
 ASUKRBM112;Ashdown UK-RBM-112T;0;https://www.music-park.sk/produkt/baskytarove-reproboxy/3484/uk-rbm-112t
 ASUKRBM115;Ashdown UK-RBM-115T;1;https://www.music-park.sk/produkt/baskytarove-reproboxy/3485/uk-rbm-115t
-ASUKRBM210;Ashdown UK-RBM-210T;1;https://www.music-park.sk/produkt/baskytarove-reproboxy/3486/uk-rbm-210t
+ASUKRBM210;Ashdown UK-RBM-210T;0;https://www.music-park.sk/produkt/baskytarove-reproboxy/3486/uk-rbm-210t
 ASUKCTM100;Ashdown UK-CTM-100;0;https://www.music-park.sk/produkt/baskytarove-zesilovace/3487/uk-ctm-100
 ASUKCTM300;Ashdown UK-CTM-300;0;https://www.music-park.sk/produkt/baskytarove-zesilovace/3488/uk-ctm-300
 ASUKCL112H;Ashdown UK-CL-112H;0;https://www.music-park.sk/produkt/baskytarove-reproboxy/3489/uk-cl-112h
@@ -2370,7 +2370,7 @@ ET4STECD;Esteve 4STE CD;1;https://www.music-park.sk/produkt/klasicke-kytary/3568
 ET4STESP;Esteve 4STE SP;1;https://www.music-park.sk/produkt/klasicke-kytary/3569/4ste-sp
 ET9CBSP;Esteve 9CB SP;1;https://www.music-park.sk/produkt/klasicke-kytary/3570/9cb-sp
 ET8SP;Esteve 8 SP;1;https://www.music-park.sk/produkt/klasicke-kytary/3571/8-sp
-ET8CD;Esteve 8 SP;1;https://www.music-park.sk/produkt/klasicke-kytary/3572/8-sp
+ET8CD;Esteve 8 CD;1;https://www.music-park.sk/produkt/klasicke-kytary/3572/8-cd
 ET7SRSP;Esteve 7SR SP;1;https://www.music-park.sk/produkt/klasicke-kytary/3573/7sr-sp
 ET7SMSP;Esteve 7SM SP;1;https://www.music-park.sk/produkt/klasicke-kytary/3574/7sm-sp
 ET6PSSP;Esteve 6PS SP;2;https://www.music-park.sk/produkt/klasicke-kytary/3575/6ps-sp

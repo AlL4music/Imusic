@@ -18,7 +18,7 @@ KRMINILOGUE;KORG Minilogue;10;https://www.music-park.sk/produkt/analogove-syntez
 KRMINILOGUEPG;KORG Minilogue PG;0;https://www.music-park.sk/produkt/analogove-syntezatory/79/minilogue-pg
 KRMNT;KORG Monotron;0;https://www.music-park.sk/produkt/analogove-syntezatory/80/monotron
 KRMNTB;KORG Monotribe;0;https://www.music-park.sk/produkt/analogove-syntezatory/81/monotribe
-KRMONODELAY;KORG Monotron DELAY;1;https://www.music-park.sk/produkt/analogove-syntezatory/82/monotron-delay
+KRMONODELAY;KORG Monotron DELAY;0;https://www.music-park.sk/produkt/analogove-syntezatory/82/monotron-delay
 KRMONODUO;KORG Monotron DUO;15;https://www.music-park.sk/produkt/analogove-syntezatory/83/monotron-duo
 KRMONOLOGBK;KORG Monologue Black;15;https://www.music-park.sk/produkt/analogove-syntezatory/84/monologue-black
 KRMONOLOGBL;KORG Monologue Blue;15;https://www.music-park.sk/produkt/analogove-syntezatory/85/monologue-blue
@@ -56,7 +56,7 @@ KRPA50;KORG Pa50;0;https://www.music-park.sk/produkt/aranzery/122/pa50
 KRPA500;KORG PA500;0;https://www.music-park.sk/produkt/aranzery/123/pa500
 KRPA50SD;KORG Pa50SD;0;https://www.music-park.sk/produkt/aranzery/124/pa50sd
 KRPA588;KORG PA588;0;https://www.music-park.sk/produkt/aranzery/125/pa588
-KRPA600;KORG Pa600;3;https://www.music-park.sk/produkt/aranzery/127/pa600
+KRPA600;KORG Pa600;1;https://www.music-park.sk/produkt/aranzery/127/pa600
 KRPA700;KORG Pa700;0;https://www.music-park.sk/produkt/aranzery/128/pa700
 KRPA700OR;KORG Pa700 Oriental;3;https://www.music-park.sk/produkt/aranzery/129/pa700-oriental
 KRPA800;KORG PA800;0;https://www.music-park.sk/produkt/aranzery/131/pa800
@@ -913,7 +913,7 @@ QL10.01022;Quik Lok GI-8;20;https://www.music-park.sk/produkt/kytarove-stojany/8
 QL10.01014;Quik Lok GS-350-BB;5;https://www.music-park.sk/produkt/kytarove-stojany/880/gs-350-bb
 QL10.00083;Quik Lok GS-403;20;https://www.music-park.sk/produkt/kytarove-stojany/881/gs-403
 QL10.00087;Quik Lok GS-436;0;https://www.music-park.sk/produkt/kytarove-stojany/882/gs-436
-QL10.00089;Quik Lok GS-438;2;https://www.music-park.sk/produkt/kytarove-stojany/883/gs-438
+QL10.00089;Quik Lok GS-438;4;https://www.music-park.sk/produkt/kytarove-stojany/883/gs-438
 QL10.01057;Quik Lok GS-460;5;https://www.music-park.sk/produkt/kytarove-stojany/884/gs-460
 QL10.01065;Quik Lok GS-508;5;https://www.music-park.sk/produkt/kytarove-stojany/885/gs-508
 QL10.01066;Quik Lok GS-528;5;https://www.music-park.sk/produkt/kytarove-stojany/886/gs-528
@@ -1032,7 +1032,7 @@ QL10.00065;Quik Lok BS-619;3;https://www.music-park.sk/produkt/klavesove-stojany
 QL10.00070;Quik Lok BX-718;5;https://www.music-park.sk/produkt/stolicky-a-lavice/1082/bx-718
 QL10.00095;Quik Lok M-91;3;https://www.music-park.sk/produkt/klavesove-stojany/1083/m-91
 QL10.00973;Quik Lok QL-742;10;https://www.music-park.sk/produkt/klavesove-stojany/1084/ql-742
-QL10.00133;Quik Lok QLX-3;2;https://www.music-park.sk/produkt/klavesove-stojany/1085/qlx-3
+QL10.00133;Quik Lok QLX-3;3;https://www.music-park.sk/produkt/klavesove-stojany/1085/qlx-3
 QL10.00135;Quik Lok QLX-4 EU;3;https://www.music-park.sk/produkt/klavesove-stojany/1086/qlx-4-eu
 QL10.00926;Quik Lok QLY-40;3;https://www.music-park.sk/produkt/klavesove-stojany/1087/qly-40
 QLSSL911BK;Quik Lok SL-911ALU BK;0;https://www.music-park.sk/produkt/klavesove-stojany/1088/sl-911alu-bk
@@ -1044,7 +1044,7 @@ QLSSL913SL;Quik Lok SL-913ALU SL;0;https://www.music-park.sk/produkt/klavesove-s
 QLSSL913WH;Quik Lok SL-913ALU WH;0;https://www.music-park.sk/produkt/klavesove-stojany/1094/sl-913alu-wh
 QL10.01028;Quik Lok SL-930;5;https://www.music-park.sk/produkt/klavesove-stojany/1095/sl-930
 QL10.00207;Quik Lok T-10 BK;20;https://www.music-park.sk/produkt/klavesove-stojany/1096/t-10-bk
-QL10.00209;Quik Lok T-20 BK;5;https://www.music-park.sk/produkt/klavesove-stojany/1097/t-20-bk
+QL10.00209;Quik Lok T-20 BK;4;https://www.music-park.sk/produkt/klavesove-stojany/1097/t-20-bk
 QL10.00212;Quik Lok T-22;3;https://www.music-park.sk/produkt/klavesove-stojany/1098/t-22
 QL10.00943;Quik Lok WS-421;3;https://www.music-park.sk/produkt/klavesove-stojany/1099/ws-421
 QL10.00976;Quik Lok WS-650;3;https://www.music-park.sk/produkt/klavesove-stojany/1100/ws-650
@@ -1099,10 +1099,10 @@ KRNANOKO2ORGR;KORG NanoKONTROL2-ORGR;0;https://www.music-park.sk/produkt/midi-ko
 KRNANOKO2W;KORG nanoKONTROL2-WH;10;https://www.music-park.sk/produkt/midi-kontrolery/1167/nanokontrol2-wh
 KRNANOKOST;KORG nanoKONTROL Studio;5;https://www.music-park.sk/produkt/midi-kontrolery/1168/nanokontrol-studio
 KRNANOKST;KORG nanoKEY Studio;3;https://www.music-park.sk/produkt/midi-kontrolery/1169/nanokey-studio
-KRNANOP2B;KORG nanoPAD2-BK;3;https://www.music-park.sk/produkt/midi-kontrolery/1170/nanopad2-bk
+KRNANOP2B;KORG nanoPAD2-BK;2;https://www.music-park.sk/produkt/midi-kontrolery/1170/nanopad2-bk
 KRNANOP2BLYL;KORG NanoPAD2-BLYL;0;https://www.music-park.sk/produkt/midi-kontrolery/1171/nanopad2-blyl
 KRNANOP2ORGR;KORG NnanoPAD2-ORGR;0;https://www.music-park.sk/produkt/midi-kontrolery/1172/nnanopad2-orgr
-KRNANOP2W;KORG nanoPAD2-WH;1;https://www.music-park.sk/produkt/midi-kontrolery/1173/nanopad2-wh
+KRNANOP2W;KORG nanoPAD2-WH;0;https://www.music-park.sk/produkt/midi-kontrolery/1173/nanopad2-wh
 KRPADKONBK;KORG padKontrol BK;0;https://www.music-park.sk/produkt/midi-kontrolery/1176/padkontrol-bk
 KRTAK25;KORG Taktile 25;0;https://www.music-park.sk/produkt/midi-kontrolery/1177/taktile-25
 KRTAK49;KORG Taktile 49;0;https://www.music-park.sk/produkt/midi-kontrolery/1178/taktile-49
@@ -1307,7 +1307,7 @@ AGHCDB751CB;Aguilar DB 751 HC CB;0;https://www.music-park.sk/produkt/obaly-na-ap
 KRKONNECT;KORG KONNECT;0;https://www.music-park.sk/produkt/ozvucovaci-systemy/1426/konnect
 KRMMA130;KORG MMA130;0;https://www.music-park.sk/produkt/ozvucovaci-systemy/1427/mma130
 VXVGA3PSTR;VOX Giulietta VGA-3PS Red;0;https://www.music-park.sk/produkt/akusticke-kytary/2148/giulietta-vga-3ps-red
-VXVGA3PSTK;VOX Giulietta VGA-3PS Black;3;https://www.music-park.sk/produkt/akusticke-kytary/2149/giulietta-vga-3ps-black
+VXVGA3PSTK;VOX Giulietta VGA-3PS Black;2;https://www.music-park.sk/produkt/akusticke-kytary/2149/giulietta-vga-3ps-black
 VXVGA3PSNA;VOX Giulietta VGA-3PS Natural;1;https://www.music-park.sk/produkt/akusticke-kytary/2150/giulietta-vga-3ps-natural
 KROPSIX;KORG Opsix;0;https://www.music-park.sk/produkt/digitalni-syntezatory/2154/opsix
 KRNAUTILUS88;KORG Nautilus 88;0;https://www.music-park.sk/produkt/workstation/2155/nautilus-88
@@ -1816,7 +1816,7 @@ KRMODWAVEMK2;KORG Modwave mk II;3;https://www.music-park.sk/produkt/digitalni-sy
 ASSX112A;Ashdown SX-112A;0;https://www.music-park.sk/produkt/kytarove-reproboxy/2864/sx-112a
 EK05130071;EKO S-100 Chrome Red;3;https://www.music-park.sk/produkt/elektricke-kytary/2865/s-100-chrome-red
 EK05130072;EKO S-100 Metallic Blue;1;https://www.music-park.sk/produkt/elektricke-kytary/2866/s-100-metallic-blue
-EK05130100;EKO S-350 Sunburst Flamed;1;https://www.music-park.sk/produkt/elektricke-kytary/2867/s-350-sunburst-flamed
+EK05130100;EKO S-350 Sunburst Flamed;0;https://www.music-park.sk/produkt/elektricke-kytary/2867/s-350-sunburst-flamed
 EK05130120;EKO S-350 See Thru Blue Quilted;0;https://www.music-park.sk/produkt/elektricke-kytary/2868/s-350-see-thru-blue-quilted
 EK05130210;EKO VT-380 Cream;2;https://www.music-park.sk/produkt/elektricke-kytary/2869/vt-380-cream
 ASMICROKILL;Ashdown Micro-Killer;0;https://www.music-park.sk/produkt/kytarova-komba/2870/micro-killer
@@ -2200,7 +2200,7 @@ VXVFZ1;VOX VFZ-1 Fuzz;10;https://www.music-park.sk/produkt/kytarove-efekty/3328/
 VXVTB1;VOX VTB-1 Treble Booster;2;https://www.music-park.sk/produkt/kytarove-efekty/3329/vtb-1-treble-booster
 KRKPV;KORG Kaoss Pad V;20;https://www.music-park.sk/produkt/produkcni-nastroje/3330/kaoss-pad-v
 QL10.01164;Quik Lok DAS-001;2;https://www.music-park.sk/produkt/stojany-pro-pocitace-a-tablety/3331/das-001
-QL10.01166;Quik Lok GHS-001;5;https://www.music-park.sk/produkt/kytarove-stojany/3332/ghs-001
+QL10.01166;Quik Lok GHS-001;1;https://www.music-park.sk/produkt/kytarove-stojany/3332/ghs-001
 QL10.01165;Quik Lok PPS-001;5;https://www.music-park.sk/produkt/stojany/3333/pps-001
 ASUKSBM110;Ashdown UK-SBM-110-100;1;https://www.music-park.sk/produkt/baskytarova-komba/3334/uk-sbm-110-100
 ASUKSBM112;Ashdown UK-SBM-112-200;3;https://www.music-park.sk/produkt/baskytarova-komba/3335/uk-sbm-112-200

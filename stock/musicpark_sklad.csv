@@ -408,7 +408,7 @@ GLL1000-CLF-NAT-MP;G&L USA CLF Research L-1000 Natural;0;https://www.music-park.
 QLCAD303K;Quik Lok AD-30-3K;0;https://www.music-park.sk/produkt/propojovaci-kabely/1466/ad-30-3k
 QL30.00248;Quik Lok AD-40-3K;0;https://www.music-park.sk/produkt/propojovaci-kabely/1467/ad-40-3k
 QLCAD42K;Quik Lok AD-4-2,5K;0;https://www.music-park.sk/produkt/propojovaci-kabely/1468/ad-4-25k
-QL10.00364;Quik Lok Z-720L;4;https://www.music-park.sk/produkt/klavesove-stojany/1469/z-720l
+QL10.00364;Quik Lok Z-720L;3;https://www.music-park.sk/produkt/klavesove-stojany/1469/z-720l
 QL30.01255;Quik Lok FPC-120 K;2;https://www.music-park.sk/produkt/propojovaci-kabely/1470/fpc-120-k
 QL30.01399;Quik Lok FPC-150;5;https://www.music-park.sk/produkt/propojovaci-kabely/1471/fpc-150
 QL30.01627;Quik Lok FPC-Q;10;https://www.music-park.sk/produkt/propojovaci-kabely/1472/fpc-q
@@ -908,7 +908,7 @@ VXV212HWX;VOX V212HWX;0;https://www.music-park.sk/produkt/kytarove-zesilovace/85
 VXV212NTG2;VOX V212NT G2;0;https://www.music-park.sk/produkt/kytarove-reproboxy/860/v212nt-g2
 QL10.00239;Quik Lok Z-728 EU;3;https://www.music-park.sk/produkt/klavesove-stojany/863/z-728-eu
 QL10.00088;Quik Lok GS-437;0;https://www.music-park.sk/produkt/kytarove-stojany/876/gs-437
-QL10.00081;Quik Lok FS-01;15;https://www.music-park.sk/produkt/kytarove-stojany/878/fs-01
+QL10.00081;Quik Lok FS-01;10;https://www.music-park.sk/produkt/kytarove-stojany/878/fs-01
 QL10.01022;Quik Lok GI-8;20;https://www.music-park.sk/produkt/kytarove-stojany/879/gi-8
 QL10.01014;Quik Lok GS-350-BB;5;https://www.music-park.sk/produkt/kytarove-stojany/880/gs-350-bb
 QL10.00083;Quik Lok GS-403;20;https://www.music-park.sk/produkt/kytarove-stojany/881/gs-403
@@ -1026,7 +1026,7 @@ KRHAVIANST;KORG ST-H30-BK;0;https://www.music-park.sk/produkt/klavesove-stojany/
 KRSPST1BK;KORG SPST-1W-BK;0;https://www.music-park.sk/produkt/klavesove-stojany/1075/spst-1w-bk
 KRSPST1WH;KORG SPST-1W-WH;0;https://www.music-park.sk/produkt/klavesove-stojany/1076/spst-1w-wh
 KRSTB1BK;KORG STB1-BK;10;https://www.music-park.sk/produkt/klavesove-stojany/1077/stb1-bk
-KRSTB1WH;KORG STB1-WH;10;https://www.music-park.sk/produkt/klavesove-stojany/1078/stb1-wh
+KRSTB1WH;KORG STB1-WH;15;https://www.music-park.sk/produkt/klavesove-stojany/1078/stb1-wh
 KRSTSV1BK;KORG ST-SV1-BK;15;https://www.music-park.sk/produkt/klavesove-stojany/1080/st-sv1-bk
 QL10.00065;Quik Lok BS-619;3;https://www.music-park.sk/produkt/klavesove-stojany/1081/bs-619
 QL10.00070;Quik Lok BX-718;5;https://www.music-park.sk/produkt/stolicky-a-lavice/1082/bx-718
@@ -1044,7 +1044,7 @@ QLSSL913SL;Quik Lok SL-913ALU SL;0;https://www.music-park.sk/produkt/klavesove-s
 QLSSL913WH;Quik Lok SL-913ALU WH;0;https://www.music-park.sk/produkt/klavesove-stojany/1094/sl-913alu-wh
 QL10.01028;Quik Lok SL-930;5;https://www.music-park.sk/produkt/klavesove-stojany/1095/sl-930
 QL10.00207;Quik Lok T-10 BK;20;https://www.music-park.sk/produkt/klavesove-stojany/1096/t-10-bk
-QL10.00209;Quik Lok T-20 BK;3;https://www.music-park.sk/produkt/klavesove-stojany/1097/t-20-bk
+QL10.00209;Quik Lok T-20 BK;2;https://www.music-park.sk/produkt/klavesove-stojany/1097/t-20-bk
 QL10.00212;Quik Lok T-22;3;https://www.music-park.sk/produkt/klavesove-stojany/1098/t-22
 QL10.00943;Quik Lok WS-421;3;https://www.music-park.sk/produkt/klavesove-stojany/1099/ws-421
 QL10.00976;Quik Lok WS-650;3;https://www.music-park.sk/produkt/klavesove-stojany/1100/ws-650
@@ -1342,9 +1342,9 @@ VXVGHROCK;VOX VGH Rock;0;https://www.music-park.sk/produkt/sluchatka/2198/vgh-ro
 VXVGHBASS;VOX VGH Bass;0;https://www.music-park.sk/produkt/sluchatka/2199/vgh-bass
 VXVGHAC30;VOX VGH AC30;0;https://www.music-park.sk/produkt/sluchatka/2200/vgh-ac30
 KRSTWL;KORG ST-WL;2;https://www.music-park.sk/produkt/klavesove-stojany/2202/st-wl
-VXVMG50;VOX Mini Go 50;5;https://www.music-park.sk/produkt/kytarova-komba/2204/mini-go-50
+VXVMG50;VOX Mini Go 50;3;https://www.music-park.sk/produkt/kytarova-komba/2204/mini-go-50
 ASSTUDIOTOUR;Ashdown Studio Tourbus;2;https://www.music-park.sk/produkt/baskytarova-komba/2205/studio-tourbus
-VXVMG10;VOX Mini Go 10;5;https://www.music-park.sk/produkt/kytarova-komba/2206/mini-go-10
+VXVMG10;VOX Mini Go 10;4;https://www.music-park.sk/produkt/kytarova-komba/2206/mini-go-10
 VXVMG3;VOX Mini Go 3;4;https://www.music-park.sk/produkt/kytarova-komba/2207/mini-go-3
 KRKA430;KORG KA-430;0;https://www.music-park.sk/produkt/napajeci-adaptery/2208/ka-430
 KRMODWAVE;KORG Modwave;0;https://www.music-park.sk/produkt/digitalni-syntezatory/2225/modwave
@@ -1367,7 +1367,7 @@ QL30.00781;Quik Lok CM-186-4,5PN BK;1;https://www.music-park.sk/produkt/mikrofon
 QL30.01647;Quik Lok S-160-6AM BK;20;https://www.music-park.sk/produkt/nastrojove-kabely/2280/s-160-6am-bk
 QL30.02239;Quik Lok S-193K-3 BK;15;https://www.music-park.sk/produkt/nastrojove-kabely/2281/s-193k-3-bk
 QL30.01509;Quik Lok S-205-6 BK;20;https://www.music-park.sk/produkt/nastrojove-kabely/2282/s-205-6-bk
-QL30.01396;Quik Lok S-211-3 BK;4;https://www.music-park.sk/produkt/nastrojove-kabely/2283/s-211-3-bk
+QL30.01396;Quik Lok S-211-3 BK;3;https://www.music-park.sk/produkt/nastrojove-kabely/2283/s-211-3-bk
 QL30.02123;Quik Lok STR-603K-3 BK;1;https://www.music-park.sk/produkt/nastrojove-kabely/2284/str-603k-3-bk
 QL30.01374;Quik Lok VINTAGE BLACK - PNA5;0;https://www.music-park.sk/produkt/nastrojove-kabely/2285/vintage-black-pna5
 QL30.00587;Quik Lok CM-184-9PN BK;10;https://www.music-park.sk/produkt/nastrojove-kabely/2286/cm-184-9pn-bk

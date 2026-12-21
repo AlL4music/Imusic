@@ -56,7 +56,7 @@ KRPA50;KORG Pa50;0;https://www.music-park.sk/produkt/aranzery/122/pa50
 KRPA500;KORG PA500;0;https://www.music-park.sk/produkt/aranzery/123/pa500
 KRPA50SD;KORG Pa50SD;0;https://www.music-park.sk/produkt/aranzery/124/pa50sd
 KRPA588;KORG PA588;0;https://www.music-park.sk/produkt/aranzery/125/pa588
-KRPA600;KORG Pa600;1;https://www.music-park.sk/produkt/aranzery/127/pa600
+KRPA600;KORG Pa600;0;https://www.music-park.sk/produkt/aranzery/127/pa600
 KRPA700;KORG Pa700;0;https://www.music-park.sk/produkt/aranzery/128/pa700
 KRPA700OR;KORG Pa700 Oriental;3;https://www.music-park.sk/produkt/aranzery/129/pa700-oriental
 KRPA800;KORG PA800;0;https://www.music-park.sk/produkt/aranzery/131/pa800
@@ -1798,7 +1798,7 @@ GLFDCOM-MBM-CR;G&L USA Fullerton Deluxe Comanche - Midnight Blue Metallic;0;http
 GLFDACLA-OST-MP;G&L USA Fullerton Deluxe ASAT Classic Alnico - Old School Tobacco;1;https://www.music-park.sk/produkt/elektricke-kytary/2839/usa-fullerton-deluxe-asat-classic-alnico-old-school-tobacco
 GLFDPL2000-GRY-MP;G&L USA Fullerton Deluxe L-2000 - Grey Pearl;0;https://www.music-park.sk/produkt/elektricke-baskytary/2840/usa-fullerton-deluxe-l-2000-grey-pearl
 KRKEYSTAGE49;KORG Keystage 49;10;https://www.music-park.sk/produkt/midi-kontrolery/2841/keystage-49
-KRKEYSTAGE61;KORG Keystage 61;3;https://www.music-park.sk/produkt/midi-kontrolery/2842/keystage-61
+KRKEYSTAGE61;KORG Keystage 61;2;https://www.music-park.sk/produkt/midi-kontrolery/2842/keystage-61
 QL10.01021;Quik Lok MKS-4;2;https://www.music-park.sk/produkt/klavesove-stojany/2846/mks-4
 KRSQMPLARGEMSG;SEQUENZ MP-LARGE-MSG;15;https://www.music-park.sk/produkt/puzdra-na-klavesy/2847/mp-large-msg
 VXMK5MINIBK;VOX Mark V mini BK;4;https://www.music-park.sk/produkt/elektricke-kytary/2848/mark-v-mini-bk
@@ -1891,7 +1891,7 @@ KRPOETRY;KORG Poetry;0;https://www.music-park.sk/produkt/digitalni-piana/2964/po
 KRMICRO2;KORG microKORG2;4;https://www.music-park.sk/produkt/digitalni-syntezatory/2965/microkorg2
 KROPSIXMK2;KORG Opsix mk II;5;https://www.music-park.sk/produkt/digitalni-syntezatory/2966/opsix-mk-ii
 KRMODWAVEM;KORG Modwave Module;5;https://www.music-park.sk/produkt/digitalni-syntezatory/2967/modwave-module
-KROPSIXM;KORG Opsix Module;4;https://www.music-park.sk/produkt/digitalni-syntezatory/2968/opsix-module
+KROPSIXM;KORG Opsix Module;3;https://www.music-park.sk/produkt/digitalni-syntezatory/2968/opsix-module
 KRWAVESTATEM;KORG Wavestate Module;5;https://www.music-park.sk/produkt/digitalni-syntezatory/2969/wavestate-module
 VXV846V;VOX V846 Vintage Wah;0;https://www.music-park.sk/produkt/kytarove-efekty/2970/v846-vintage-wah
 VXVRM1;VOX Real McCoy Wah;5;https://www.music-park.sk/produkt/kytarove-efekty/2971/real-mccoy-wah
@@ -2112,7 +2112,7 @@ KRTUPBXCR;KORG Pitchblack X CR;10;https://www.music-park.sk/produkt/chromaticke-
 QL10.00919;Quik Lok LPH-001;0;https://www.music-park.sk/produkt/stojany-pro-pocitace-a-tablety/3230/lph-001
 GLFDLGYHB-TEA-MP;G&L USA Fullerton Deluxe Legacy HSS Matcha Green;0;https://www.music-park.sk/produkt/elektricke-kytary/3231/usa-fullerton-deluxe-legacy-hss-matcha-green
 KRHDTRXPL;KORG handytraxx play;0;https://www.music-park.sk/produkt/produkcni-nastroje/3233/handytraxx-play
-KRHDTRXTU;KORG handytraxx tube;1;https://www.music-park.sk/produkt/produkcni-nastroje/3234/handytraxx-tube
+KRHDTRXTU;KORG handytraxx tube;0;https://www.music-park.sk/produkt/produkcni-nastroje/3234/handytraxx-tube
 KRHDTRXTUJ;KORG handytraxx tube J;2;https://www.music-park.sk/produkt/produkcni-nastroje/3235/handytraxx-tube-j
 KRHDTRX1B;KORG handytraxx 1bit;2;https://www.music-park.sk/produkt/produkcni-nastroje/3236/handytraxx-1bit
 KRKRONOS361;KORG Kronos 3 61;5;https://www.music-park.sk/produkt/workstation/3237/kronos-3-61

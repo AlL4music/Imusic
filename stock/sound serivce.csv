@@ -1253,8 +1253,8 @@
 20000313,DiMarzio,[B-Stock] DiMarzio DP 160FBK Norton,0,,663334008564,"2027-02-28 00:00:00",0
 10000322,DiMarzio,DiMarzio DP 205BK Steve Morse Neck,0,"",663334012714,,0
 20000322,DiMarzio,[B-Stock] DiMarzio DP 205BK Steve Morse Neck,0,,663334012714,,0
-10000338,DiMarzio,DiMarzio DP 172C Twang King Neck,1,"",663334010130,,0
-20000338,DiMarzio,[B-Stock] DiMarzio DP 172C Twang King Neck,0,,663334010130,,0
+10000338,DiMarzio,DiMarzio DP 172C Twang King Neck,0,"",663334010130,"2026-12-26 00:00:00",0
+20000338,DiMarzio,[B-Stock] DiMarzio DP 172C Twang King Neck,0,,663334010130,"2026-12-26 00:00:00",0
 10000340,DiMarzio,DiMarzio DP 159FCR Evolution Bridge,0,"",663334008236,"2026-12-28 00:00:00",0
 20000340,DiMarzio,[B-Stock] DiMarzio DP 159FCR Evolution Bridge,0,,663334008236,"2026-12-28 00:00:00",0
 10000344,DiMarzio,DiMarzio DP 384W The Chopper T,1,"",663334013131,,0
@@ -1277,8 +1277,8 @@
 20000387,DiMarzio,[B-Stock] DiMarzio DP 166FBK The Breed Bridge,0,,663334009769,"2027-03-20 00:00:00",0
 10000396,DiMarzio,DiMarzio DP 166BK The Breed Bridge,1,"",663334009653,,0
 20000396,DiMarzio,[B-Stock] DiMarzio DP 166BK The Breed Bridge,0,,663334009653,,0
-10000401,DiMarzio,DiMarzio DP 138BK Virtual Acoustic BK,1,"",663334005099,,0
-20000401,DiMarzio,[B-Stock] DiMarzio DP 138BK Virtual Acoustic BK,0,,663334005099,,0
+10000401,DiMarzio,DiMarzio DP 138BK Virtual Acoustic BK,0,"",663334005099,"2026-12-28 00:00:00",0
+20000401,DiMarzio,[B-Stock] DiMarzio DP 138BK Virtual Acoustic BK,0,,663334005099,"2026-12-28 00:00:00",0
 10000403,DiMarzio,DiMarzio DP 402BK Virtual Vintage Blues,0,"",663334013209,"2027-03-20 00:00:00",0
 20000403,DiMarzio,[B-Stock] DiMarzio DP 402BK Virtual Vintage Blues,0,,663334013209,"2027-03-20 00:00:00",0
 10000414,DiMarzio,DiMarzio DP 193FBC Air Norten,0,"",663334012165,"2027-02-28 00:00:00",0
@@ -1383,8 +1383,8 @@
 20000549,DiMarzio,[B-Stock] DiMarzio DP 225W BC-1 Neck,0,,663334033269,"2027-03-20 00:00:00",0
 10000551,DiMarzio,DiMarzio ISCV2W Evolution Middle White,0,"",663334025813,"2027-03-20 00:00:00",0
 20000551,DiMarzio,[B-Stock] DiMarzio ISCV2W Evolution Middle White,0,,663334025813,"2027-03-20 00:00:00",0
-10000557,DiMarzio,DiMarzio DP 228FBK Crunch Lab,1,"",663334034099,,0
-20000557,DiMarzio,[B-Stock] DiMarzio DP 228FBK Crunch Lab,0,,663334034099,,0
+10000557,DiMarzio,DiMarzio DP 228FBK Crunch Lab,0,"",663334034099,"2026-12-26 00:00:00",0
+20000557,DiMarzio,[B-Stock] DiMarzio DP 228FBK Crunch Lab,0,,663334034099,"2026-12-26 00:00:00",0
 10000562,DiMarzio,DiMarzio DP 221BC D Activator X Neck,0,"",663334029729,"2027-03-20 00:00:00",0
 20000562,DiMarzio,[B-Stock] DiMarzio DP 221BC D Activator X Neck,0,,663334029729,"2027-03-20 00:00:00",0
 10000567,DiMarzio,DiMarzio DP 228BC Crunch Lab,0,"",663334034648,"2027-03-20 00:00:00",0
@@ -24195,8 +24195,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20004441,DiMarzio,[B-Stock] DiMarzio DD 2242 Steve Vai ClipLock Art Strap White,0,,663334046405,"2027-03-20 00:00:00",0
 10005779,DiMarzio,DiMarzio DD 2248 Jim Root #4 Black ClipLock,0,"",663334170803,"2027-04-28 00:00:00",0
 20005779,DiMarzio,[B-Stock] DiMarzio DD 2248 Jim Root #4 Black ClipLock,0,,663334170803,"2027-04-28 00:00:00",0
-10005146,DiMarzio,DiMarzio DD 2245 Steve Vai ClipLock Orange Universe,1,"",663334047624,,0
-20005146,DiMarzio,[B-Stock] DiMarzio DD 2245 Steve Vai ClipLock Orange Universe,0,,663334047624,,0
+10005146,DiMarzio,DiMarzio DD 2245 Steve Vai ClipLock Orange Universe,0,"",663334047624,"2027-03-21 00:00:00",0
+20005146,DiMarzio,[B-Stock] DiMarzio DD 2245 Steve Vai ClipLock Orange Universe,0,,663334047624,"2027-03-21 00:00:00",0
 10005514,DiMarzio,DiMarzio DD 2247 Floral Muse White ClipLock Strap,0,"",663334164253,"2027-03-20 00:00:00",0
 20005514,DiMarzio,[B-Stock] DiMarzio DD 2247 Floral Muse White ClipLock Strap,0,,663334164253,"2027-03-20 00:00:00",0
 10005520,DiMarzio,DiMarzio DD 3142 Steve Vai Art Strap White,1,"",663334047648,,0
@@ -28325,8 +28325,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20010491,Gator Frameworks,[B-Stock] Gator Frameworks GFW-ELITEGTRHNGSTD-BLK Elite Guitar Furniture Hanging Stand - Black,0,,716408558714,"2027-06-28 00:00:00",0
 10010423,Gator Frameworks,Gator Frameworks GFW-GTR-HNGRSCH Chrome Wall Mount Guitar Hanger,0,"",716408540054,"2027-06-28 00:00:00",0
 20010423,Gator Frameworks,[B-Stock] Gator Frameworks GFW-GTR-HNGRSCH Chrome Wall Mount Guitar Hanger,0,,716408540054,"2027-06-28 00:00:00",0
-10010425,Gator Frameworks,Gator Frameworks GFW-GTR-SEAT Guitar Seat/Stand Combo,1,"",716408544120,,0
-20010425,Gator Frameworks,[B-Stock] Gator Frameworks GFW-GTR-SEAT Guitar Seat/Stand Combo,0,,716408544120,,0
+10010425,Gator Frameworks,Gator Frameworks GFW-GTR-SEAT Guitar Seat/Stand Combo,0,"",716408544120,"2027-01-29 00:00:00",0
+20010425,Gator Frameworks,[B-Stock] Gator Frameworks GFW-GTR-SEAT Guitar Seat/Stand Combo,0,,716408544120,"2027-01-29 00:00:00",0
 10010426,Gator Frameworks,Gator Frameworks GFW-GTRSTOOL Guitar Stool with Stand,1,"",716408551753,,0
 20010426,Gator Frameworks,[B-Stock] Gator Frameworks GFW-GTRSTOOL Guitar Stool with Stand,0,,716408551753,,0
 10010475,Gator Frameworks,Gator Frameworks RI-GTRAU Rok-It Universal A Frame Guitar Stand,0,"",716408543888,"2027-01-29 00:00:00",0
@@ -31297,8 +31297,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20023767,Samson,[B-Stock] Samson GO MIC VIDEO USB Microphone/Camera,0,,809164027416,,0
 10023768,Samson,Samson Meteor USB Microphone,1,"",809164012733,,0
 20023768,Samson,[B-Stock] Samson Meteor USB Microphone,0,,809164012733,,0
-10023769,Samson,Samson Q2U Recording and Podcasting Pack Dynamic Microphone w/Accesory Pack,1,"",809164009665,,0
-20023769,Samson,[B-Stock] Samson Q2U Recording and Podcasting Pack Dynamic Microphone w/Accesory Pack,0,,809164009665,,0
+10023769,Samson,Samson Q2U Recording and Podcasting Pack Dynamic Microphone w/Accesory Pack,0,"",809164009665,"2027-02-20 00:00:00",0
+20023769,Samson,[B-Stock] Samson Q2U Recording and Podcasting Pack Dynamic Microphone w/Accesory Pack,0,,809164009665,"2027-02-20 00:00:00",0
 10023778,Samson,Samson C01U Pro USB Condenser Mic,1,"",809164016045,,0
 20023778,Samson,[B-Stock] Samson C01U Pro USB Condenser Mic,0,,809164016045,,0
 10023779,Samson,Samson UB1 USB Boundary Microphone,1,"",809164013891,,0
@@ -31469,8 +31469,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20023798,Samson,[B-Stock] Samson SR880 Closed Back Studio Headphones,0,,809164026136,,0
 10023799,Samson,Samson SR950 Closed Back Studio Headphones,1,"",809164014188,,0
 20023799,Samson,[B-Stock] Samson SR950 Closed Back Studio Headphones,0,,809164014188,,0
-10023800,Samson,Samson SR850 Semi-Open Studio Headphones,1,"",809164009788,,0
-20023800,Samson,[B-Stock] Samson SR850 Semi-Open Studio Headphones,0,,809164009788,,0
+10023800,Samson,Samson SR850 Semi-Open Studio Headphones,0,"",809164009788,"2027-02-20 00:00:00",0
+20023800,Samson,[B-Stock] Samson SR850 Semi-Open Studio Headphones,0,,809164009788,"2027-02-20 00:00:00",0
 10023808,Samson,Samson SR550 Closed Back Studio Headphones,0,"",809164017677,"2027-04-19 00:00:00",0
 20023808,Samson,[B-Stock] Samson SR550 Closed Back Studio Headphones,0,,809164017677,"2027-04-19 00:00:00",0
 10023809,Samson,Samson SR450 Closed Back On-Ear Headphones,0,"",809164017660,,1
@@ -31555,14 +31555,14 @@ John Petrucci Signature Model",0,83.7,,"",0
 20007262,Zoom,[B-Stock] Zoom APQ-2n Soft Case,0,,4515260017577,,1
 10007255,Zoom,Zoom CBL-8 Carrying Bag for L-8,1,"",4515260022878,,0
 20007255,Zoom,[B-Stock] Zoom CBL-8 Carrying Bag for L-8,0,,4515260022878,,0
-10002029,Zoom,Zoom AD-16E (EU) AC Adapter DC 9 V / 500 mA,1,"",4515260008742,,0
-20002029,Zoom,[B-Stock] Zoom AD-16E (EU) AC Adapter DC 9 V / 500 mA,0,,4515260008742,,0
+10002029,Zoom,Zoom AD-16E (EU) AC Adapter DC 9 V / 500 mA,0,"",4515260008742,"2027-01-20 00:00:00",0
+20002029,Zoom,[B-Stock] Zoom AD-16E (EU) AC Adapter DC 9 V / 500 mA,0,,4515260008742,"2027-01-20 00:00:00",0
 10004333,Zoom,Zoom AD-17F (UK) AC Adapter USB - DC5V,1,"",4515260016631,,0
 20004333,Zoom,[B-Stock] Zoom AD-17F (UK) AC Adapter USB - DC5V,0,,4515260016631,,0
 10004743,Zoom,Zoom CBF-1SP Carrying Bag for F1-SP,1,"",4515260019335,,1
 20004743,Zoom,[B-Stock] Zoom CBF-1SP Carrying Bag for F1-SP,2,,4515260019335,,1
-10005669,Zoom,Zoom HRM-7 Handy Recorder Mount 7-inch,1,"",4515260021734,,0
-20005669,Zoom,[B-Stock] Zoom HRM-7 Handy Recorder Mount 7-inch,0,,4515260021734,,0
+10005669,Zoom,Zoom HRM-7 Handy Recorder Mount 7-inch,0,"",4515260021734,"2027-01-20 00:00:00",0
+20005669,Zoom,[B-Stock] Zoom HRM-7 Handy Recorder Mount 7-inch,0,,4515260021734,"2027-01-20 00:00:00",0
 10005693,Zoom,"Zoom LBC-1 Lithium Battery Charger for BT-02, BT-03",1,"",4515260014859,,0
 20005693,Zoom,"[B-Stock] Zoom LBC-1 Lithium Battery Charger for BT-02, BT-03",1,,4515260014859,,0
 10005720,Zoom,Zoom PCF-6 Protective Case for F6,1,"",4515260022175,,0
@@ -31711,8 +31711,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20011041,Gator Frameworks,"[B-Stock] Gator Frameworks GFW-ACPNL1212PRED-8PK 8 Pack of Red 12x12"" Acoustic Pyramid Panel",0,,716408556727,,0
 10011047,Gator Frameworks,"Gator Frameworks GFW-ACPNL1212PRED-2PK 2 Pack of Red 12x12"" Acoustic Pyramid Panel",1,"",716408556789,,0
 20011047,Gator Frameworks,"[B-Stock] Gator Frameworks GFW-ACPNL1212PRED-2PK 2 Pack of Red 12x12"" Acoustic Pyramid Panel",0,,716408556789,,0
-10012266,Zoom,Zoom SSH-6e Stereo Shotgun Microphone Capsule for H6e/H5s/H6s,1,"",4515260029914,,0
-20012266,Zoom,[B-Stock] Zoom SSH-6e Stereo Shotgun Microphone Capsule for H6e/H5s/H6s,0,,4515260029914,,0
+10012266,Zoom,Zoom SSH-6e Stereo Shotgun Microphone Capsule for H6e/H5s/H6s,0,"",4515260029914,"2027-01-20 00:00:00",0
+20012266,Zoom,[B-Stock] Zoom SSH-6e Stereo Shotgun Microphone Capsule for H6e/H5s/H6s,0,,4515260029914,"2027-01-20 00:00:00",0
 10012267,Zoom,Zoom EXH-6e Dual XLR/TRS Combo Capsule for H6essential/H5s/H6s,1,"",4515260029907,,0
 20012267,Zoom,[B-Stock] Zoom EXH-6e Dual XLR/TRS Combo Capsule for H6essential/H5s/H6s,0,,4515260029907,,0
 10011861,Gator Frameworks,Gator Frameworks GFW-ELITEDESKRK-MPL Elite Series Furniture Desk 10U Rack MPL,1,"",716408556512,,0
@@ -31997,8 +31997,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20023785,Samson,[B-Stock] Samson Q6 3 Pack Dynamic Handheld Microphone,0,,809164005575,,0
 10023786,Samson,Samson Q6 Dynamic Handheld Microphone,1,"",809164019947,,0
 20023786,Samson,[B-Stock] Samson Q6 Dynamic Handheld Microphone,0,,809164019947,,0
-10023787,Samson,Samson CM11B Omni-directional Boundary Mic,1,"",809164004660,,0
-20023787,Samson,[B-Stock] Samson CM11B Omni-directional Boundary Mic,0,,809164004660,,0
+10023787,Samson,Samson CM11B Omni-directional Boundary Mic,0,"",809164004660,"2027-05-30 00:00:00",0
+20023787,Samson,[B-Stock] Samson CM11B Omni-directional Boundary Mic,0,,809164004660,"2027-05-30 00:00:00",0
 10023788,Samson,"Samson CM15P 15"" Mini Gooseneck Podium Mic",1,"",809164004684,,0
 20023788,Samson,"[B-Stock] Samson CM15P 15"" Mini Gooseneck Podium Mic",0,,809164004684,,0
 10023789,Samson,"Samson CM20P 20"" Mini Gooseneck Podium Mic",1,"",809164004691,,0
@@ -34201,8 +34201,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20010736,Gator,"[B-Stock] Gator GRC-BASE-10 10U Rack Base w/ casters, for Console Audio Racks",0,,716408503912,,0
 10010739,Gator,Gator GRB-3U 3U Audio Rack Bag,1,"",716408503462,,0
 20010739,Gator,[B-Stock] Gator GRB-3U 3U Audio Rack Bag,0,,716408503462,,0
-10010744,Gator,Gator GR-4S 4U Audio Rack; Shallow,1,"",716408501345,,0
-20010744,Gator,[B-Stock] Gator GR-4S 4U Audio Rack; Shallow,0,,716408501345,,0
+10010744,Gator,Gator GR-4S 4U Audio Rack; Shallow,0,"",716408501345,"2027-01-28 00:00:00",0
+20010744,Gator,[B-Stock] Gator GR-4S 4U Audio Rack; Shallow,0,,716408501345,"2027-01-28 00:00:00",0
 10010755,Gator,Gator GPA-SPKSTDBG-50DLX Speaker Stand Bag 50'' Interior/2 Compartments,1,"",716408530048,,0
 20010755,Gator,[B-Stock] Gator GPA-SPKSTDBG-50DLX Speaker Stand Bag 50'' Interior/2 Compartments,0,,716408530048,,0
 10010765,Gator,Gator G-MIXERBAG-2123 21'' x 23'' x 6'' Mixer/Gear Bag,1,"",716408537023,,0
@@ -34305,8 +34305,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20010768,Gator,[B-Stock] Gator G-MIXERBAG-1815 18'' x 15'' x 6.5'' Mixer/Gear Bag,0,,716408536989,,0
 10010772,Gator,Gator G-MIXERBAG-0909 9'' x 9'' x 2.75'' Mixer/Gear Bag,0,"",716408536958,"2027-01-28 00:00:00",0
 20010772,Gator,[B-Stock] Gator G-MIXERBAG-0909 9'' x 9'' x 2.75'' Mixer/Gear Bag,0,,716408536958,"2027-01-28 00:00:00",0
-10010777,Gator,"Gator GMC-2222 22"" x 22"" Mixer Cover",1,"",716408505480,,0
-20010777,Gator,"[B-Stock] Gator GMC-2222 22"" x 22"" Mixer Cover",0,,716408505480,,0
+10010777,Gator,"Gator GMC-2222 22"" x 22"" Mixer Cover",0,"",716408505480,"2027-06-29 00:00:00",0
+20010777,Gator,"[B-Stock] Gator GMC-2222 22"" x 22"" Mixer Cover",0,,716408505480,"2027-06-29 00:00:00",0
 10010779,Gator,Gator GM-5W 5 Wireless Systems Bag,1,"",716408502601,,0
 20010779,Gator,[B-Stock] Gator GM-5W 5 Wireless Systems Bag,0,,716408502601,,0
 10010859,Gator,Gator G-MIXERBAG-2621 26'' x 21'' x 8.5 '' Mixer/Gear Bag,0,"",716408545011,"2027-01-28 00:00:00",0
@@ -34331,8 +34331,8 @@ John Petrucci Signature Model",0,83.7,,"",0
 20011609,Shure,[B-Stock] Shure SH-SM7-WP Waterproof Case for Shure SM7 Microphone,0,,716408564555,,0
 10011726,Gator,"Gator G-PROR-8U-19 Pro-Series Molded Mil-Grade Rack Case 8U 19"" Wheel",1,"",716408525068,,0
 20011726,Gator,"[B-Stock] Gator G-PROR-8U-19 Pro-Series Molded Mil-Grade Rack Case 8U 19"" Wheel",0,,716408525068,,0
-10011836,Gator,"Gator GPA-CVR10 Nylon Speaker Cover Compact 10"" Speaker Cabinets",1,"",716408543390,,0
-20011836,Gator,"[B-Stock] Gator GPA-CVR10 Nylon Speaker Cover Compact 10"" Speaker Cabinets",0,,716408543390,,0
+10011836,Gator,"Gator GPA-CVR10 Nylon Speaker Cover Compact 10"" Speaker Cabinets",0,"",716408543390,"2027-01-21 00:00:00",0
+20011836,Gator,"[B-Stock] Gator GPA-CVR10 Nylon Speaker Cover Compact 10"" Speaker Cabinets",0,,716408543390,"2027-01-21 00:00:00",0
 10011837,Gator,"Gator GPA-CVR12 Nylon Speaker Cover Compact 12"" Speaker Cabinets",0,"",716408543383,"2027-01-21 00:00:00",0
 20011837,Gator,"[B-Stock] Gator GPA-CVR12 Nylon Speaker Cover Compact 12"" Speaker Cabinets",0,,716408543383,"2027-01-21 00:00:00",0
 10011878,Gator,"Gator G-TOUR 10U CAST 10U, Standard Audio Road Rack Case w/ Casters",1,"",716408506609,,0

@@ -200,7 +200,7 @@ KRB1SPBK;KORG B1SP-BK;0;https://www.music-park.sk/produkt/digitalni-piana/402/b1
 KRB1SPWH;KORG B1SP-WH;0;https://www.music-park.sk/produkt/digitalni-piana/403/b1sp-wh
 KRB1WH;KORG B1-WH;0;https://www.music-park.sk/produkt/digitalni-piana/404/b1-wh
 KRC1AIRBK;KORG C1 Air BK;0;https://www.music-park.sk/produkt/digitalni-piana/405/c1-air-bk
-KRC1AIRBR;KORG C1 Air BR;0;https://www.music-park.sk/produkt/digitalni-piana/406/c1-air-br
+KRC1AIRBR;KORG C1 Air BR;1;https://www.music-park.sk/produkt/digitalni-piana/406/c1-air-br
 KRC1AIRWH;KORG C1 Air WH;0;https://www.music-park.sk/produkt/digitalni-piana/407/c1-air-wh
 KRHAVIAN30;KORG Havian 30;0;https://www.music-park.sk/produkt/digitalni-piana/418/havian-30
 KRLP180BK;KORG LP-180 BK;0;https://www.music-park.sk/produkt/digitalni-piana/419/lp-180-bk
@@ -1897,7 +1897,7 @@ VXV846V;VOX V846 Vintage Wah;0;https://www.music-park.sk/produkt/kytarove-efekty
 VXVRM1;VOX Real McCoy Wah;5;https://www.music-park.sk/produkt/kytarove-efekty/2971/real-mccoy-wah
 VXVRM1LTD;VOX Real McCoy Wah Ltd;4;https://www.music-park.sk/produkt/kytarove-efekty/2972/real-mccoy-wah-ltd
 KRGSX;KORG Grandstage X;4;https://www.music-park.sk/produkt/stage-piana/2973/grandstage-x
-KRNTS1MK2;KORG NTS-1 mk II;5;https://www.music-park.sk/produkt/digitalni-syntezatory/2974/nts-1-mk-ii
+KRNTS1MK2;KORG NTS-1 mk II;4;https://www.music-park.sk/produkt/digitalni-syntezatory/2974/nts-1-mk-ii
 KRNTS3;KORG NTS-3;10;https://www.music-park.sk/produkt/produkcni-nastroje/2975/nts-3
 KRKR11;KORG KR-11;20;https://www.music-park.sk/produkt/bici-automaty/2976/kr-11
 DR4BTSBK;DR Strings Butter-Soft BTS-BK;10;https://www.music-park.sk/produkt/kytarove-prislusenstvi/2977/butter-soft-bts-bk
@@ -2235,7 +2235,7 @@ DSDTV-MTF;Duesenberg Starplayer TV Midnight Flake;0;https://www.music-park.sk/pr
 DSDTV-OCF;Duesenberg Starplayer TV Ocean Flake;0;https://www.music-park.sk/produkt/elektricke-kytary/3366/starplayer-tv-ocean-flake
 DSDTV-MRF;Duesenberg Starplayer TV Morello Flake;0;https://www.music-park.sk/produkt/elektricke-kytary/3367/starplayer-tv-morello-flake
 DSDTV-BPB;Duesenberg Starplayer TV Balboa Pearl Blue;0;https://www.music-park.sk/produkt/elektricke-kytary/3368/starplayer-tv-balboa-pearl-blue
-DSDTV-BPG;Duesenberg Starplayer TV Balboa Pearl Green;1;https://www.music-park.sk/produkt/elektricke-kytary/3369/starplayer-tv-balboa-pearl-green
+DSDTV-BPG;Duesenberg Starplayer TV Balboa Pearl Green;0;https://www.music-park.sk/produkt/elektricke-kytary/3369/starplayer-tv-balboa-pearl-green
 DSDTV-BPR;Duesenberg Starplayer TV Balboa Pearl Red;0;https://www.music-park.sk/produkt/elektricke-kytary/3370/starplayer-tv-balboa-pearl-red
 DSDTV-DT-CTB;Duesenberg Starplayer TV Duo Tone Catalina Blue;0;https://www.music-park.sk/produkt/elektricke-kytary/3371/starplayer-tv-duo-tone-catalina-blue
 DSDTV-DT-CTR;Duesenberg Starplayer TV Duo Tone Catalina Red;0;https://www.music-park.sk/produkt/elektricke-kytary/3372/starplayer-tv-duo-tone-catalina-red
@@ -2251,7 +2251,7 @@ DSDTV-PC-VNW;Duesenberg Starplayer TV Phonic Venetian White;0;https://www.music-
 DSDTV-PC-BPR;Duesenberg Starplayer TV Phonic Balboa Pearl Red;0;https://www.music-park.sk/produkt/elektricke-kytary/3382/starplayer-tv-phonic-balboa-pearl-red
 DSDAC-JD-CTG;Duesenberg Alliance Series Jeff DaRosa Catalina Green Burst;1;https://www.music-park.sk/produkt/elektricke-kytary/3383/alliance-series-jeff-darosa-catalina-green-burst
 DSDAC-JW-BK;Duesenberg Alliance Series Joe Walsh Black;0;https://www.music-park.sk/produkt/elektricke-kytary/3384/alliance-series-joe-walsh-black
-DSDAC-JW-GB;Duesenberg Alliance Series Joe Walsh Gold Burst;1;https://www.music-park.sk/produkt/elektricke-kytary/3385/alliance-series-joe-walsh-gold-burst
+DSDAC-JW-GB;Duesenberg Alliance Series Joe Walsh Gold Burst;0;https://www.music-park.sk/produkt/elektricke-kytary/3385/alliance-series-joe-walsh-gold-burst
 DSDCR-TBK;Duesenberg Starplayer CBR Transparent Black;0;https://www.music-park.sk/produkt/elektricke-kytary/3386/starplayer-cbr-transparent-black
 DSDCR-CTG;Duesenberg Starplayer CBR Catalina Green;0;https://www.music-park.sk/produkt/elektricke-kytary/3387/starplayer-cbr-catalina-green
 DSDCR-TBB;Duesenberg Starplayer CBR Tobacco Burst;1;https://www.music-park.sk/produkt/elektricke-kytary/3388/starplayer-cbr-tobacco-burst
@@ -2289,7 +2289,7 @@ DSDJT-VW-S;Duesenberg Julietta Vintage White;1;https://www.music-park.sk/produkt
 DSDJT-CHG-S;Duesenberg Julietta Catalina Harbor Green;0;https://www.music-park.sk/produkt/elektricke-kytary/3421/julietta-catalina-harbor-green
 DSDJT-CTR-S;Duesenberg Julietta Catalina Red;1;https://www.music-park.sk/produkt/elektricke-kytary/3422/julietta-catalina-red
 DSDJT-CTB-S;Duesenberg Julietta Catalina Blue;1;https://www.music-park.sk/produkt/elektricke-kytary/3423/julietta-catalina-blue
-DSDJT-D6-CBK-S;Duesenberg Julietta Baritone Catalina Black;0;https://www.music-park.sk/produkt/elektricke-kytary/3424/julietta-baritone-catalina-black
+DSDJT-D6-CBK-S;Duesenberg Julietta Baritone Catalina Black;1;https://www.music-park.sk/produkt/elektricke-kytary/3424/julietta-baritone-catalina-black
 DSDJT-D6-CTR;Duesenberg Julietta Baritone Catalina Red;0;https://www.music-park.sk/produkt/elektricke-kytary/3425/julietta-baritone-catalina-red
 DSDAC-CC-BK;Duesenberg Alliance Series Chris Chaney Black;0;https://www.music-park.sk/produkt/elektricke-baskytary/3426/alliance-series-chris-chaney-black
 DSDBB-DBK;Duesenberg Starplayer Bass Deep Black;1;https://www.music-park.sk/produkt/elektricke-baskytary/3427/starplayer-bass-deep-black

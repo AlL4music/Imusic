@@ -83,7 +83,7 @@ RBX-2B;RBX - Double Bass Guitar Gig Bag (Reunion Blues) [expected 2027-01-15];0;
 RBX-2E;RBX - Double Electric Guitar Gig Bag (Reunion Blues) [expected 2027-01-15];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 RBX-A2;RBX - Dreadnought Guitar Gig Bag (Reunion Blues);3;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 RBX-B4;RBX - Electric Bass Guitar Gig Bag (Reunion Blues);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-RBX-E1;RBX - Electric Guitar Gig Bag (Reunion Blues);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+RBX-E1;RBX - Electric Guitar Gig Bag (Reunion Blues) [expected 2027-01-15];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 RBX-LP;RBX - LP Style Guitar Gig Bag (Reunion Blues);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 RBX-335;RBX - Semi/Hollow Guitar Gig Bag (Reunion Blues) [expected 2027-01-15];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 RBXOB4;RBX Oxford - Bass Guitar Gig Bag (Reunion Blues);0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
@@ -108,7 +108,7 @@ DUO-24-HC;DUO-24 Flight Case (Temple) [expected 2027-01-15];0;https://codots.app
 DUO-24-GM;DUO-24 Pedalboard - Gunmetal (Temple) [expected 2027-01-15];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 DUO-24-TR;DUO-24 Pedalboard - Temple Red (Temple) [expected 2027-01-15];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 DUO-24-VW;DUO-24 Pedalboard - Vintage White (Temple) [expected 2027-01-15];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-DUO-24-SC;DUO-24 Soft Case (Temple);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+DUO-24-SC;DUO-24 Soft Case (Temple);4;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 DUO-34-HC;DUO-34 Flight Case (Temple);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 DUO-34-GM;DUO-34 Pedalboard - Gunmetal (Temple) [expected 2027-01-15];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 DUO-34-VW;DUO-34 Pedalboard - Vintage White (Temple);2;https://codots.app/availability-by-product/buy/musifacts-europe-bv
@@ -316,7 +316,7 @@ H7FST3BL;Factory Standard T3: Hype 7, Blue Burst (Ormsby);1;https://codots.app/a
 02-PT1-0004;PT-100. Pete Thorn Signature 100W, 230V (Suhr);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 02-PT1-0005;PT-100. Pete Thorn Signature, 100W (UK), 240V (Suhr);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 02-PT2-0005;PT-15 I.R. Pete Thorn Signature, 15W (UK), 240V (Suhr);0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-02-PT2-0004;PT-15 I.R. Pete Thorn Signature, 15W, 230V (Suhr);0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+02-PT2-0004;PT-15 I.R. Pete Thorn Signature, 15W, 230V (Suhr) [expected 2027-03-31];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 02-PT3-0004;PT-15. Pete Thorn Signature, 15W (UK), 240V (Suhr);0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 02-PT3-0003;PT-15. Pete Thorn Signature, 15W, 230V (Suhr);0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 04-63P-0002;Pickup. V63+. Single Coil. Bridge. Black (Suhr) [expected 2027-02-26];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
@@ -590,9 +590,9 @@ MP-SP3;Performer 600, Speaker 3 ft. - straight 1/4" plugs (600581) (Monster);2;h
 RS-RK8;RK8 Stage Cab (Red Sound);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 RS-RS12P;RS 12 PRO/M (Red Sound);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 07-RCL-0001;Reactive Load Box. Recording Interface (Suhr) [expected 2027-02-26];0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-07-RCL-0003;Reactive Load IR (Suhr);4;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+07-RCL-0003;Reactive Load IR (Suhr);3;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 MS-XX10;Studio Pro 2000, Microphone 10 ft. XLR (600573) (Monster);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
-MS-XX100;Studio Pro 2000, Microphone 100 ft. XLR (60017) (Monster);0;https://codots.app/availability-by-product/buy/musifacts-europe-bv
+MS-XX100;Studio Pro 2000, Microphone 100 ft. XLR (60017) (Monster);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 MS-XX20;Studio Pro 2000, Microphone 20 ft. XLR (60002) (Monster);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 MS-XX30;Studio Pro 2000, Microphone 30 ft. XLR (600574) (Monster);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv
 MS-XX5;Studio Pro 2000, Microphone 5 ft. XLR (600572) (Monster);1;https://codots.app/availability-by-product/buy/musifacts-europe-bv

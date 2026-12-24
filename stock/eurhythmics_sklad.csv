@@ -1726,7 +1726,7 @@ DS530BB;Hercules saxophone stand, alto/tenor + case;4;;EUR;0
 DS531BB;Hercules soprano saxophone stand, with case;3;;EUR;0
 DS532BB;Hercules stand, double stand for alto/tenor saxophone and flute/clarinet + case;12;;EUR;0
 DS533BB;Hercules stand, double stand for alto/tenor and soprano saxophone with case;2;;EUR;0
-DS535B;Hercules instrument stand, for baritone saxophone;5;;EUR;0
+DS535B;Hercules instrument stand, for baritone saxophone;4;;EUR;0
 DS536B;Hercules stand for baritone and alto/tenor saxophone;1;;EUR;0
 DS537B;Hercules stand, double wind instrument for alto and tenor saxophone;5;;EUR;0
 DS538B;Hercules wind instrument stand, 5 instruments, for alto/tenor saxophone, soprano saxophone, flute/cl;5;;EUR;0
@@ -4853,7 +4853,7 @@ KSH-307RSP;Klotz instrument cable, Shure TQG (mini XLR 4p) bodypack to mono jack
 KT-CC060;Klotz MiniLink Pro stereo twin cable with gold-plated metal RCA plugs - 0.6m;0;;EUR;0
 KT-CC090;Klotz stereo twin cable, gold-plated metal RCA plugs - 0.9m;0;;EUR;0
 KT-CC150;Klotz twin stereo cable, gold-plated metal RCA plugs - 1.5m;0;;EUR;0
-KT-CC300;Klotz MiniLink Pro stereo twin cable, gold-plated metal RCA plugs - 3m;2;;EUR;0
+KT-CC300;Klotz MiniLink Pro stereo twin cable, gold-plated metal RCA plugs - 3m;0;;EUR;0
 KT-CC600;Klotz stereo twin cable, MiniLink Pro gold-plated metal RCA plugs - 6m;0;;EUR;0
 KT-CJ090;Klotz stereo twin cable, MiniLink Pro gold-plated RCA and jack plugs - 0.9m;0;;EUR;0
 KT-CJ150;Klotz MiniLink Pro stereo twin cable, gold-plated metal RCA and jack connectors - 1.5m;0;;EUR;0
@@ -9946,7 +9946,7 @@ YCDAED10.0;Klotz cable, YAMAHA D-Sub 25p male - D-Sub 25p male 8-channel digital
 46200 M 4 045/105;Warwick Bass String Set, 4-string, medium gauge, nickel-plated steel, warm tone;181;;USD;0
 46210 ML 4 040/100;Warwick Bass String Set, Nickel-Plated Steel, Medium Light, .040-.100;157;;USD;0
 46300 ML 5B 040/130;Warwick Bass String Set, 5-string, Nickel-Plated Steel, Medium Light, .040-.130;169;;USD;0
-46301 M 5B 045/135;Warwick Bass String Set, Nickel-Plated Steel, 5-String, Medium Gauge;149;;USD;0
+46301 M 5B 045/135;Warwick Bass String Set, Nickel-Plated Steel, 5-String, Medium Gauge;148;;USD;0
 49A111;SHURE microphone windscreen, for SM81, SM63B, LV microphones, black;2;;USD;0
 49A130;SHURE windscreen for SM63, VP64 microphones, black;0;;USD;0
 4ZONE-EU;RF Venue, diversity antenna combiner, 2x4 in, 2x 1 out, switchable DC, attenuation, EU plug;0;;USD;0
@@ -10139,7 +10139,7 @@ AMVL-WS;SHURE windscreen, for MOTIV MVL microphone;0;;USD;0
 ANXNC;SHURE microphone case, for NXN8/C, NXN8/S wired microphone;0;;USD;0
 AP08;Yealink AVHub Meeting Audio & Video Processor, Multi-camera, AI Chipset, PoE;0;;USD;0
 ARPWC;SHURE wireless microphone head (capsule), zipper case;1;;USD;0
-ASP1MKIIPEDAL;Alesis pedal, sustain, universal, polarity switch, 1.5m cable, 6.3mm Jack connector (TS);15;;USD;0
+ASP1MKIIPEDAL;Alesis pedal, sustain, universal, polarity switch, 1.5m cable, 6.3mm Jack connector (TS);14;;USD;0
 ASP2;Alesis sustain pedal, universal;3;;USD;0
 ATTENUATOR KIT - 6dB;RF Venue Attenuator Kit, -6dB (2pk);0;;USD;0
 AUTOTUNE;HeadRush AUTOTUNE;0;;USD;0
@@ -10515,11 +10515,11 @@ G6A;"SHURE gooseneck, 15 cm length, 5/8"" thread on both ends, chrome-plated";0;
 GAV-LTOFFICE;Gator laptop and projector padded bag, checkpoint friendly, airport standard size;0;;USD;0
 GAV-LTOFFICE-W;Gator laptop and projector padded bag, checkpoint friendly, airport standard size;0;;USD;0
 GB-4G-ACOUELECT;Gator guitar case, dual guitar case for acoustic and electric guitar with 20mm padding;4;;USD;0
-GB-4G-ACOUSTIC;Gator 4G soft case for acoustic guitar, 20 mm thick padding;54;;USD;0
-GB-4G-BASS;Gator gig bag for bass guitar, 20 mm thick padding;32;;USD;0
+GB-4G-ACOUSTIC;Gator 4G soft case for acoustic guitar, 20 mm thick padding;50;;USD;0
+GB-4G-BASS;Gator gig bag for bass guitar, 20 mm thick padding;30;;USD;0
 GB-4G-BASSX2;Gator gig bag 2 bass guitars, 20 mm padding;16;;USD;0
 GB-4G-CLASSIC;Gator guitar case, 20 mm thick padding for classical guitar;48;;USD;0
-GB-4G-ELECTRIC;Gator gig bag for electric guitar, 20 mm thick padding;81;;USD;0
+GB-4G-ELECTRIC;Gator gig bag for electric guitar, 20 mm thick padding;80;;USD;0
 GB-4G-ELECX2;Gator 4G soft case 2 pieces for electric guitar, 20 mm thick padding;17;;USD;0
 GB-4G-JMASTER;Gator guitar case for Jazzmaster electric guitar, 20 mm thick padding;10;;USD;0
 GB-4G-MINIACOU;Gator 4G gig bag for mini acoustic guitar, 20 mm padding;0;;USD;0
@@ -10529,7 +10529,7 @@ GB-4G-UKE TEN;Gator soft case for tenor ukulele, 20 mm thick padding;2;;USD;0
 GBE-AC-BASS;Gator gig bag for acoustic bass guitar, 10 mm padding;4;;USD;0
 GBE-BASS;Gator economy gig bag for bass guitar, 10 mm thick padding;38;;USD;0
 GBE-CLASSIC;Gator Economy soft case for classical guitar, 10 mm thick padding;70;;USD;0
-GBE-DREAD;Gator guitar gig bag, economy for dreadnought acoustic guitar, 10 mm padding;66;;USD;0
+GBE-DREAD;Gator guitar gig bag, economy for dreadnought acoustic guitar, 10 mm padding;61;;USD;0
 GBE-ELECT;Gator economy gig bag for electric guitar, 10 mm thick padding;34;;USD;0
 GBE-EXTREME-1;Gator case, economy soft case for unique electric guitar shapes (Flying V, Explorer), 10 mm padding;17;;USD;0
 GBE-JMASTER;Gator gig bag for Jazzmaster style electric guitar, 10mm padding;0;;USD;0
@@ -11239,7 +11239,7 @@ MX424/N;"SHURE gooseneck 24"" microphone, without capsule, built-in XLR preamp, 
 MX424/S;"SHURE gooseneck microphone 24"", supercardioid capsule, built-in XLR preamp, A400SM mount";0;;USD;0
 Neckband for WH63/WH67;Yealink Neckband, for WH63/WH67 headsets, secure fit, easy to attach;0;;USD;0
 NITROAMPPROXEU;Akesis 8” Compact Floor Monitor for Electronic Drums;1;;USD;0
-NITROMAXEXPACK;"Alesis drum accessory for NITROMAX, 8"" dual zone mesh pad, 10"" cymbal, cables, mounting bracket";1;;USD;0
+NITROMAXEXPACK;"Alesis drum accessory for NITROMAX, 8"" dual zone mesh pad, 10"" cymbal, cables, mounting bracket";0;;USD;0
 NITROMAXKITXEUK;Alesis electronic drum set, 440 sounds, 8 triggers, Bluetooth;3;;USD;0
 NITROPROKITXEUK;Alesis drum kit;0;;USD;0
 NITROPROKITZXEUK;Alesis drum kit;0;;USD;0
@@ -11881,7 +11881,7 @@ SE215DYBK+UNI-EFS;SHURE earphones, cable built-in control and microphone, RMCE-U
 SE425-CL-EFS;SHURE two-way in-ear earphones, detachable cable, 3.5mm jack, transparent insulation;1;;USD;0
 SE425-CL-LEFT;SHURE earpiece replacement SE425 - LEFT side, transparent;0;;USD;0
 SE425-CL-RIGHT;SHURE earpiece replacement SE425 - RIGHT side, transparent;0;;USD;0
-SE535-CL-EFS;SHURE in-ear earphones, three drivers, detachable cable, 3.5mm jack, transparent insulation;2;;USD;0
+SE535-CL-EFS;SHURE in-ear earphones, three drivers, detachable cable, 3.5mm jack, transparent insulation;0;;USD;0
 SE535-CL-LEFT;SHURE earphone replacement SE535 - LEFT side, transparent;1;;USD;0
 SE535-CL-RIGHT;SHURE earphone replacement SE535 - RIGHT side, transparent;1;;USD;0
 SE53BABK+UNI-EFS;SHURE AONIC5 earphones, in-line controls and microphone, RMCE-UNI 3.5mm jack, black;2;;USD;1
@@ -11950,7 +11950,7 @@ SM4-K-KIT;SHURE condenser large-diaphragm studio microphone, shock-absorbing mic
 SM48-LC;SHURE dynamic microphone, vocal, speech;4;;USD;1
 SM48S-LC;SHURE dynamic microphone, with switch;2;;USD;1
 SM57-LCE;SHURE dynamic instrument microphone;101;;USD;0
-SM58-LCE;SHURE dynamic microphone, cardioid pattern, without switch;49;;USD;0
+SM58-LCE;SHURE dynamic microphone, cardioid pattern, without switch;45;;USD;0
 SM58SE;SHURE dynamic microphone, cardioid pattern, with switch;24;;USD;0
 SM63L;SHURE reporter microphone, VERAFLEX™ grille, 23 cm handle, dynamic, omnidirectional, champagne-color;0;;USD;0
 SM63LB;SHURE Reporter microphone, VERAFLEX™ grille, extended 23 cm handle, dynamic, omnidirectional, black;0;;USD;0
@@ -12039,7 +12039,7 @@ TS12SXEU;"Alto Pro active speaker, sub, 2500 W peak, 12"", 130 dBSPL, 38Hz-110Hz
 TS15SCOVER;Alto Pro cover, case, for Alto Pro TS15S speakers;8;;USD;0
 TS15SXEU;"Alto Pro active speaker, sub, 2500 W peak, 15"", 132 dBSPL, 31Hz-123Hz, digital, DSP";6;;USD;0
 TS18SCOVER;Alto Pro cover, case, for Alto Pro TS18S speaker;11;;USD;0
-TS18SXEU;"Alto Pro active speaker, sub, 2500 W peak, 18"", 137 dBSPL, 27Hz-111Hz, digital, DSP";14;;USD;0
+TS18SXEU;"Alto Pro active speaker, sub, 2500 W peak, 18"", 137 dBSPL, 27Hz-111Hz, digital, DSP";13;;USD;0
 TS408COVER;Alto Pro cover, case, for Alto Pro TS408 speaker;8;;USD;0
 TS408XEU;"Alto Pro active speaker, 2000 W, 8""+1"", DSP, Bluetooth 5.0, TWS, App";21;;USD;0
 TS410COVER;Alto Pro cover, case for Alto Pro TS410 speaker;30;;USD;0
@@ -12053,7 +12053,7 @@ TURBOPROXEUK;Alesis electronic drum set, 120 sounds, 7 triggers, dual-zone snare
 TV-Clip Mount;Yealink TV-Top Mount Kit, compatible with UVC40, MeetingBar A20, MeetingEye 400;0;;USD;0
 TX12SXEU;Alto Pro TX12SXEU;8;;USD;0
 TX18SXEU;Alto Pro TX18SXEU;21;;USD;0
-TX408XEU;Alto Pro TX408XEU;7;;USD;0
+TX408XEU;Alto Pro TX408XEU;5;;USD;0
 TX410XEU;Alto Pro TX410XEU;6;;USD;0
 TX412BXEU;Alto Pro TX412BXEU;6;;USD;0
 TX412XEU;Alto Pro TX412XEU;3;;USD;0

@@ -373,10 +373,8 @@ VXAC2RV;VOX AC2 RhythmVOX;0;https://www.music-park.sk/produkt/kytarova-komba/711
 VXAC30C2;VOX AC30C2;0;https://www.music-park.sk/produkt/kytarova-komba/712/ac30c2
 KRTUWDT1;KORG WDT-1;0;https://www.music-park.sk/produkt/kytarove-a-basove-ladicky/715/wdt-1
 VXAC30C2CM;VOX AC30C2 Cream;0;https://www.music-park.sk/produkt/kytarova-komba/716/ac30c2-cream
-ET11SP;Esteve 11 SP;1;https://www.music-park.sk/produkt/klasicke-kytary/3576/11-sp
-KRXE20SPXX;KORG XE20SP (Rozbalené);1;https://www.music-park.sk/produkt/digitalni-piana/3577/xe20sp-rozbalene
-QL10.00240;Quik Lok Z-729;0;https://www.music-park.sk/produkt/klavesove-stojany/3578/z-729
-QL10.00940;Quik Lok Z-733;0;https://www.music-park.sk/produkt/klavesove-stojany/3579/z-733
+VXAC30C2MB;VOX AC30C2 Maroon Bronco;0;https://www.music-park.sk/produkt/kytarova-komba/717/ac30c2-maroon-bronco
+VXAC30C2PL;VOX AC30C2 Purple;0;https://www.music-park.sk/produkt/kytarova-komba/718/ac30c2-purple
 PHSM303A;Phonic Smartman 303A;5;https://www.music-park.sk/produkt/reproboxy/1437/smartman-303a
 PHSM703A;Phonic Smartman 703A;3;https://www.music-park.sk/produkt/reproboxy/1438/smartman-703a
 PHSM708A;Phonic Smartman 708A;1;https://www.music-park.sk/produkt/reproboxy/1439/smartman-708a
@@ -828,8 +826,9 @@ VXAC30COVER;VOX AC30 Cover;5;https://www.music-park.sk/produkt/obaly-na-aparaty/
 VXAC15HCOVER;VOX AC15H Cover;1;https://www.music-park.sk/produkt/obaly-na-aparaty/2140/ac15h-cover
 VXAC30HCOVER;VOX AC30H Cover;3;https://www.music-park.sk/produkt/obaly-na-aparaty/2141/ac30h-cover
 KRVOLCASAMP2;KORG Volca Sample2;5;https://www.music-park.sk/produkt/produkcni-nastroje/2147/volca-sample2
-VXAC30C2MB;VOX AC30C2 Maroon Bronco;0;https://www.music-park.sk/produkt/kytarova-komba/717/ac30c2-maroon-bronco
-VXAC30C2PL;VOX AC30C2 Purple;0;https://www.music-park.sk/produkt/kytarova-komba/718/ac30c2-purple
+VXVGA3PSTR;VOX Giulietta VGA-3PS Red;0;https://www.music-park.sk/produkt/akusticke-kytary/2148/giulietta-vga-3ps-red
+VXVGA3PSTK;VOX Giulietta VGA-3PS Black;2;https://www.music-park.sk/produkt/akusticke-kytary/2149/giulietta-vga-3ps-black
+VXVGA3PSNA;VOX Giulietta VGA-3PS Natural;1;https://www.music-park.sk/produkt/akusticke-kytary/2150/giulietta-vga-3ps-natural
 VXAC30C2RG2;VOX AC30C2 British Racing Green;0;https://www.music-park.sk/produkt/kytarova-komba/719/ac30c2-british-racing-green
 VXAC30C2TVBC;VOX AC30C2 TV-BC;0;https://www.music-park.sk/produkt/kytarova-komba/720/ac30c2-tv-bc
 VXAC30C2WB;VOX AC30C2-WB;0;https://www.music-park.sk/produkt/kytarova-komba/721/ac30c2-wb
@@ -1306,9 +1305,6 @@ AGCC810DB;Aguilar DB 810 Cover;0;https://www.music-park.sk/produkt/obaly-na-apar
 AGHCDB751CB;Aguilar DB 751 HC CB;0;https://www.music-park.sk/produkt/obaly-na-aparaty/1404/db-751-hc-cb
 KRKONNECT;KORG KONNECT;0;https://www.music-park.sk/produkt/ozvucovaci-systemy/1426/konnect
 KRMMA130;KORG MMA130;0;https://www.music-park.sk/produkt/ozvucovaci-systemy/1427/mma130
-VXVGA3PSTR;VOX Giulietta VGA-3PS Red;0;https://www.music-park.sk/produkt/akusticke-kytary/2148/giulietta-vga-3ps-red
-VXVGA3PSTK;VOX Giulietta VGA-3PS Black;2;https://www.music-park.sk/produkt/akusticke-kytary/2149/giulietta-vga-3ps-black
-VXVGA3PSNA;VOX Giulietta VGA-3PS Natural;1;https://www.music-park.sk/produkt/akusticke-kytary/2150/giulietta-vga-3ps-natural
 KROPSIX;KORG Opsix;0;https://www.music-park.sk/produkt/digitalni-syntezatory/2154/opsix
 KRNAUTILUS88;KORG Nautilus 88;0;https://www.music-park.sk/produkt/workstation/2155/nautilus-88
 KRNAUTILUS73;KORG Nautilus 73;0;https://www.music-park.sk/produkt/workstation/2156/nautilus-73
@@ -2374,3 +2370,7 @@ ET8CD;Esteve 8 CD;1;https://www.music-park.sk/produkt/klasicke-kytary/3572/8-cd
 ET7SRSP;Esteve 7SR SP;1;https://www.music-park.sk/produkt/klasicke-kytary/3573/7sr-sp
 ET7SMSP;Esteve 7SM SP;1;https://www.music-park.sk/produkt/klasicke-kytary/3574/7sm-sp
 ET6PSSP;Esteve 6PS SP;2;https://www.music-park.sk/produkt/klasicke-kytary/3575/6ps-sp
+ET11SP;Esteve 11 SP;1;https://www.music-park.sk/produkt/klasicke-kytary/3576/11-sp
+KRXE20SPXX;KORG XE20SP (Rozbalené);1;https://www.music-park.sk/produkt/digitalni-piana/3577/xe20sp-rozbalene
+QL10.00240;Quik Lok Z-729;0;https://www.music-park.sk/produkt/klavesove-stojany/3578/z-729
+QL10.00940;Quik Lok Z-733;0;https://www.music-park.sk/produkt/klavesove-stojany/3579/z-733
